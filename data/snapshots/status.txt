@@ -1,0 +1,5 @@
+download/backtest service: inactive
+DB: KXSOL15M 32025 markets
+DB: KXXRP15M 28806 markets
+DB: KXZEC15M 15703 markets
+Done. Next: bash backtest.sh

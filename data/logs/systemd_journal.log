@@ -1,0 +1,199 @@
+Dec 12 06:51:55 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 06:51:55 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 06:51:55 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 06:51:55 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 06:51:55 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 06:51:56 kalshi-bot systemd[1]: Starting kalshi-data.service - Kalshi history download + backtest...
+Dec 12 07:30:52 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 07:30:52 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 07:30:52 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 07:30:52 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 3.056s CPU time, 21.5M memory peak, 0B memory swap peak.
+Dec 12 07:30:52 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 07:30:54 kalshi-bot systemd[1]: kalshi-data.service: Main process exited, code=killed, status=15/TERM
+Dec 12 07:30:54 kalshi-bot systemd[1]: kalshi-data.service: Failed with result 'signal'.
+Dec 12 07:30:54 kalshi-bot systemd[1]: Stopped kalshi-data.service - Kalshi history download + backtest.
+Dec 12 07:30:54 kalshi-bot systemd[1]: kalshi-data.service: Consumed 49.055s CPU time, 160.4M memory peak, 0B memory swap peak.
+Dec 12 07:30:54 kalshi-bot systemd[1]: Starting kalshi-data.service - Kalshi history download + backtest...
+Dec 12 07:36:25 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 07:36:25 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 07:36:25 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 07:36:25 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 2.025s CPU time, 23.8M memory peak, 0B memory swap peak.
+Dec 12 07:36:25 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 07:36:26 kalshi-bot systemd[1]: kalshi-data.service: Main process exited, code=killed, status=15/TERM
+Dec 12 07:36:27 kalshi-bot systemd[1]: kalshi-data.service: Failed with result 'signal'.
+Dec 12 07:36:27 kalshi-bot systemd[1]: Stopped kalshi-data.service - Kalshi history download + backtest.
+Dec 12 07:36:27 kalshi-bot systemd[1]: kalshi-data.service: Consumed 21.044s CPU time, 169.8M memory peak, 0B memory swap peak.
+Dec 12 07:36:27 kalshi-bot systemd[1]: Starting kalshi-data.service - Kalshi history download + backtest...
+Dec 12 19:48:28 kalshi-bot systemd[1]: kalshi-data.service: Deactivated successfully.
+Dec 12 19:48:28 kalshi-bot systemd[1]: Finished kalshi-data.service - Kalshi history download + backtest.
+Dec 12 19:48:28 kalshi-bot systemd[1]: kalshi-data.service: Consumed 18min 49.751s CPU time.
+Dec 12 20:48:13 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 20:48:13 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 20:48:13 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 20:48:13 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 4min 323ms CPU time, 22.5M memory peak, 12.1M memory swap peak.
+Dec 12 20:48:13 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 20:48:14 kalshi-bot systemd[1]: Starting kalshi-data.service - Kalshi history download + backtest...
+Dec 12 20:51:27 kalshi-bot systemd[1]: kalshi-data.service: Deactivated successfully.
+Dec 12 20:51:27 kalshi-bot systemd[1]: Finished kalshi-data.service - Kalshi history download + backtest.
+Dec 12 20:51:27 kalshi-bot systemd[1]: kalshi-data.service: Consumed 1min 59.278s CPU time.
+Dec 12 21:14:18 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 21:14:18 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 21:14:18 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:14:18 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 9.862s CPU time, 31.5M memory peak, 0B memory swap peak.
+Dec 12 21:14:18 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:16:29 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 21:16:29 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 21:16:29 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:16:29 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 1.125s CPU time.
+Dec 12 21:16:29 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:20:12 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 21:20:12 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 21:20:12 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:20:12 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 1.938s CPU time.
+Dec 12 21:20:12 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:29:55 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 21:29:55 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 21:29:55 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 21:29:55 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 4.097s CPU time.
+Dec 12 21:29:55 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 22:02:48 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 22:02:48 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 22:02:48 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 22:02:48 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 11.492s CPU time, 23.6M memory peak, 0B memory swap peak.
+Dec 12 22:02:48 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 12 23:52:17 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 12 23:52:17 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 12 23:52:17 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 12 23:52:17 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 38.669s CPU time, 23.7M memory peak, 0B memory swap peak.
+Dec 12 23:52:17 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 00:44:13 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 00:48:01 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 00:48:01 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 00:48:01 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 00:48:01 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 20.880s CPU time.
+Dec 13 00:48:01 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:00:31 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 01:00:31 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 01:00:31 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:00:31 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 2min 3.458s CPU time.
+Dec 13 01:00:31 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:02:20 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 01:02:20 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 01:02:20 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:02:20 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 16.305s CPU time.
+Dec 13 01:02:20 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:17:04 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 01:17:04 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 01:17:04 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:17:04 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 2min 4.892s CPU time.
+Dec 13 01:17:04 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:42:46 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 01:42:46 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 01:42:46 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 01:42:46 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 42.676s CPU time, 25.2M memory peak, 0B memory swap peak.
+Dec 13 01:42:46 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 01:42:46 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 01:42:46 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 01:42:46 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:42:46 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 3min 47.211s CPU time.
+Dec 13 01:42:46 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:50:53 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 01:50:53 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 01:50:53 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 01:50:53 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 55.565s CPU time.
+Dec 13 01:50:53 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 04:20:37 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 04:20:37 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 04:20:37 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 04:20:37 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 55.413s CPU time, 23.0M memory peak, 0B memory swap peak.
+Dec 13 04:20:37 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 04:20:37 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 04:20:37 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 04:20:37 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 04:20:37 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 19min 30.189s CPU time.
+Dec 13 04:20:37 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 05:37:21 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 05:37:21 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 05:37:21 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 05:37:21 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 26.874s CPU time.
+Dec 13 05:37:21 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 05:37:21 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 05:37:21 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 05:37:21 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 05:37:21 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 11min 56.637s CPU time.
+Dec 13 05:37:21 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 06:20:16 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 06:20:16 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 06:22:15 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 06:22:15 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 06:22:15 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 06:22:15 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 06:22:15 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 1.310s CPU time, 26.5M memory peak, 1.1M memory swap peak.
+Dec 13 06:22:15 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 06:22:15 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 06:22:15 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 06:22:15 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 15.552s CPU time, 31.3M memory peak, 1.6M memory swap peak.
+Dec 13 06:22:15 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 06:28:59 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 06:28:59 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 06:28:59 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 06:28:59 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 3.201s CPU time, 33.7M memory peak, 0B memory swap peak.
+Dec 13 06:28:59 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 06:29:00 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 06:29:00 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 06:29:00 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 06:29:00 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 1min 10.695s CPU time, 32.3M memory peak, 0B memory swap peak.
+Dec 13 06:29:00 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 09:00:14 kalshi-bot systemd[1]: Starting kalshi-data.service - Kalshi history download + backtest...
+Dec 13 09:03:57 kalshi-bot systemd[1]: kalshi-data.service: Deactivated successfully.
+Dec 13 09:03:57 kalshi-bot systemd[1]: Finished kalshi-data.service - Kalshi history download + backtest.
+Dec 13 09:03:57 kalshi-bot systemd[1]: kalshi-data.service: Consumed 2min 1.470s CPU time.
+Dec 13 13:03:20 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 13:03:20 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 13:03:20 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 13:03:20 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 2min 19.924s CPU time.
+Dec 13 13:03:20 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 13:03:20 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 13:03:20 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 13:03:20 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 13:03:20 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 55min 30.107s CPU time.
+Dec 13 13:03:20 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 13:23:01 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 13:23:01 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 13:23:01 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 13:23:01 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 7.568s CPU time.
+Dec 13 13:23:01 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 13:23:01 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 13:23:01 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 13:23:01 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 13:23:01 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 2min 25.001s CPU time.
+Dec 13 13:23:01 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 14:08:14 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 14:08:14 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 14:08:14 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 14:08:14 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 16.237s CPU time.
+Dec 13 14:08:14 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 14:08:14 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 14:08:14 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 14:08:14 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 14:08:14 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 6min 37.327s CPU time.
+Dec 13 14:08:14 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 14:08:25 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 14:08:25 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 14:08:25 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 14:08:25 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 14:08:26 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 14:08:26 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 14:08:26 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 14:08:26 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 2.603s CPU time.
+Dec 13 14:08:26 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 15:56:54 kalshi-bot systemd[1]: Stopping kalshi-paper.service - Kalshi paper bot...
+Dec 13 15:56:54 kalshi-bot systemd[1]: kalshi-paper.service: Deactivated successfully.
+Dec 13 15:56:54 kalshi-bot systemd[1]: Stopped kalshi-paper.service - Kalshi paper bot.
+Dec 13 15:56:54 kalshi-bot systemd[1]: kalshi-paper.service: Consumed 38.721s CPU time.
+Dec 13 15:56:54 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+Dec 13 15:56:54 kalshi-bot systemd[1]: Stopping kalshi-stream.service - Kalshi real-time streaming engine...
+Dec 13 15:56:54 kalshi-bot systemd[1]: kalshi-stream.service: Deactivated successfully.
+Dec 13 15:56:54 kalshi-bot systemd[1]: Stopped kalshi-stream.service - Kalshi real-time streaming engine.
+Dec 13 15:56:54 kalshi-bot systemd[1]: kalshi-stream.service: Consumed 16min 10.538s CPU time.
+Dec 13 15:56:54 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.

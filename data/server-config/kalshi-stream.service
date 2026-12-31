@@ -1,0 +1,15 @@
+[Unit]
+Description=Kalshi real-time streaming engine
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/root/kalshi-bot
+ExecStart=/root/kalshi-bot/.venv/bin/python -u ws_bot.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/root/kalshi-bot/data/ws_bot.log
+StandardError=append:/root/kalshi-bot/data/ws_bot.log
+
+[Install]
+WantedBy=multi-user.target

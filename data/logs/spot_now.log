@@ -1,0 +1,23 @@
+Fetching Coinbase prices for 9 coins in parallel
+ETH-USD: retry 1 after error: database is locked
+DOGE-USD: retry 1 after error: database is locked
+ETH-USD: retry 2 after error: database is locked
+BTC-USD: retry 1 after error: database is locked
+BNB-USD: retry 1 after error: database is locked
+BNB-USD: retry 2 after error: database is locked
+ETH-USD: retry 3 after error: database is locked
+DOGE-USD: retry 2 after error: database is locked
+BNB-USD: retry 3 after error: database is locked
+BTC-USD: retry 2 after error: database is locked
+BTC-USD: retry 3 after error: database is locked
+BNB-USD: retry 4 after error: database is locked
+DOGE-USD: retry 3 after error: database is locked
+BNB-USD: retry 5 after error: database is locked
+  ETH-USD: 200/1642 chunks
+  DOGE-USD: 200/1259 chunks
+  BNB-USD: 200/1304 chunks
+  BTC-USD: 200/1629 chunks
+  BTC-USD: 400/1629 chunks
+  ETH-USD: 400/1642 chunks
+  BNB-USD: 400/1304 chunks
+  DOGE-USD: 400/1259 chunks

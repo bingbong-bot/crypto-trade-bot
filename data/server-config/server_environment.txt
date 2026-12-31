@@ -1,0 +1,16 @@
+Sun Dec 13 19:44:12 UTC 2026
+Linux kalshi-bot 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:21:10 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        24G  4.6G   19G  20% /
+               total        used        free      shared  buff/cache   available
+Mem:             961         350          79           3         702         610
+Swap:           1023          21        1002
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+cryptography==51.0.1
+idna==3.22
+pycparser==3.12
+requests==2.34.2
+urllib3==2.8.0
+websockets==17.4

@@ -1,0 +1,44 @@
+● kalshi-paper.service - Kalshi paper bot
+     Loaded: loaded (/etc/systemd/system/kalshi-paper.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-12-13 15:56:54 UTC; 3h 47min ago
+   Main PID: 69718 (python)
+      Tasks: 1 (limit: 1107)
+     Memory: 27.0M (peak: 27.3M)
+        CPU: 1min 23.084s
+     CGroup: /system.slice/kalshi-paper.service
+             └─69718 /root/kalshi-bot/.venv/bin/python -u paper_bot.py
+
+Dec 13 15:56:54 kalshi-bot systemd[1]: Started kalshi-paper.service - Kalshi paper bot.
+
+● kalshi-stream.service - Kalshi real-time streaming engine
+     Loaded: loaded (/etc/systemd/system/kalshi-stream.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-12-13 15:56:54 UTC; 3h 47min ago
+   Main PID: 69721 (python)
+      Tasks: 6 (limit: 1107)
+     Memory: 36.0M (peak: 36.3M)
+        CPU: 31min 11.478s
+     CGroup: /system.slice/kalshi-stream.service
+             └─69721 /root/kalshi-bot/.venv/bin/python -u ws_bot.py
+
+Dec 13 15:56:54 kalshi-bot systemd[1]: Started kalshi-stream.service - Kalshi real-time streaming engine.
+
+○ kalshi-data.service - Kalshi history download + backtest
+     Loaded: loaded (/etc/systemd/system/kalshi-data.service; static)
+     Active: inactive (dead) since Sun 2026-12-13 09:03:57 UTC; 10h ago
+TriggeredBy: ● kalshi-data.timer
+    Process: 59782 ExecStart=/bin/bash -c .venv/bin/python -u download_data.py >> data/download.log 2>&1 && .venv/bin/python backtest.py > data/backtest_report.txt 2>&1 (code=exited, status=0/SUCCESS)
+   Main PID: 59782 (code=exited, status=0/SUCCESS)
+        CPU: 2min 1.470s
+
+Dec 13 09:00:14 kalshi-bot systemd[1]: Starting kalshi-data.service - Kalshi history download + backtest...
+Dec 13 09:03:57 kalshi-bot systemd[1]: kalshi-data.service: Deactivated successfully.
+Dec 13 09:03:57 kalshi-bot systemd[1]: Finished kalshi-data.service - Kalshi history download + backtest.
+Dec 13 09:03:57 kalshi-bot systemd[1]: kalshi-data.service: Consumed 2min 1.470s CPU time.
+
+● kalshi-data.timer - Daily Kalshi data update + backtest
+     Loaded: loaded (/etc/systemd/system/kalshi-data.timer; enabled; preset: enabled)
+     Active: active (waiting) since Sat 2026-12-12 06:51:56 UTC; 1 day 12h ago
+    Trigger: Mon 2026-12-14 09:00:00 UTC; 13h left
+   Triggers: ● kalshi-data.service
+
+Dec 12 06:51:56 kalshi-bot systemd[1]: Started kalshi-data.timer - Daily Kalshi data update + backtest.

@@ -1,0 +1,17 @@
+# credentials and local settings: never commit
+.env
+*.pem
+*.key
+*key*.txt
+.server_ip
+# runtime
+.venv/
+__pycache__/
+bot/data/
+bot/server_data/
+bot/handover/
+*.db-wal
+*.db-shm
+# large files go to GitHub Releases, not git
+market_history.db*
+.DS_Store

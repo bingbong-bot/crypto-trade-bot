@@ -1,0 +1,2010 @@
+LIVE TRADING: handled by the 'poll' engine, not this one (stream)
+00:44:13 stream engine starting | mode watch | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.1, price <= 0.5, 2-13 min left
+00:44:14 coinbase stream connected
+00:44:14 kalshi stream connected
+00:44:14 kalshi: subscribed KXBNB15M-26DEC121945-45, KXDOGE15M-26DEC121945-45, KXHYPE15M-26DEC121945-45, KXNEAR15M-26DEC121945-45, KXZEC15M-26DEC121945-45
+00:45:21 kalshi: subscribed KXZEC15M-26DEC122000-00
+00:45:41 kalshi: subscribed KXBNB15M-26DEC122000-00, KXDOGE15M-26DEC122000-00, KXHYPE15M-26DEC122000-00, KXNEAR15M-26DEC122000-00
+00:47:05 watch NO KXBNB15M-26DEC122000-00 edge +0.130 ask 0.37 x176.0 limit 0.4 | 27 ms later ask 0.37 -> would_fill 2.0/2
+LIVE TRADING: handled by the 'poll' engine, not this one (stream)
+00:48:02 stream engine starting | mode watch | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.1, price <= 0.5, 2-13 min left
+00:48:02 kalshi stream connected
+00:48:02 kalshi: subscribed KXBNB15M-26DEC122000-00, KXDOGE15M-26DEC122000-00, KXHYPE15M-26DEC122000-00, KXNEAR15M-26DEC122000-00, KXZEC15M-26DEC122000-00
+00:48:02 coinbase stream connected
+00:48:02 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:04 coinbase stream connected
+00:48:04 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:07 coinbase stream connected
+00:48:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:09 coinbase stream connected
+00:48:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:11 coinbase stream connected
+00:48:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:13 coinbase stream connected
+00:48:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:15 coinbase stream connected
+00:48:15 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:17 coinbase stream connected
+00:48:17 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:19 coinbase stream connected
+00:48:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:22 coinbase stream connected
+00:48:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:24 coinbase stream connected
+00:48:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:26 coinbase stream connected
+00:48:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:28 coinbase stream connected
+00:48:28 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:30 watch NO KXHYPE15M-26DEC122000-00 edge +0.102 ask 0.38 x15.0 limit 0.38 | 23 ms later ask 0.38 -> would_fill 2.0/2
+00:48:30 coinbase stream connected
+00:48:30 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:32 coinbase stream connected
+00:48:32 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:34 coinbase stream connected
+00:48:35 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:37 coinbase stream connected
+00:48:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:39 coinbase stream connected
+00:48:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:41 coinbase stream connected
+00:48:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:43 coinbase stream connected
+00:48:43 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:45 coinbase stream connected
+00:48:45 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:47 coinbase stream connected
+00:48:47 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:49 coinbase stream connected
+00:48:50 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:52 coinbase stream connected
+00:48:52 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:54 coinbase stream connected
+00:48:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:56 coinbase stream connected
+00:48:56 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:48:58 coinbase stream connected
+00:48:58 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:00 coinbase stream connected
+00:49:00 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:02 coinbase stream connected
+00:49:03 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:05 coinbase stream connected
+00:49:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:07 coinbase stream connected
+00:49:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:09 coinbase stream connected
+00:49:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:11 coinbase stream connected
+00:49:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:13 coinbase stream connected
+00:49:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:15 coinbase stream connected
+00:49:16 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:18 coinbase stream connected
+00:49:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:20 coinbase stream connected
+00:49:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:22 coinbase stream connected
+00:49:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:24 coinbase stream connected
+00:49:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:26 coinbase stream connected
+00:49:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:28 coinbase stream connected
+00:49:28 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:31 coinbase stream connected
+00:49:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:33 coinbase stream connected
+00:49:33 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:35 coinbase stream connected
+00:49:35 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:37 coinbase stream connected
+00:49:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:39 coinbase stream connected
+00:49:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:41 coinbase stream connected
+00:49:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:43 coinbase stream connected
+00:49:43 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:46 coinbase stream connected
+00:49:46 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:48 coinbase stream connected
+00:49:48 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:50 coinbase stream connected
+00:49:50 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:52 coinbase stream connected
+00:49:52 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:54 coinbase stream connected
+00:49:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:56 coinbase stream connected
+00:49:56 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:49:59 coinbase stream connected
+00:49:59 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:01 coinbase stream connected
+00:50:01 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:03 coinbase stream connected
+00:50:03 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:05 coinbase stream connected
+00:50:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:07 coinbase stream connected
+00:50:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:10 coinbase stream connected
+00:50:10 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:12 coinbase stream connected
+00:50:12 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:14 coinbase stream connected
+00:50:14 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:16 coinbase stream connected
+00:50:16 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:18 coinbase stream connected
+00:50:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:20 coinbase stream connected
+00:50:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:23 coinbase stream connected
+00:50:23 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:25 coinbase stream connected
+00:50:25 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:27 coinbase stream connected
+00:50:27 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:29 coinbase stream connected
+00:50:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:31 coinbase stream connected
+00:50:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:34 coinbase stream connected
+00:50:34 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:36 coinbase stream connected
+00:50:36 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:38 coinbase stream connected
+00:50:38 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:40 coinbase stream connected
+00:50:40 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:42 coinbase stream connected
+00:50:42 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:44 coinbase stream connected
+00:50:44 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:47 coinbase stream connected
+00:50:47 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:49 coinbase stream connected
+00:50:49 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:51 coinbase stream connected
+00:50:51 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:53 coinbase stream connected
+00:50:53 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:55 coinbase stream connected
+00:50:55 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:57 coinbase stream connected
+00:50:57 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:50:59 coinbase stream connected
+00:50:59 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:02 coinbase stream connected
+00:51:02 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:04 coinbase stream connected
+00:51:04 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:06 coinbase stream connected
+00:51:06 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:08 coinbase stream connected
+00:51:08 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:10 coinbase stream connected
+00:51:10 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:13 coinbase stream connected
+00:51:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:15 coinbase stream connected
+00:51:15 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:17 coinbase stream connected
+00:51:17 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:19 coinbase stream connected
+00:51:19 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:21 coinbase stream connected
+00:51:21 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:23 coinbase stream connected
+00:51:23 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:25 coinbase stream connected
+00:51:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:28 coinbase stream connected
+00:51:28 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:29 watch NO KXNEAR15M-26DEC122000-00 edge +0.100 ask 0.17 x197.0 limit 0.17 | 26 ms later ask 0.17 -> would_fill 5.0/5
+00:51:30 coinbase stream connected
+00:51:30 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:32 coinbase stream connected
+00:51:32 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:34 coinbase stream connected
+00:51:34 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:37 coinbase stream connected
+00:51:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:39 coinbase stream connected
+00:51:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:41 coinbase stream connected
+00:51:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:43 coinbase stream connected
+00:51:43 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:45 coinbase stream connected
+00:51:45 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:47 coinbase stream connected
+00:51:47 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:49 coinbase stream connected
+00:51:49 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:52 coinbase stream connected
+00:51:52 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:54 coinbase stream connected
+00:51:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:56 coinbase stream connected
+00:51:56 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:51:58 coinbase stream connected
+00:51:58 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:00 coinbase stream connected
+00:52:00 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:02 coinbase stream connected
+00:52:02 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:05 coinbase stream connected
+00:52:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:07 coinbase stream connected
+00:52:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:09 coinbase stream connected
+00:52:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:11 coinbase stream connected
+00:52:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:13 coinbase stream connected
+00:52:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:15 coinbase stream connected
+00:52:15 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:18 coinbase stream connected
+00:52:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:20 coinbase stream connected
+00:52:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:22 coinbase stream connected
+00:52:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:24 coinbase stream connected
+00:52:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:26 coinbase stream connected
+00:52:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:28 coinbase stream connected
+00:52:28 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:30 coinbase stream connected
+00:52:30 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:33 coinbase stream connected
+00:52:33 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:35 coinbase stream connected
+00:52:35 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:37 coinbase stream connected
+00:52:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:39 coinbase stream connected
+00:52:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:41 coinbase stream connected
+00:52:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:43 coinbase stream connected
+00:52:43 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:46 coinbase stream connected
+00:52:46 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:48 coinbase stream connected
+00:52:48 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:50 coinbase stream connected
+00:52:50 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:52 coinbase stream connected
+00:52:52 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:54 coinbase stream connected
+00:52:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:56 coinbase stream connected
+00:52:56 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:52:59 coinbase stream connected
+00:52:59 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:01 coinbase stream connected
+00:53:01 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:02 alive: 179492 book msgs, 11 price msgs in 5 min | books 5/5 | mode watch
+00:53:03 coinbase stream connected
+00:53:03 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:05 coinbase stream connected
+00:53:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:07 coinbase stream connected
+00:53:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:09 coinbase stream connected
+00:53:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:11 coinbase stream connected
+00:53:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:14 coinbase stream connected
+00:53:14 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:16 coinbase stream connected
+00:53:16 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:18 coinbase stream connected
+00:53:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:20 coinbase stream connected
+00:53:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:22 coinbase stream connected
+00:53:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:22 watch YES KXDOGE15M-26DEC122000-00 edge +0.103 ask 0.22 x96.0 limit 0.22 | 23 ms later ask 0.22 -> would_fill 4.0/4
+00:53:25 coinbase stream connected
+00:53:25 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:27 coinbase stream connected
+00:53:27 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:29 coinbase stream connected
+00:53:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:31 coinbase stream connected
+00:53:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:33 coinbase stream connected
+00:53:33 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:35 coinbase stream connected
+00:53:35 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:37 coinbase stream connected
+00:53:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:40 coinbase stream connected
+00:53:40 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:42 coinbase stream connected
+00:53:42 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:44 coinbase stream connected
+00:53:44 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:46 coinbase stream connected
+00:53:46 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:48 coinbase stream connected
+00:53:48 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:50 coinbase stream connected
+00:53:50 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:52 coinbase stream connected
+00:53:53 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:55 coinbase stream connected
+00:53:55 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:57 coinbase stream connected
+00:53:57 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:53:59 coinbase stream connected
+00:53:59 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:01 coinbase stream connected
+00:54:01 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:03 coinbase stream connected
+00:54:03 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:05 coinbase stream connected
+00:54:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:08 coinbase stream connected
+00:54:08 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:10 coinbase stream connected
+00:54:10 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:12 coinbase stream connected
+00:54:12 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:14 coinbase stream connected
+00:54:14 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:16 coinbase stream connected
+00:54:16 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:18 coinbase stream connected
+00:54:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:21 coinbase stream connected
+00:54:21 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:23 coinbase stream connected
+00:54:23 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:25 coinbase stream connected
+00:54:25 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:27 coinbase stream connected
+00:54:27 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:29 coinbase stream connected
+00:54:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:31 coinbase stream connected
+00:54:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:34 coinbase stream connected
+00:54:34 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:36 coinbase stream connected
+00:54:36 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:38 coinbase stream connected
+00:54:38 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:40 coinbase stream connected
+00:54:40 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:42 coinbase stream connected
+00:54:42 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:44 coinbase stream connected
+00:54:44 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:46 coinbase stream connected
+00:54:46 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:49 coinbase stream connected
+00:54:49 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:51 coinbase stream connected
+00:54:51 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:53 coinbase stream connected
+00:54:53 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:55 coinbase stream connected
+00:54:55 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:57 coinbase stream connected
+00:54:57 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:54:59 coinbase stream connected
+00:55:00 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:02 coinbase stream connected
+00:55:02 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:04 coinbase stream connected
+00:55:04 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:06 coinbase stream connected
+00:55:06 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:08 coinbase stream connected
+00:55:08 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:10 coinbase stream connected
+00:55:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:13 coinbase stream connected
+00:55:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:15 coinbase stream connected
+00:55:15 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:17 coinbase stream connected
+00:55:17 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:19 coinbase stream connected
+00:55:19 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:21 coinbase stream connected
+00:55:21 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:24 coinbase stream connected
+00:55:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:26 coinbase stream connected
+00:55:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:28 coinbase stream connected
+00:55:28 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:30 coinbase stream connected
+00:55:30 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:32 coinbase stream connected
+00:55:32 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:34 coinbase stream connected
+00:55:34 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:36 coinbase stream connected
+00:55:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:39 coinbase stream connected
+00:55:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:41 coinbase stream connected
+00:55:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:43 coinbase stream connected
+00:55:43 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:45 coinbase stream connected
+00:55:45 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:47 coinbase stream connected
+00:55:47 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:49 coinbase stream connected
+00:55:49 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:52 coinbase stream connected
+00:55:52 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:54 coinbase stream connected
+00:55:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:56 coinbase stream connected
+00:55:56 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:55:58 coinbase stream connected
+00:55:58 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:00 coinbase stream connected
+00:56:00 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:02 coinbase stream connected
+00:56:03 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:05 coinbase stream connected
+00:56:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:07 coinbase stream connected
+00:56:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:09 coinbase stream connected
+00:56:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:11 coinbase stream connected
+00:56:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:13 coinbase stream connected
+00:56:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:16 coinbase stream connected
+00:56:16 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:18 coinbase stream connected
+00:56:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:20 coinbase stream connected
+00:56:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:22 coinbase stream connected
+00:56:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:24 coinbase stream connected
+00:56:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:26 coinbase stream connected
+00:56:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:29 coinbase stream connected
+00:56:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:31 coinbase stream connected
+00:56:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:33 coinbase stream connected
+00:56:33 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:35 coinbase stream connected
+00:56:35 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:37 coinbase stream connected
+00:56:37 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:39 coinbase stream connected
+00:56:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:41 coinbase stream connected
+00:56:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:44 coinbase stream connected
+00:56:44 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:46 coinbase stream connected
+00:56:46 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:48 coinbase stream connected
+00:56:48 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:50 coinbase stream connected
+00:56:50 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:52 coinbase stream connected
+00:56:52 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:54 coinbase stream connected
+00:56:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:57 coinbase stream connected
+00:56:57 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:56:59 coinbase stream connected
+00:56:59 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:01 coinbase stream connected
+00:57:01 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:03 coinbase stream connected
+00:57:03 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:05 coinbase stream connected
+00:57:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:07 coinbase stream connected
+00:57:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:09 coinbase stream connected
+00:57:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:12 coinbase stream connected
+00:57:12 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:14 coinbase stream connected
+00:57:14 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:16 coinbase stream connected
+00:57:16 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:18 coinbase stream connected
+00:57:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:20 coinbase stream connected
+00:57:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:22 coinbase stream connected
+00:57:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:24 coinbase stream connected
+00:57:25 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:27 coinbase stream connected
+00:57:27 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:29 coinbase stream connected
+00:57:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:31 coinbase stream connected
+00:57:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:33 coinbase stream connected
+00:57:33 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:35 coinbase stream connected
+00:57:35 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:38 coinbase stream connected
+00:57:38 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:40 coinbase stream connected
+00:57:40 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:42 coinbase stream connected
+00:57:42 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:44 coinbase stream connected
+00:57:44 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:46 coinbase stream connected
+00:57:46 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:48 coinbase stream connected
+00:57:48 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:51 coinbase stream connected
+00:57:51 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:53 coinbase stream connected
+00:57:53 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:55 coinbase stream connected
+00:57:55 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:57 coinbase stream connected
+00:57:57 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:57:59 coinbase stream connected
+00:57:59 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:01 coinbase stream connected
+00:58:01 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:02 alive: 273613 book msgs, 18 price msgs in 5 min | books 5/5 | mode watch
+00:58:04 coinbase stream connected
+00:58:04 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:06 coinbase stream connected
+00:58:06 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:08 coinbase stream connected
+00:58:08 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:10 coinbase stream connected
+00:58:10 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:12 coinbase stream connected
+00:58:12 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:14 coinbase stream connected
+00:58:14 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:17 coinbase stream connected
+00:58:17 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:19 coinbase stream connected
+00:58:19 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:21 coinbase stream connected
+00:58:21 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:23 coinbase stream connected
+00:58:23 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:25 coinbase stream connected
+00:58:25 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:27 coinbase stream connected
+00:58:27 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:29 coinbase stream connected
+00:58:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:32 coinbase stream connected
+00:58:32 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:34 coinbase stream connected
+00:58:34 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:36 coinbase stream connected
+00:58:36 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:38 coinbase stream connected
+00:58:38 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:40 coinbase stream connected
+00:58:40 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:42 coinbase stream connected
+00:58:42 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:45 coinbase stream connected
+00:58:45 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:47 coinbase stream connected
+00:58:47 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:49 coinbase stream connected
+00:58:49 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:51 coinbase stream connected
+00:58:51 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:53 coinbase stream connected
+00:58:53 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:55 coinbase stream connected
+00:58:55 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:58:57 coinbase stream connected
+00:58:57 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:00 coinbase stream connected
+00:59:00 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:02 coinbase stream connected
+00:59:02 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:04 coinbase stream connected
+00:59:04 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:06 coinbase stream connected
+00:59:06 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:08 coinbase stream connected
+00:59:08 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:11 coinbase stream connected
+00:59:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:13 coinbase stream connected
+00:59:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:15 coinbase stream connected
+00:59:15 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:17 coinbase stream connected
+00:59:17 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:19 coinbase stream connected
+00:59:19 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:21 coinbase stream connected
+00:59:21 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:23 coinbase stream connected
+00:59:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:26 coinbase stream connected
+00:59:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:28 coinbase stream connected
+00:59:28 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:30 coinbase stream connected
+00:59:30 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:32 coinbase stream connected
+00:59:32 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:34 coinbase stream connected
+00:59:34 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:36 coinbase stream connected
+00:59:36 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:39 coinbase stream connected
+00:59:39 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:41 coinbase stream connected
+00:59:41 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:43 coinbase stream connected
+00:59:43 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:45 coinbase stream connected
+00:59:45 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:47 coinbase stream connected
+00:59:47 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:49 coinbase stream connected
+00:59:49 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:51 coinbase stream connected
+00:59:51 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:54 coinbase stream connected
+00:59:54 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:56 coinbase stream connected
+00:59:56 coinbase stream dropped, reconnecting: KeyError('product_id')
+00:59:58 coinbase stream connected
+00:59:58 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:00 coinbase stream connected
+01:00:00 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:02 coinbase stream connected
+01:00:02 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:04 coinbase stream connected
+01:00:05 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:07 coinbase stream connected
+01:00:07 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:09 coinbase stream connected
+01:00:09 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:11 coinbase stream connected
+01:00:11 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:13 coinbase stream connected
+01:00:13 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:15 coinbase stream connected
+01:00:15 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:18 coinbase stream connected
+01:00:18 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:20 coinbase stream connected
+01:00:20 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:21 kalshi: subscribed KXNEAR15M-26DEC122015-15
+01:00:22 coinbase stream connected
+01:00:22 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:24 coinbase stream connected
+01:00:24 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:26 coinbase stream connected
+01:00:26 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:28 coinbase stream connected
+01:00:29 coinbase stream dropped, reconnecting: KeyError('product_id')
+01:00:31 coinbase stream connected
+01:00:31 coinbase stream dropped, reconnecting: KeyError('product_id')
+LIVE TRADING: handled by the 'poll' engine, not this one (stream)
+01:00:31 stream engine starting | mode watch | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.1, price <= 0.5, 2-13 min left
+01:00:32 coinbase stream connected
+01:00:32 kalshi stream connected
+01:00:32 kalshi: subscribed KXBNB15M-26DEC122015-15, KXDOGE15M-26DEC122015-15, KXHYPE15M-26DEC122015-15, KXNEAR15M-26DEC122015-15
+01:00:51 kalshi: subscribed KXZEC15M-26DEC122015-15
+01:02:18 watch NO KXBNB15M-26DEC122015-15 edge +0.119 ask 0.45 x126.0 limit 0.46 | 24 ms later ask 0.45 -> would_fill 2.0/2
+LIVE TRADING: handled by the 'poll' engine, not this one (stream)
+01:02:20 stream engine starting | mode watch | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.1, price <= 0.5, 2-13 min left
+01:02:21 kalshi stream connected
+01:02:21 kalshi: subscribed KXBNB15M-26DEC122015-15, KXDOGE15M-26DEC122015-15, KXHYPE15M-26DEC122015-15, KXNEAR15M-26DEC122015-15, KXZEC15M-26DEC122015-15
+01:02:21 coinbase stream connected
+01:02:21 watch NO KXDOGE15M-26DEC122015-15 edge +0.104 ask 0.46 x37.0 limit 0.46 | 65 ms later ask 0.46 -> would_fill 2.0/2
+01:03:47 watch NO KXNEAR15M-26DEC122015-15 edge +0.108 ask 0.34 x35.0 limit 0.34 | 26 ms later ask 0.34 -> would_fill 2.0/2
+01:07:20 alive: 221287 book msgs, 681 price msgs in 5 min | books 5/5 | mode watch
+01:07:31 watch NO KXHYPE15M-26DEC122015-15 edge +0.103 ask 0.47 x152.0 limit 0.47 | 26 ms later ask 0.47 -> would_fill 2.0/2
+01:12:20 alive: 268124 book msgs, 484 price msgs in 5 min | books 5/5 | mode watch
+01:15:21 kalshi: subscribed KXNEAR15M-26DEC122030-30, KXZEC15M-26DEC122030-30
+01:15:41 kalshi: subscribed KXBNB15M-26DEC122030-30, KXDOGE15M-26DEC122030-30, KXHYPE15M-26DEC122030-30
+LIVE TRADING: handled by the 'poll' engine, not this one (stream)
+01:17:04 stream engine starting | mode watch | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+01:17:05 coinbase stream connected
+01:17:05 kalshi stream connected
+01:17:05 kalshi: subscribed KXBNB15M-26DEC122030-30, KXDOGE15M-26DEC122030-30, KXHYPE15M-26DEC122030-30, KXNEAR15M-26DEC122030-30, KXZEC15M-26DEC122030-30
+01:22:05 alive: 185477 book msgs, 295 price msgs in 5 min | books 5/5 | mode watch
+01:22:47 watch NO KXDOGE15M-26DEC122030-30 edge +0.134 ask 0.57 x69.0 limit 0.58 | 26 ms later ask 0.57 -> would_fill 1.0/1
+01:23:35 watch NO KXBNB15M-26DEC122030-30 edge +0.233 ask 0.6 x133.0 limit 0.6 | 25 ms later ask 0.6 -> would_fill 1.0/1
+01:25:07 watch NO KXHYPE15M-26DEC122030-30 edge +0.139 ask 0.45 x59.0 limit 0.46 | 25 ms later ask 0.45 -> would_fill 2.0/2
+01:27:05 alive: 294977 book msgs, 388 price msgs in 5 min | books 5/5 | mode watch
+01:30:21 kalshi: subscribed KXNEAR15M-26DEC122045-45
+01:30:41 kalshi: subscribed KXHYPE15M-26DEC122045-45, KXZEC15M-26DEC122045-45
+01:31:01 kalshi: subscribed KXBNB15M-26DEC122045-45, KXDOGE15M-26DEC122045-45
+01:31:09 watch NO KXDOGE15M-26DEC122045-45 edge +0.129 ask 0.35 x7.0 limit 0.35 | 32 ms later ask 0.35 -> would_fill 2.0/2
+01:32:05 alive: 210268 book msgs, 372 price msgs in 5 min | books 5/5 | mode watch
+01:32:15 watch NO KXBNB15M-26DEC122045-45 edge +0.124 ask 0.37 x26.0 limit 0.37 | 25 ms later ask 0.38 -> would_miss 0.0/2
+01:32:30 watch NO KXBNB15M-26DEC122045-45 edge +0.125 ask 0.37 x125.0 limit 0.37 | 35 ms later ask 0.37 -> would_fill 2.0/2
+01:36:06 watch NO KXHYPE15M-26DEC122045-45 edge +0.131 ask 0.38 x170.38 limit 0.39 | 23 ms later ask 0.4 -> would_miss 0.0/2
+01:37:05 alive: 238664 book msgs, 326 price msgs in 5 min | books 5/5 | mode watch
+01:37:25 watch NO KXHYPE15M-26DEC122045-45 edge +0.125 ask 0.39 x71.0 limit 0.39 | 23 ms later ask 0.39 -> would_fill 2.0/2
+01:42:05 alive: 257575 book msgs, 290 price msgs in 5 min | books 5/5 | mode watch
+01:42:24 watch YES KXZEC15M-26DEC122045-45 edge +0.121 ask 0.16 x185.25 limit 0.16 | 25 ms later ask 0.16 -> would_fill 6.0/6
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $111.15 | $1.0/trade, daily loss cap $75.0, max 10 open, max price 0.5
+01:42:47 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+01:42:47 coinbase stream connected
+01:42:47 kalshi stream connected
+01:42:47 kalshi: subscribed KXBNB15M-26DEC122045-45, KXDOGE15M-26DEC122045-45, KXHYPE15M-26DEC122045-45, KXNEAR15M-26DEC122045-45, KXZEC15M-26DEC122045-45
+  $$$ LIVE settled KXBNB15M-26DEC122045-45: LOST -0.89
+  $$$ LIVE settled KXNEAR15M-26DEC122045-45: WON +1.09
+  $$$ LIVE settled KXDOGE15M-26DEC122045-45: WON +1.03
+01:45:21 kalshi: subscribed KXZEC15M-26DEC122100-00
+01:45:41 kalshi: subscribed KXBNB15M-26DEC122100-00, KXDOGE15M-26DEC122100-00, KXHYPE15M-26DEC122100-00, KXNEAR15M-26DEC122100-00
+  $$$ LIVE YES KXBNB15M-26DEC122100-00: filled 3/3 @ 0.33 (fees 0.0465)
+01:46:00 LIVE YES KXBNB15M-26DEC122100-00 ask 0.32 limit 0.35 -> filled 3.0 @ 0.33 (87 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC122100-00: filled 2/2 @ 0.47 (fees 0.0348)
+01:46:35 LIVE NO KXDOGE15M-26DEC122100-00 ask 0.47 limit 0.47 -> filled 2.0 @ 0.47 (64 ms)
+01:47:47 alive: 173648 book msgs, 345 price msgs in 5 min | books 5/5 | mode LIVE
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $113.14 | $1.0/trade, daily loss cap $75.0, max 10 open, max price 0.5
+01:50:54 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+01:50:54 kalshi stream connected
+01:50:54 kalshi: subscribed KXBNB15M-26DEC122100-00, KXDOGE15M-26DEC122100-00, KXHYPE15M-26DEC122100-00, KXNEAR15M-26DEC122100-00, KXZEC15M-26DEC122100-00
+01:50:54 coinbase stream connected
+  $$$ LIVE YES KXNEAR15M-26DEC122100-00: filled 2/2 @ 0.34 (fees 0.0314)
+01:51:08 LIVE YES KXNEAR15M-26DEC122100-00 ask 0.34 limit 0.36 -> filled 2.0 @ 0.34 (67 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC122100-00: filled 1/1 @ 0.47 (fees 0.0175)
+01:52:00 LIVE NO KXHYPE15M-26DEC122100-00 ask 0.52 limit 0.53 -> filled 1.0 @ 0.47 (72 ms)
+  $$$ LIVE NO KXZEC15M-26DEC122100-00: filled 2/2 @ 0.36 (fees 0.0322)
+01:52:05 LIVE NO KXZEC15M-26DEC122100-00 ask 0.36 limit 0.36 -> filled 2.0 @ 0.36 (71 ms)
+01:55:54 alive: 223352 book msgs, 353 price msgs in 5 min | books 5/5 | mode LIVE
+02:00:21 kalshi: subscribed KXDOGE15M-26DEC122115-15, KXNEAR15M-26DEC122115-15, KXZEC15M-26DEC122115-15
+  $$$ LIVE settled KXBNB15M-26DEC122100-00: WON +1.96
+  $$$ LIVE settled KXDOGE15M-26DEC122100-00: LOST -0.97
+  $$$ LIVE settled KXNEAR15M-26DEC122100-00: WON +1.29
+  $$$ LIVE settled KXHYPE15M-26DEC122100-00: LOST -0.49
+  $$$ LIVE settled KXZEC15M-26DEC122100-00: LOST -0.75
+02:00:41 kalshi: subscribed KXBNB15M-26DEC122115-15, KXHYPE15M-26DEC122115-15
+02:00:54 alive: 221114 book msgs, 476 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC122115-15: filled 3/3 @ 0.3 (fees 0.0441)
+02:01:00 LIVE YES KXDOGE15M-26DEC122115-15 ask 0.3 limit 0.32 -> filled 3.0 @ 0.3 (143 ms)
+  $$$ LIVE YES KXBNB15M-26DEC122115-15: filled 4/4 @ 0.23 (fees 0.0496)
+02:01:00 LIVE YES KXBNB15M-26DEC122115-15 ask 0.23 limit 0.28 -> filled 4.0 @ 0.23 (194 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC122115-15: filled 1/1 @ 0.56 (fees 0.0173)
+02:01:25 LIVE NO KXNEAR15M-26DEC122115-15 ask 0.56 limit 0.56 -> filled 1.0 @ 0.56 (34 ms)
+02:05:54 alive: 203075 book msgs, 442 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXZEC15M-26DEC122115-15: filled 2/2 @ 0.36 (fees 0.0322)
+02:10:11 LIVE YES KXZEC15M-26DEC122115-15 ask 0.36 limit 0.36 -> filled 2.0 @ 0.36 (152 ms)
+02:10:54 alive: 227477 book msgs, 287 price msgs in 5 min | books 5/5 | mode LIVE
+02:15:21 kalshi: subscribed KXHYPE15M-26DEC122130-30, KXZEC15M-26DEC122130-30
+  $$$ LIVE settled KXDOGE15M-26DEC122115-15: WON +2.06
+  $$$ LIVE settled KXBNB15M-26DEC122115-15: WON +3.03
+  $$$ LIVE settled KXNEAR15M-26DEC122115-15: LOST -0.58
+  $$$ LIVE settled KXZEC15M-26DEC122115-15: WON +1.25
+02:15:41 kalshi: subscribed KXBNB15M-26DEC122130-30
+02:15:54 alive: 174717 book msgs, 625 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC122130-30: filled 3/3 @ 0.32 (fees 0.0456)
+02:16:00 LIVE NO KXBNB15M-26DEC122130-30 ask 0.32 limit 0.35 -> filled 3.0 @ 0.32 (180 ms)
+02:16:01 kalshi: subscribed KXDOGE15M-26DEC122130-30, KXNEAR15M-26DEC122130-30
+  $$$ LIVE YES KXDOGE15M-26DEC122130-30: filled 2/2 @ 0.5 (fees 0.035)
+02:18:26 LIVE YES KXDOGE15M-26DEC122130-30 ask 0.5 limit 0.51 -> filled 2.0 @ 0.5 (57 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC122130-30: filled 3/3 @ 0.3 (fees 0.0441)
+02:20:28 LIVE NO KXNEAR15M-26DEC122130-30 ask 0.3 limit 0.31 -> filled 3.0 @ 0.3 (33 ms)
+02:20:54 alive: 172236 book msgs, 307 price msgs in 5 min | books 5/5 | mode LIVE
+02:25:54 alive: 225042 book msgs, 244 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC122130-30: filled 4/4 @ 0.18 (fees 0.0412)
+02:26:02 LIVE NO KXHYPE15M-26DEC122130-30 ask 0.22 limit 0.23 -> filled 4.0 @ 0.18 (203 ms)
+  $$$ LIVE NO KXZEC15M-26DEC122130-30: filled 7/7 @ 0.13 (fees 0.0553)
+02:27:49 LIVE NO KXZEC15M-26DEC122130-30 ask 0.13 limit 0.13 -> filled 7.0 @ 0.13 (31 ms)
+02:30:21 kalshi: subscribed KXBNB15M-26DEC122145-45
+  $$$ LIVE settled KXBNB15M-26DEC122130-30: LOST -1.01
+  $$$ LIVE settled KXDOGE15M-26DEC122130-30: WON +0.96
+  $$$ LIVE settled KXNEAR15M-26DEC122130-30: LOST -0.94
+  $$$ LIVE settled KXHYPE15M-26DEC122130-30: LOST -0.76
+  $$$ LIVE settled KXZEC15M-26DEC122130-30: LOST -0.97
+02:30:41 kalshi: subscribed KXDOGE15M-26DEC122145-45, KXHYPE15M-26DEC122145-45, KXNEAR15M-26DEC122145-45, KXZEC15M-26DEC122145-45
+02:30:54 alive: 177415 book msgs, 778 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC122145-45: filled 2/2 @ 0.44 (fees 0.0344)
+02:31:00 LIVE NO KXBNB15M-26DEC122145-45 ask 0.44 limit 0.44 -> filled 2.0 @ 0.44 (34 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC122145-45: filled 3/3 @ 0.3 (fees 0.0441)
+02:35:47 LIVE NO KXNEAR15M-26DEC122145-45 ask 0.3 limit 0.3 -> filled 3.0 @ 0.3 (121 ms)
+02:35:54 alive: 172083 book msgs, 432 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC122145-45: filled 1/1 @ 0.55 (fees 0.0174)
+02:37:27 LIVE NO KXDOGE15M-26DEC122145-45 ask 0.55 limit 0.57 -> filled 1.0 @ 0.55 (32 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC122145-45: filled 2/2 @ 0.5 (fees 0.035)
+02:39:07 LIVE NO KXHYPE15M-26DEC122145-45 ask 0.5 limit 0.5 -> filled 2.0 @ 0.5 (64 ms)
+02:40:54 alive: 212384 book msgs, 353 price msgs in 5 min | books 5/5 | mode LIVE
+02:45:21 kalshi: subscribed KXBNB15M-26DEC122200-00
+  $$$ LIVE settled KXBNB15M-26DEC122145-45: LOST -0.91
+  $$$ LIVE settled KXNEAR15M-26DEC122145-45: LOST -0.94
+  $$$ LIVE settled KXDOGE15M-26DEC122145-45: LOST -0.57
+  $$$ LIVE settled KXHYPE15M-26DEC122145-45: LOST -1.03
+02:45:41 kalshi: subscribed KXDOGE15M-26DEC122200-00, KXHYPE15M-26DEC122200-00, KXZEC15M-26DEC122200-00
+02:45:54 alive: 248894 book msgs, 349 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC122200-00: filled 1/1 @ 0.5136 (fees 0.0175)
+02:46:00 LIVE NO KXBNB15M-26DEC122200-00 ask 0.51 limit 0.52 -> filled 1.0 @ 0.5136 (219 ms)
+02:46:01 kalshi: subscribed KXNEAR15M-26DEC122200-00
+  $$$ LIVE YES KXDOGE15M-26DEC122200-00: filled 2/2 @ 0.35 (fees 0.0318)
+02:46:05 LIVE YES KXDOGE15M-26DEC122200-00 ask 0.35 limit 0.36 -> filled 2.0 @ 0.35 (29 ms)
+02:50:54 alive: 164092 book msgs, 621 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC122200-00: filled 2/2 @ 0.41 (fees 0.0338)
+02:53:04 LIVE NO KXNEAR15M-26DEC122200-00 ask 0.41 limit 0.41 -> filled 2.0 @ 0.41 (165 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC122200-00: filled 1/1 @ 0.53 (fees 0.0175)
+02:55:26 LIVE NO KXHYPE15M-26DEC122200-00 ask 0.57 limit 0.57 -> filled 1.0 @ 0.53 (39 ms)
+02:55:54 alive: 182362 book msgs, 391 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXZEC15M-26DEC122200-00: filled 1/1 @ 0.54 (fees 0.0174)
+02:57:56 LIVE YES KXZEC15M-26DEC122200-00 ask 0.52 limit 0.54 -> filled 1.0 @ 0.54 (37 ms)
+  $$$ LIVE settled KXNEAR15M-26DEC122200-00: WON +1.15
+03:00:21 kalshi: subscribed KXDOGE15M-26DEC122215-15
+  $$$ LIVE settled KXBNB15M-26DEC122200-00: LOST -0.53
+  $$$ LIVE settled KXDOGE15M-26DEC122200-00: LOST -0.73
+  $$$ LIVE settled KXHYPE15M-26DEC122200-00: WON +0.45
+  $$$ LIVE settled KXZEC15M-26DEC122200-00: LOST -0.56
+03:00:41 kalshi: subscribed KXBNB15M-26DEC122215-15, KXHYPE15M-26DEC122215-15, KXNEAR15M-26DEC122215-15
+03:00:54 alive: 232457 book msgs, 434 price msgs in 5 min | books 5/5 | mode LIVE
+03:01:01 kalshi: subscribed KXZEC15M-26DEC122215-15
+  $$$ LIVE NO KXHYPE15M-26DEC122215-15: filled 2/2 @ 0.47 (fees 0.0348)
+03:03:46 LIVE NO KXHYPE15M-26DEC122215-15 ask 0.47 limit 0.47 -> filled 2.0 @ 0.47 (132 ms)
+  $$$ LIVE NO KXBNB15M-26DEC122215-15: filled 4/4 @ 0.2 (fees 0.0448)
+03:04:13 LIVE NO KXBNB15M-26DEC122215-15 ask 0.2 limit 0.21 -> filled 4.0 @ 0.2 (84 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC122215-15: filled 5/5 @ 0.19 (fees 0.0535)
+03:04:18 LIVE NO KXDOGE15M-26DEC122215-15 ask 0.19 limit 0.19 -> filled 5.0 @ 0.19 (61 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC122215-15: filled 2/2 @ 0.38 (fees 0.033)
+03:04:34 LIVE NO KXNEAR15M-26DEC122215-15 ask 0.38 limit 0.39 -> filled 2.0 @ 0.38 (61 ms)
+03:05:54 alive: 254596 book msgs, 449 price msgs in 5 min | books 5/5 | mode LIVE
+03:10:54 alive: 309992 book msgs, 641 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXZEC15M-26DEC122215-15: filled 7/7 @ 0.14 (fees 0.0588)
+03:11:47 LIVE YES KXZEC15M-26DEC122215-15 ask 0.14 limit 0.14 -> filled 7.0 @ 0.14 (91 ms)
+  $$$ LIVE settled KXHYPE15M-26DEC122215-15: LOST -0.97
+  $$$ LIVE settled KXZEC15M-26DEC122215-15: LOST -1.04
+03:15:21 kalshi: subscribed KXZEC15M-26DEC122230-30
+  $$$ LIVE settled KXBNB15M-26DEC122215-15: LOST -0.84
+  $$$ LIVE settled KXDOGE15M-26DEC122215-15: LOST -1.00
+  $$$ LIVE settled KXNEAR15M-26DEC122215-15: WON +1.21
+03:15:41 kalshi: subscribed KXBNB15M-26DEC122230-30, KXDOGE15M-26DEC122230-30, KXHYPE15M-26DEC122230-30, KXNEAR15M-26DEC122230-30
+03:15:54 alive: 265594 book msgs, 436 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC122230-30: filled 3/3 @ 0.32 (fees 0.0456)
+03:16:00 LIVE YES KXDOGE15M-26DEC122230-30 ask 0.32 limit 0.35 -> filled 3.0 @ 0.32 (191 ms)
+  $$$ LIVE NO KXBNB15M-26DEC122230-30: filled 1/1 @ 0.53 (fees 0.0175)
+03:16:03 LIVE NO KXBNB15M-26DEC122230-30 ask 0.53 limit 0.53 -> filled 1.0 @ 0.53 (65 ms)
+03:20:54 alive: 178771 book msgs, 402 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXHYPE15M-26DEC122230-30: filled 4/4 @ 0.24 (fees 0.0508)
+03:24:13 LIVE YES KXHYPE15M-26DEC122230-30 ask 0.24 limit 0.24 -> filled 4.0 @ 0.24 (143 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC122230-30: filled 1/1 @ 0.56 (fees 0.0173)
+03:25:17 LIVE NO KXNEAR15M-26DEC122230-30 ask 0.56 limit 0.59 -> filled 1.0 @ 0.56 (38 ms)
+  $$$ LIVE YES KXZEC15M-26DEC122230-30: filled 3/3 @ 0.33 (fees 0.0465)
+03:25:33 LIVE YES KXZEC15M-26DEC122230-30 ask 0.33 limit 0.34 -> filled 3.0 @ 0.33 (36 ms)
+03:25:54 alive: 224763 book msgs, 418 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXZEC15M-26DEC122230-30: LOST -1.04
+03:30:21 kalshi: subscribed KXHYPE15M-26DEC122245-45, KXNEAR15M-26DEC122245-45
+  $$$ LIVE settled KXDOGE15M-26DEC122230-30: LOST -1.01
+  $$$ LIVE settled KXBNB15M-26DEC122230-30: WON +0.45
+  $$$ LIVE settled KXHYPE15M-26DEC122230-30: WON +2.99
+  $$$ LIVE settled KXNEAR15M-26DEC122230-30: LOST -0.58
+03:30:41 kalshi: subscribed KXZEC15M-26DEC122245-45
+03:30:54 alive: 186103 book msgs, 431 price msgs in 5 min | books 5/5 | mode LIVE
+03:31:01 kalshi: subscribed KXBNB15M-26DEC122245-45, KXDOGE15M-26DEC122245-45
+  $$$ LIVE NO KXBNB15M-26DEC122245-45: filled 4/4 @ 0.2 (fees 0.0448)
+03:31:02 LIVE NO KXBNB15M-26DEC122245-45 ask 0.2 limit 0.2 -> filled 4.0 @ 0.2 (170 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC122245-45: filled 2/2 @ 0.34 (fees 0.0314)
+03:31:58 LIVE NO KXNEAR15M-26DEC122245-45 ask 0.35 limit 0.35 -> filled 2.0 @ 0.34 (38 ms)
+03:35:54 alive: 227616 book msgs, 754 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC122245-45: filled 11/11 @ 0.09 (fees 0.0627)
+03:38:43 LIVE NO KXDOGE15M-26DEC122245-45 ask 0.09 limit 0.12 -> filled 11.0 @ 0.09 (105 ms)
+03:40:54 alive: 223527 book msgs, 352 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC122245-45: filled 3/3 @ 0.26 (fees 0.0405)
+03:41:41 LIVE NO KXHYPE15M-26DEC122245-45 ask 0.28 limit 0.29 -> filled 3.0 @ 0.26 (66 ms)
+  $$$ LIVE NO KXZEC15M-26DEC122245-45: filled 4/4 @ 0.23 (fees 0.0496)
+03:41:43 LIVE NO KXZEC15M-26DEC122245-45 ask 0.24 limit 0.24 -> filled 4.0 @ 0.23 (66 ms)
+  $$$ LIVE settled KXBNB15M-26DEC122245-45: LOST -0.84
+  $$$ LIVE settled KXNEAR15M-26DEC122245-45: WON +1.29
+  $$$ LIVE settled KXDOGE15M-26DEC122245-45: WON +9.95
+  $$$ LIVE settled KXZEC15M-26DEC122245-45: WON +3.03
+03:45:21 kalshi: subscribed KXHYPE15M-26DEC122300-00, KXNEAR15M-26DEC122300-00
+03:45:41 kalshi: subscribed KXBNB15M-26DEC122300-00, KXDOGE15M-26DEC122300-00, KXZEC15M-26DEC122300-00
+  $$$ LIVE settled KXHYPE15M-26DEC122245-45: WON +2.18
+03:45:54 alive: 215771 book msgs, 576 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC122300-00: filled 1/1 @ 0.6 (fees 0.0168)
+03:48:00 LIVE NO KXBNB15M-26DEC122300-00 ask 0.6 limit 0.6 -> filled 1.0 @ 0.6 (164 ms)
+  $$$ LIVE YES KXDOGE15M-26DEC122300-00: filled 3/3 @ 0.29 (fees 0.0432)
+03:50:03 LIVE YES KXDOGE15M-26DEC122300-00 ask 0.3 limit 0.3 -> filled 3.0 @ 0.29 (80 ms)
+03:50:54 alive: 185289 book msgs, 800 price msgs in 5 min | books 5/5 | mode LIVE
+03:55:54 alive: 243101 book msgs, 790 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC122300-00: WON +0.38
+  $$$ LIVE settled KXDOGE15M-26DEC122300-00: LOST -0.91
+04:00:21 kalshi: subscribed KXDOGE15M-26DEC122315-15, KXNEAR15M-26DEC122315-15, KXZEC15M-26DEC122315-15
+04:00:41 kalshi: subscribed KXBNB15M-26DEC122315-15, KXHYPE15M-26DEC122315-15
+04:00:54 alive: 61347 book msgs, 419 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC122315-15: filled 2/2 @ 0.39 (fees 0.0334)
+04:01:00 LIVE NO KXBNB15M-26DEC122315-15 ask 0.39 limit 0.46 -> filled 2.0 @ 0.39 (135 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC122315-15: filled 3/3 @ 0.29 (fees 0.0432)
+04:01:45 LIVE NO KXDOGE15M-26DEC122315-15 ask 0.29 limit 0.3 -> filled 3.0 @ 0.29 (41 ms)
+  $$$ LIVE YES KXHYPE15M-26DEC122315-15: filled 1/1 @ 0.6 (fees 0.0168)
+04:02:21 LIVE YES KXHYPE15M-26DEC122315-15 ask 0.6 limit 0.6 -> filled 1.0 @ 0.6 (65 ms)
+04:05:54 alive: 200145 book msgs, 602 price msgs in 5 min | books 5/5 | mode LIVE
+04:10:54 alive: 253606 book msgs, 310 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC122315-15: LOST -0.91
+  $$$ LIVE settled KXHYPE15M-26DEC122315-15: WON +0.38
+04:15:21 kalshi: subscribed KXNEAR15M-26DEC122330-30, KXZEC15M-26DEC122330-30
+04:15:41 kalshi: subscribed KXBNB15M-26DEC122330-30, KXDOGE15M-26DEC122330-30, KXHYPE15M-26DEC122330-30
+  $$$ LIVE settled KXBNB15M-26DEC122315-15: WON +1.19
+04:15:54 alive: 77435 book msgs, 622 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC122330-30: filled 4/4 @ 0.25 (fees 0.0524)
+04:16:29 LIVE NO KXBNB15M-26DEC122330-30 ask 0.25 limit 0.25 -> filled 4.0 @ 0.25 (143 ms)
+  $$$ LIVE YES KXNEAR15M-26DEC122330-30: filled 2/2 @ 0.4 (fees 0.0336)
+04:18:44 LIVE YES KXNEAR15M-26DEC122330-30 ask 0.4 limit 0.4 -> filled 2.0 @ 0.4 (54 ms)
+  $$$ LIVE YES KXDOGE15M-26DEC122330-30: filled 0.01/1 @ 0.58 (fees 0.0002)
+04:19:34 LIVE YES KXDOGE15M-26DEC122330-30 ask 0.58 limit 0.58 -> filled 0.01 @ 0.58 (70 ms)
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $127.55 | $2.0/trade, daily loss cap $75.0, max 10 open, max price 0.5
+04:20:38 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+04:20:39 coinbase stream connected
+04:20:39 kalshi stream connected
+04:20:39 kalshi: subscribed KXBNB15M-26DEC122330-30, KXDOGE15M-26DEC122330-30, KXHYPE15M-26DEC122330-30, KXNEAR15M-26DEC122330-30, KXZEC15M-26DEC122330-30
+  $$$ LIVE YES KXZEC15M-26DEC122330-30: filled 5/5 @ 0.3639 (fees 0.081)
+04:24:19 LIVE YES KXZEC15M-26DEC122330-30 ask 0.36 limit 0.37 -> filled 5.0 @ 0.3639 (71 ms)
+04:25:38 alive: 199577 book msgs, 247 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC122330-30: LOST -1.05
+  $$$ LIVE settled KXNEAR15M-26DEC122330-30: LOST -0.83
+  $$$ LIVE settled KXZEC15M-26DEC122330-30: WON +3.10
+04:30:38 alive: 285763 book msgs, 638 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC122330-30: LOST -0.01
+04:30:41 kalshi: subscribed KXDOGE15M-26DEC122345-45, KXHYPE15M-26DEC122345-45, KXNEAR15M-26DEC122345-45, KXZEC15M-26DEC122345-45
+04:31:01 kalshi: subscribed KXBNB15M-26DEC122345-45
+  $$$ LIVE NO KXDOGE15M-26DEC122345-45: filled 4/4 @ 0.42 (fees 0.068)
+04:31:02 LIVE NO KXDOGE15M-26DEC122345-45 ask 0.42 limit 0.43 -> filled 4.0 @ 0.42 (144 ms)
+  $$$ LIVE NO KXBNB15M-26DEC122345-45: filled 5/5 @ 0.39 (fees 0.083)
+04:31:50 LIVE NO KXBNB15M-26DEC122345-45 ask 0.39 limit 0.39 -> filled 5.0 @ 0.39 (33 ms)
+  $$$ LIVE YES KXHYPE15M-26DEC122345-45: filled 4/4 @ 0.5 (fees 0.07)
+04:32:08 LIVE YES KXHYPE15M-26DEC122345-45 ask 0.5 limit 0.6 -> filled 4.0 @ 0.5 (72 ms)
+04:35:38 alive: 203133 book msgs, 601 price msgs in 5 min | books 5/5 | mode LIVE
+04:40:38 alive: 242409 book msgs, 516 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC122345-45: LOST -1.75
+  $$$ LIVE settled KXBNB15M-26DEC122345-45: LOST -2.03
+  $$$ LIVE settled KXHYPE15M-26DEC122345-45: WON +1.93
+04:45:21 kalshi: subscribed KXNEAR15M-26DEC130000-00, KXZEC15M-26DEC130000-00
+04:45:38 alive: 179780 book msgs, 601 price msgs in 5 min | books 5/5 | mode LIVE
+04:45:41 kalshi: subscribed KXDOGE15M-26DEC130000-00, KXHYPE15M-26DEC130000-00
+  $$$ LIVE YES KXHYPE15M-26DEC130000-00: filled 3/3 @ 0.56 (fees 0.0516)
+04:46:00 LIVE YES KXHYPE15M-26DEC130000-00 ask 0.55 limit 0.6 -> filled 3.0 @ 0.56 (146 ms)
+04:46:01 kalshi: subscribed KXBNB15M-26DEC130000-00
+  $$$ LIVE NO KXBNB15M-26DEC130000-00: filled 5/5 @ 0.36 (fees 0.0805)
+04:47:24 LIVE NO KXBNB15M-26DEC130000-00 ask 0.36 limit 0.36 -> filled 5.0 @ 0.36 (69 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130000-00: filled 5/5 @ 0.38 (fees 0.0825)
+04:48:16 LIVE NO KXDOGE15M-26DEC130000-00 ask 0.38 limit 0.38 -> filled 5.0 @ 0.38 (34 ms)
+04:50:38 alive: 232197 book msgs, 735 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC130000-00: filled 14/14 @ 0.13 (fees 0.1106)
+04:53:44 LIVE NO KXNEAR15M-26DEC130000-00 ask 0.14 limit 0.14 -> filled 14.0 @ 0.13 (96 ms)
+04:55:38 alive: 292216 book msgs, 771 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXHYPE15M-26DEC130000-00: WON +1.27
+  $$$ LIVE settled KXDOGE15M-26DEC130000-00: WON +3.02
+  $$$ LIVE settled KXNEAR15M-26DEC130000-00: WON +12.07
+05:00:21 kalshi: subscribed KXNEAR15M-26DEC130015-15
+05:00:38 alive: 189464 book msgs, 402 price msgs in 5 min | books 5/5 | mode LIVE
+05:00:41 kalshi: subscribed KXDOGE15M-26DEC130015-15, KXHYPE15M-26DEC130015-15, KXZEC15M-26DEC130015-15
+  $$$ LIVE settled KXBNB15M-26DEC130000-00: LOST -1.88
+05:01:01 kalshi: subscribed KXBNB15M-26DEC130015-15
+  $$$ LIVE NO KXHYPE15M-26DEC130015-15: filled 4/4 @ 0.43 (fees 0.0684)
+05:05:37 LIVE NO KXHYPE15M-26DEC130015-15 ask 0.43 limit 0.43 -> filled 4.0 @ 0.43 (142 ms)
+05:05:38 alive: 326734 book msgs, 2989 price msgs in 5 min | books 5/5 | mode LIVE
+05:10:38 alive: 227268 book msgs, 1124 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXHYPE15M-26DEC130015-15: LOST -1.79
+05:15:21 kalshi: subscribed KXDOGE15M-26DEC130030-30, KXNEAR15M-26DEC130030-30
+05:15:38 alive: 165460 book msgs, 667 price msgs in 5 min | books 5/5 | mode LIVE
+05:15:41 kalshi: subscribed KXBNB15M-26DEC130030-30, KXHYPE15M-26DEC130030-30, KXZEC15M-26DEC130030-30
+  $$$ LIVE YES KXDOGE15M-26DEC130030-30: filled 4/4 @ 0.4 (fees 0.0672)
+05:18:06 LIVE YES KXDOGE15M-26DEC130030-30 ask 0.4 limit 0.4 -> filled 4.0 @ 0.4 (118 ms)
+05:20:38 alive: 255313 book msgs, 936 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC130030-30: filled 5/5 @ 0.37 (fees 0.0815)
+05:21:52 LIVE NO KXBNB15M-26DEC130030-30 ask 0.37 limit 0.37 -> filled 5.0 @ 0.37 (67 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC130030-30: filled 5/5 @ 0.34 (fees 0.0785)
+05:24:20 LIVE NO KXHYPE15M-26DEC130030-30 ask 0.39 limit 0.41 -> filled 5.0 @ 0.34 (34 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130030-30: filled 6/6 @ 0.33 (fees 0.0924)
+05:25:06 LIVE NO KXNEAR15M-26DEC130030-30 ask 0.33 limit 0.34 -> filled 6.0 @ 0.33 (40 ms)
+05:25:38 alive: 300897 book msgs, 614 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXZEC15M-26DEC130030-30: filled 7/7 @ 0.28 (fees 0.0987)
+05:26:20 LIVE NO KXZEC15M-26DEC130030-30 ask 0.28 limit 0.28 -> filled 7.0 @ 0.28 (35 ms)
+  $$$ LIVE settled KXDOGE15M-26DEC130030-30: LOST -1.67
+  $$$ LIVE settled KXBNB15M-26DEC130030-30: WON +3.07
+  $$$ LIVE settled KXHYPE15M-26DEC130030-30: LOST -1.78
+  $$$ LIVE settled KXNEAR15M-26DEC130030-30: LOST -2.07
+  $$$ LIVE settled KXZEC15M-26DEC130030-30: LOST -2.06
+05:30:21 kalshi: subscribed KXDOGE15M-26DEC130045-45
+05:30:38 alive: 310701 book msgs, 2134 price msgs in 5 min | books 5/5 | mode LIVE
+05:30:41 kalshi: subscribed KXBNB15M-26DEC130045-45, KXHYPE15M-26DEC130045-45, KXZEC15M-26DEC130045-45
+05:31:01 kalshi: subscribed KXNEAR15M-26DEC130045-45
+05:35:38 alive: 266075 book msgs, 1260 price msgs in 5 min | books 5/5 | mode LIVE
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $136.97 | $5.0/trade, daily loss cap $110.0, max 10 open, max price 0.5
+05:37:22 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+05:37:22 coinbase stream connected
+05:37:22 kalshi stream connected
+05:37:22 kalshi: subscribed KXBNB15M-26DEC130045-45, KXDOGE15M-26DEC130045-45, KXHYPE15M-26DEC130045-45, KXNEAR15M-26DEC130045-45, KXZEC15M-26DEC130045-45
+  $$$ LIVE YES KXNEAR15M-26DEC130045-45: filled 21/21 @ 0.23 (fees 0.2604)
+05:38:05 LIVE YES KXNEAR15M-26DEC130045-45 ask 0.23 limit 0.23 -> filled 21.0 @ 0.23 (32 ms)
+  $$$ LIVE YES KXBNB15M-26DEC130045-45: filled 35/35 @ 0.14 (fees 0.294)
+05:38:06 LIVE YES KXBNB15M-26DEC130045-45 ask 0.14 limit 0.14 -> filled 35.0 @ 0.14 (65 ms)
+  $$$ LIVE YES KXDOGE15M-26DEC130045-45: filled 13/13 @ 0.38 (fees 0.2132)
+05:39:05 LIVE YES KXDOGE15M-26DEC130045-45 ask 0.38 limit 0.38 -> filled 13.0 @ 0.38 (67 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC130045-45: filled 18/18 @ 0.27 (fees 0.2484)
+05:39:11 LIVE NO KXHYPE15M-26DEC130045-45 ask 0.27 limit 0.27 -> filled 18.0 @ 0.27 (65 ms)
+  $$$ LIVE YES KXZEC15M-26DEC130045-45: filled 38/38 @ 0.13 (fees 0.3002)
+05:41:01 LIVE YES KXZEC15M-26DEC130045-45 ask 0.13 limit 0.13 -> filled 38.0 @ 0.13 (78 ms)
+05:42:22 alive: 320310 book msgs, 700 price msgs in 5 min | books 5/5 | mode LIVE
+05:45:21 kalshi: subscribed KXBNB15M-26DEC130100-00
+  $$$ LIVE settled KXNEAR15M-26DEC130045-45: LOST -5.09
+  $$$ LIVE settled KXBNB15M-26DEC130045-45: LOST -5.19
+  $$$ LIVE settled KXDOGE15M-26DEC130045-45: LOST -5.15
+  $$$ LIVE settled KXHYPE15M-26DEC130045-45: WON +12.89
+  $$$ LIVE settled KXZEC15M-26DEC130045-45: LOST -5.24
+05:45:41 kalshi: subscribed KXHYPE15M-26DEC130100-00
+05:46:01 kalshi: subscribed KXDOGE15M-26DEC130100-00, KXNEAR15M-26DEC130100-00, KXZEC15M-26DEC130100-00
+  $$$ LIVE YES KXDOGE15M-26DEC130100-00: filled 15/15 @ 0.33 (fees 0.231)
+05:47:19 LIVE YES KXDOGE15M-26DEC130100-00 ask 0.33 limit 0.35 -> filled 15.0 @ 0.33 (146 ms)
+05:47:22 alive: 232810 book msgs, 1066 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC130100-00: filled 18/18 @ 0.27 (fees 0.2484)
+05:49:50 LIVE NO KXBNB15M-26DEC130100-00 ask 0.27 limit 0.29 -> filled 18.0 @ 0.27 (64 ms)
+05:52:22 alive: 279871 book msgs, 622 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXZEC15M-26DEC130100-00: filled 20/20 @ 0.24 (fees 0.254)
+05:55:36 LIVE NO KXZEC15M-26DEC130100-00 ask 0.24 limit 0.24 -> filled 20.0 @ 0.24 (120 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130100-00: filled 13/13 @ 0.37 (fees 0.2119)
+05:57:19 LIVE NO KXNEAR15M-26DEC130100-00 ask 0.37 limit 0.43 -> filled 13.0 @ 0.37 (65 ms)
+05:57:22 alive: 299251 book msgs, 659 price msgs in 5 min | books 5/5 | mode LIVE
+06:00:21 kalshi: subscribed KXZEC15M-26DEC130115-15
+  $$$ LIVE settled KXDOGE15M-26DEC130100-00: LOST -5.18
+  $$$ LIVE settled KXBNB15M-26DEC130100-00: WON +12.89
+  $$$ LIVE settled KXZEC15M-26DEC130100-00: LOST -5.05
+  $$$ LIVE settled KXNEAR15M-26DEC130100-00: LOST -5.02
+06:00:41 kalshi: subscribed KXBNB15M-26DEC130115-15, KXDOGE15M-26DEC130115-15, KXHYPE15M-26DEC130115-15, KXNEAR15M-26DEC130115-15
+  $$$ LIVE NO KXDOGE15M-26DEC130115-15: filled 13/13 @ 0.37 (fees 0.2119)
+06:01:45 LIVE NO KXDOGE15M-26DEC130115-15 ask 0.37 limit 0.37 -> filled 13.0 @ 0.37 (105 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130115-15: filled 18/18 @ 0.27 (fees 0.2484)
+06:02:01 LIVE NO KXBNB15M-26DEC130115-15 ask 0.27 limit 0.28 -> filled 18.0 @ 0.27 (41 ms)
+06:02:22 alive: 250400 book msgs, 523 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130115-15: filled 0/20 @  (fees 0.0)
+06:05:03 LIVE NO KXHYPE15M-26DEC130115-15 ask 0.24 limit 0.24 -> missed 0.0 @  (72 ms)
+06:07:22 alive: 250279 book msgs, 521 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130115-15: filled 16/16 @ 0.29 (fees 0.2304)
+06:07:31 LIVE NO KXHYPE15M-26DEC130115-15 ask 0.3 limit 0.3 -> filled 16.0 @ 0.29 (35 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130115-15: filled 0/12 @  (fees 0.0)
+06:08:11 LIVE NO KXZEC15M-26DEC130115-15 ask 0.39 limit 0.39 -> missed 0.0 @  (66 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130115-15: filled 11/11 @ 0.45 (fees 0.1903)
+06:09:12 LIVE NO KXNEAR15M-26DEC130115-15 ask 0.45 limit 0.45 -> filled 11.0 @ 0.45 (36 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130115-15: filled 13/13 @ 0.34 (fees 0.2041)
+06:09:23 LIVE NO KXZEC15M-26DEC130115-15 ask 0.37 limit 0.37 -> filled 13.0 @ 0.34 (46 ms)
+06:12:22 alive: 327022 book msgs, 645 price msgs in 5 min | books 5/5 | mode LIVE
+06:15:21 kalshi: subscribed KXNEAR15M-26DEC130130-30
+  $$$ LIVE settled KXDOGE15M-26DEC130115-15: LOST -5.02
+  $$$ LIVE settled KXBNB15M-26DEC130115-15: LOST -5.11
+  $$$ LIVE settled KXHYPE15M-26DEC130115-15: LOST -4.87
+  $$$ LIVE settled KXNEAR15M-26DEC130115-15: WON +5.86
+  $$$ LIVE settled KXZEC15M-26DEC130115-15: LOST -4.62
+06:15:41 kalshi: subscribed KXBNB15M-26DEC130130-30, KXDOGE15M-26DEC130130-30, KXHYPE15M-26DEC130130-30
+06:16:01 kalshi: subscribed KXZEC15M-26DEC130130-30
+  $$$ LIVE NO KXBNB15M-26DEC130130-30: filled 15/15 @ 0.32 (fees 0.228)
+06:16:24 LIVE NO KXBNB15M-26DEC130130-30 ask 0.32 limit 0.33 -> filled 15.0 @ 0.32 (212 ms)
+06:17:22 alive: 268984 book msgs, 550 price msgs in 5 min | books 5/5 | mode LIVE
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $157.02 | $5.0/trade, daily loss cap $110.0, max 10 open, max price 0.5
+06:20:19 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+06:20:20 coinbase stream connected
+06:20:20 kalshi stream connected
+06:20:20 kalshi: subscribed KXBNB15M-26DEC130130-30, KXDOGE15M-26DEC130130-30, KXHYPE15M-26DEC130130-30, KXNEAR15M-26DEC130130-30, KXZEC15M-26DEC130130-30
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $157.02 | $5.0/trade, daily loss cap $110.0, max 10 open, max price 0.5
+06:22:18 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+06:22:19 coinbase stream connected
+06:22:19 kalshi stream connected
+06:22:19 kalshi: subscribed KXBNB15M-26DEC130130-30, KXDOGE15M-26DEC130130-30, KXHYPE15M-26DEC130130-30, KXNEAR15M-26DEC130130-30, KXZEC15M-26DEC130130-30
+  $$$ LIVE NO KXNEAR15M-26DEC130130-30: filled 9/9 @ 0.51 (fees 0.1575)
+06:22:30 LIVE NO KXNEAR15M-26DEC130130-30 ask 0.51 limit 0.52 -> filled 9.0 @ 0.51 (36 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130130-30: filled 26/26 @ 0.19 (fees 0.2782)
+06:23:21 LIVE NO KXDOGE15M-26DEC130130-30 ask 0.19 limit 0.19 -> filled 26.0 @ 0.19 (85 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC130130-30: filled 17/17 @ 0.27 (fees 0.2346)
+06:25:20 LIVE NO KXHYPE15M-26DEC130130-30 ask 0.29 limit 0.29 -> filled 17.0 @ 0.27 (75 ms)
+06:27:18 alive: 349705 book msgs, 618 price msgs in 5 min | books 5/5 | mode LIVE
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $201.03 | $5.0/trade, daily loss cap $150.0, max 10 open, max price 0.5
+06:29:01 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+06:29:01 coinbase stream connected
+06:29:01 kalshi stream connected
+06:29:01 kalshi: subscribed KXBNB15M-26DEC130130-30, KXDOGE15M-26DEC130130-30, KXHYPE15M-26DEC130130-30, KXNEAR15M-26DEC130130-30, KXZEC15M-26DEC130130-30
+06:30:21 kalshi: subscribed KXNEAR15M-26DEC130145-45
+  $$$ LIVE settled KXBNB15M-26DEC130130-30: LOST -5.03
+  $$$ LIVE settled KXNEAR15M-26DEC130130-30: WON +4.25
+  $$$ LIVE settled KXDOGE15M-26DEC130130-30: LOST -5.22
+  $$$ LIVE settled KXHYPE15M-26DEC130130-30: LOST -4.82
+06:30:41 kalshi: subscribed KXBNB15M-26DEC130145-45, KXDOGE15M-26DEC130145-45, KXZEC15M-26DEC130145-45
+06:31:01 kalshi: subscribed KXHYPE15M-26DEC130145-45
+  $$$ LIVE YES KXBNB15M-26DEC130145-45: filled 22/22 @ 0.22 (fees 0.264)
+06:31:07 LIVE YES KXBNB15M-26DEC130145-45 ask 0.22 limit 0.22 -> filled 22.0 @ 0.22 (32 ms)
+06:34:01 alive: 186159 book msgs, 700 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXHYPE15M-26DEC130145-45: filled 35/35 @ 0.14 (fees 0.294)
+06:38:23 LIVE YES KXHYPE15M-26DEC130145-45 ask 0.14 limit 0.14 -> filled 35.0 @ 0.14 (107 ms)
+06:39:01 alive: 272632 book msgs, 524 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXNEAR15M-26DEC130145-45: filled 20/20 @ 0.24 (fees 0.254)
+06:39:17 LIVE YES KXNEAR15M-26DEC130145-45 ask 0.24 limit 0.24 -> filled 20.0 @ 0.24 (61 ms)
+06:44:01 alive: 382417 book msgs, 659 price msgs in 5 min | books 5/5 | mode LIVE
+06:45:21 kalshi: subscribed KXDOGE15M-26DEC130200-00, KXHYPE15M-26DEC130200-00, KXNEAR15M-26DEC130200-00
+  $$$ LIVE settled KXBNB15M-26DEC130145-45: LOST -5.10
+  $$$ LIVE settled KXHYPE15M-26DEC130145-45: WON +29.81
+  $$$ LIVE settled KXNEAR15M-26DEC130145-45: LOST -5.05
+06:45:41 kalshi: subscribed KXZEC15M-26DEC130200-00
+06:46:01 kalshi: subscribed KXBNB15M-26DEC130200-00
+  $$$ LIVE NO KXBNB15M-26DEC130200-00: filled 10/10 @ 0.46 (fees 0.173)
+06:47:53 LIVE NO KXBNB15M-26DEC130200-00 ask 0.46 limit 0.46 -> filled 10.0 @ 0.46 (125 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130200-00: filled 15/15 @ 0.33 (fees 0.231)
+06:48:43 LIVE NO KXDOGE15M-26DEC130200-00 ask 0.33 limit 0.33 -> filled 15.0 @ 0.33 (75 ms)
+06:49:01 alive: 202814 book msgs, 561 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC130200-00: filled 12/12 @ 0.39 (fees 0.1992)
+06:51:05 LIVE NO KXNEAR15M-26DEC130200-00 ask 0.4 limit 0.4 -> filled 12.0 @ 0.39 (41 ms)
+06:54:01 alive: 284310 book msgs, 526 price msgs in 5 min | books 5/5 | mode LIVE
+06:59:01 alive: 350578 book msgs, 470 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130200-00: LOST -5.18
+07:00:21 kalshi: subscribed KXHYPE15M-26DEC130215-15, KXZEC15M-26DEC130215-15
+  $$$ LIVE settled KXBNB15M-26DEC130200-00: WON +5.23
+  $$$ LIVE settled KXNEAR15M-26DEC130200-00: WON +7.12
+07:00:41 kalshi: subscribed KXDOGE15M-26DEC130215-15, KXNEAR15M-26DEC130215-15
+07:01:01 kalshi: subscribed KXBNB15M-26DEC130215-15
+  $$$ LIVE NO KXBNB15M-26DEC130215-15: filled 9/9 @ 0.49 (fees 0.1575)
+07:02:31 LIVE NO KXBNB15M-26DEC130215-15 ask 0.51 limit 0.53 -> filled 9.0 @ 0.49 (208 ms)
+07:04:01 alive: 265041 book msgs, 1053 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130215-15: filled 11/11 @ 0.42 (fees 0.187)
+07:04:06 LIVE NO KXHYPE15M-26DEC130215-15 ask 0.42 limit 0.42 -> filled 11.0 @ 0.42 (32 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130215-15: filled 0/11 @  (fees 0.0)
+07:08:06 LIVE NO KXNEAR15M-26DEC130215-15 ask 0.43 limit 0.43 -> missed 0.0 @  (105 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130215-15: filled 11/11 @ 0.43 (fees 0.1881)
+07:08:10 LIVE NO KXNEAR15M-26DEC130215-15 ask 0.43 limit 0.43 -> filled 11.0 @ 0.43 (37 ms)
+07:09:01 alive: 198341 book msgs, 492 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC130215-15: filled 29/29 @ 0.17 (fees 0.2842)
+07:09:38 LIVE NO KXDOGE15M-26DEC130215-15 ask 0.17 limit 0.17 -> filled 29.0 @ 0.17 (66 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130215-15: filled 11/11 @ 0.42 (fees 0.187)
+07:10:32 LIVE NO KXZEC15M-26DEC130215-15 ask 0.42 limit 0.42 -> filled 11.0 @ 0.42 (37 ms)
+07:14:01 alive: 316986 book msgs, 282 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130215-15: LOST -5.21
+  $$$ LIVE settled KXZEC15M-26DEC130215-15: WON +6.19
+07:15:21 kalshi: subscribed KXBNB15M-26DEC130230-30, KXNEAR15M-26DEC130230-30, KXZEC15M-26DEC130230-30
+  $$$ LIVE settled KXBNB15M-26DEC130215-15: LOST -4.57
+  $$$ LIVE settled KXHYPE15M-26DEC130215-15: LOST -4.81
+  $$$ LIVE settled KXNEAR15M-26DEC130215-15: WON +6.08
+07:15:41 kalshi: subscribed KXDOGE15M-26DEC130230-30, KXHYPE15M-26DEC130230-30
+  $$$ LIVE NO KXBNB15M-26DEC130230-30: filled 14/14 @ 0.34 (fees 0.2198)
+07:16:26 LIVE NO KXBNB15M-26DEC130230-30 ask 0.34 limit 0.34 -> filled 14.0 @ 0.34 (134 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130230-30: filled 12/12 @ 0.4 (fees 0.2016)
+07:16:30 LIVE NO KXDOGE15M-26DEC130230-30 ask 0.4 limit 0.4 -> filled 12.0 @ 0.4 (62 ms)
+07:19:01 alive: 173057 book msgs, 285 price msgs in 5 min | books 5/5 | mode LIVE
+07:24:01 alive: 235143 book msgs, 389 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXZEC15M-26DEC130230-30: filled 11/14 @ 0.35 (fees 0.1749)
+07:24:20 LIVE NO KXZEC15M-26DEC130230-30 ask 0.35 limit 0.35 -> filled 11.0 @ 0.35 (108 ms)
+07:29:01 alive: 318702 book msgs, 409 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXZEC15M-26DEC130230-30: LOST -4.02
+07:30:21 kalshi: subscribed KXDOGE15M-26DEC130245-45, KXNEAR15M-26DEC130245-45
+  $$$ LIVE settled KXBNB15M-26DEC130230-30: LOST -4.98
+  $$$ LIVE settled KXDOGE15M-26DEC130230-30: LOST -5.00
+07:30:41 kalshi: subscribed KXZEC15M-26DEC130245-45
+07:31:01 kalshi: subscribed KXBNB15M-26DEC130245-45, KXHYPE15M-26DEC130245-45
+  $$$ LIVE NO KXBNB15M-26DEC130245-45: filled 11/11 @ 0.44 (fees 0.1892)
+07:31:02 LIVE NO KXBNB15M-26DEC130245-45 ask 0.44 limit 0.48 -> filled 11.0 @ 0.44 (218 ms)
+07:34:01 alive: 161799 book msgs, 845 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC130245-45: filled 23/23 @ 0.21 (fees 0.2668)
+07:35:27 LIVE NO KXDOGE15M-26DEC130245-45 ask 0.21 limit 0.21 -> filled 23.0 @ 0.21 (157 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC130245-45: filled 35/35 @ 0.1473 (fees 0.3045)
+07:37:46 LIVE NO KXHYPE15M-26DEC130245-45 ask 0.14 limit 0.15 -> filled 35.0 @ 0.1473 (34 ms)
+07:39:01 alive: 256448 book msgs, 605 price msgs in 5 min | books 5/5 | mode LIVE
+07:44:01 alive: 125091 book msgs, 776 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXHYPE15M-26DEC130245-45: LOST -5.46
+07:45:21 kalshi: subscribed KXDOGE15M-26DEC130300-00, KXNEAR15M-26DEC130300-00, KXZEC15M-26DEC130300-00
+  $$$ LIVE settled KXBNB15M-26DEC130245-45: LOST -5.03
+  $$$ LIVE settled KXDOGE15M-26DEC130245-45: LOST -5.10
+07:45:41 kalshi: subscribed KXBNB15M-26DEC130300-00, KXHYPE15M-26DEC130300-00
+07:49:01 alive: 151679 book msgs, 371 price msgs in 5 min | books 5/5 | mode LIVE
+07:50:26 kalshi stream dropped, reconnecting: ConnectionClosedError(None, None, None)
+07:50:28 kalshi stream connected
+07:50:28 kalshi: subscribed KXBNB15M-26DEC130300-00, KXDOGE15M-26DEC130300-00, KXHYPE15M-26DEC130300-00, KXNEAR15M-26DEC130300-00, KXZEC15M-26DEC130300-00
+  $$$ LIVE YES KXDOGE15M-26DEC130300-00: filled 21/21 @ 0.23 (fees 0.2604)
+07:50:30 LIVE YES KXDOGE15M-26DEC130300-00 ask 0.23 limit 0.23 -> filled 21.0 @ 0.23 (253 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130300-00: filled 9/9 @ 0.55 (fees 0.1557)
+07:52:22 LIVE NO KXNEAR15M-26DEC130300-00 ask 0.55 limit 0.57 -> filled 9.0 @ 0.55 (37 ms)
+07:54:01 alive: 217319 book msgs, 322 price msgs in 5 min | books 5/5 | mode LIVE
+07:59:01 alive: 294298 book msgs, 422 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130300-00: WON +15.91
+  $$$ LIVE settled KXNEAR15M-26DEC130300-00: LOST -5.11
+08:00:21 kalshi: subscribed KXDOGE15M-26DEC130315-15, KXNEAR15M-26DEC130315-15, KXZEC15M-26DEC130315-15
+08:00:41 kalshi: subscribed KXBNB15M-26DEC130315-15
+08:01:01 kalshi: subscribed KXHYPE15M-26DEC130315-15
+  $$$ LIVE YES KXDOGE15M-26DEC130315-15: filled 12/12 @ 0.41 (fees 0.2028)
+08:01:07 LIVE YES KXDOGE15M-26DEC130315-15 ask 0.41 limit 0.41 -> filled 12.0 @ 0.41 (172 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130315-15: filled 9/9 @ 0.53 (fees 0.1566)
+08:01:56 LIVE NO KXBNB15M-26DEC130315-15 ask 0.53 limit 0.53 -> filled 9.0 @ 0.53 (67 ms)
+08:04:01 alive: 188604 book msgs, 335 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXZEC15M-26DEC130315-15: filled 8/8 @ 0.58 (fees 0.136)
+08:04:06 LIVE NO KXZEC15M-26DEC130315-15 ask 0.58 limit 0.58 -> filled 8.0 @ 0.58 (70 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130315-15: filled 14/14 @ 0.34 (fees 0.2198)
+08:08:00 LIVE NO KXNEAR15M-26DEC130315-15 ask 0.35 limit 0.35 -> filled 14.0 @ 0.34 (66 ms)
+08:09:01 alive: 225967 book msgs, 745 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130315-15: filled 11/11 @ 0.45 (fees 0.1903)
+08:10:15 LIVE NO KXHYPE15M-26DEC130315-15 ask 0.45 limit 0.45 -> filled 11.0 @ 0.45 (65 ms)
+08:14:01 alive: 368016 book msgs, 530 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130315-15: LOST -5.12
+  $$$ LIVE settled KXBNB15M-26DEC130315-15: WON +4.07
+  $$$ LIVE settled KXZEC15M-26DEC130315-15: WON +3.22
+  $$$ LIVE settled KXNEAR15M-26DEC130315-15: LOST -4.98
+08:15:41 kalshi: subscribed KXBNB15M-26DEC130330-30, KXHYPE15M-26DEC130330-30, KXNEAR15M-26DEC130330-30, KXZEC15M-26DEC130330-30
+  $$$ LIVE settled KXHYPE15M-26DEC130315-15: LOST -5.14
+08:16:01 kalshi: subscribed KXDOGE15M-26DEC130330-30
+  $$$ LIVE YES KXDOGE15M-26DEC130330-30: filled 15/15 @ 0.33 (fees 0.231)
+08:16:02 LIVE YES KXDOGE15M-26DEC130330-30 ask 0.33 limit 0.34 -> filled 15.0 @ 0.33 (152 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130330-30: filled 9/9 @ 0.51 (fees 0.1575)
+08:16:45 LIVE NO KXBNB15M-26DEC130330-30 ask 0.51 limit 0.52 -> filled 9.0 @ 0.51 (67 ms)
+08:19:01 alive: 161035 book msgs, 405 price msgs in 5 min | books 5/5 | mode LIVE
+08:24:01 alive: 256566 book msgs, 554 price msgs in 5 min | books 5/5 | mode LIVE
+08:29:01 alive: 129643 book msgs, 479 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130330-30: LOST -5.18
+08:30:21 kalshi: subscribed KXNEAR15M-26DEC130345-45
+08:30:41 kalshi: subscribed KXBNB15M-26DEC130345-45, KXDOGE15M-26DEC130345-45, KXHYPE15M-26DEC130345-45, KXZEC15M-26DEC130345-45
+  $$$ LIVE settled KXBNB15M-26DEC130330-30: WON +4.25
+  $$$ LIVE NO KXBNB15M-26DEC130345-45: filled 14/14 @ 0.32 (fees 0.2128)
+08:31:39 LIVE NO KXBNB15M-26DEC130345-45 ask 0.35 limit 0.36 -> filled 14.0 @ 0.32 (123 ms)
+  $$$ LIVE YES KXDOGE15M-26DEC130345-45: filled 10/10 @ 0.46 (fees 0.173)
+08:32:06 LIVE YES KXDOGE15M-26DEC130345-45 ask 0.46 limit 0.46 -> filled 10.0 @ 0.46 (68 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130345-45: filled 8/8 @ 0.56 (fees 0.1376)
+08:32:18 LIVE NO KXZEC15M-26DEC130345-45 ask 0.57 limit 0.57 -> filled 8.0 @ 0.56 (67 ms)
+08:34:01 alive: 136042 book msgs, 814 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC130345-45: filled 9/9 @ 0.54 (fees 0.1557)
+08:34:52 LIVE NO KXNEAR15M-26DEC130345-45 ask 0.54 limit 0.54 -> filled 9.0 @ 0.54 (64 ms)
+08:39:01 alive: 211025 book msgs, 282 price msgs in 5 min | books 5/5 | mode LIVE
+08:44:01 alive: 257769 book msgs, 394 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130345-45: LOST -4.69
+  $$$ LIVE settled KXDOGE15M-26DEC130345-45: WON +5.23
+  $$$ LIVE settled KXZEC15M-26DEC130345-45: WON +3.38
+  $$$ LIVE settled KXNEAR15M-26DEC130345-45: WON +3.98
+08:45:21 kalshi: subscribed KXBNB15M-26DEC130400-00, KXDOGE15M-26DEC130400-00, KXHYPE15M-26DEC130400-00, KXNEAR15M-26DEC130400-00
+08:45:41 kalshi: subscribed KXZEC15M-26DEC130400-00
+  $$$ LIVE NO KXBNB15M-26DEC130400-00: filled 13/13 @ 0.38 (fees 0.2132)
+08:46:00 LIVE NO KXBNB15M-26DEC130400-00 ask 0.38 limit 0.44 -> filled 13.0 @ 0.38 (124 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130400-00: filled 8/8 @ 0.56 (fees 0.1376)
+08:46:06 LIVE NO KXZEC15M-26DEC130400-00 ask 0.56 limit 0.56 -> filled 8.0 @ 0.56 (71 ms)
+08:49:01 alive: 138363 book msgs, 756 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC130400-00: filled 20/20 @ 0.25 (fees 0.262)
+08:51:46 LIVE YES KXDOGE15M-26DEC130400-00 ask 0.25 limit 0.25 -> filled 20.0 @ 0.25 (95 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130400-00: filled 13/13 @ 0.36 (fees 0.2093)
+08:53:11 LIVE NO KXNEAR15M-26DEC130400-00 ask 0.36 limit 0.37 -> filled 13.0 @ 0.36 (32 ms)
+08:54:01 alive: 202184 book msgs, 562 price msgs in 5 min | books 5/5 | mode LIVE
+08:59:01 alive: 252223 book msgs, 404 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130400-00: WON +7.85
+  $$$ LIVE settled KXZEC15M-26DEC130400-00: LOST -4.62
+  $$$ LIVE settled KXDOGE15M-26DEC130400-00: LOST -5.26
+  $$$ LIVE settled KXNEAR15M-26DEC130400-00: LOST -4.89
+09:00:21 kalshi: subscribed KXBNB15M-26DEC130415-15, KXDOGE15M-26DEC130415-15, KXZEC15M-26DEC130415-15
+09:00:41 kalshi: subscribed KXHYPE15M-26DEC130415-15
+  $$$ LIVE NO KXDOGE15M-26DEC130415-15: filled 10/10 @ 0.42 (fees 0.17)
+09:01:00 LIVE NO KXDOGE15M-26DEC130415-15 ask 0.46 limit 0.49 -> filled 10.0 @ 0.42 (329 ms)
+09:01:01 kalshi: subscribed KXNEAR15M-26DEC130415-15
+  $$$ LIVE NO KXHYPE15M-26DEC130415-15: filled 10/10 @ 0.48 (fees 0.174)
+09:01:02 LIVE NO KXHYPE15M-26DEC130415-15 ask 0.48 limit 0.48 -> filled 10.0 @ 0.48 (67 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130415-15: filled 8/8 @ 0.58 (fees 0.136)
+09:02:37 LIVE NO KXBNB15M-26DEC130415-15 ask 0.58 limit 0.58 -> filled 8.0 @ 0.58 (47 ms)
+  $$$ LIVE YES KXNEAR15M-26DEC130415-15: filled 10/10 @ 0.47 (fees 0.174)
+09:03:50 LIVE YES KXNEAR15M-26DEC130415-15 ask 0.47 limit 0.47 -> filled 10.0 @ 0.47 (71 ms)
+09:04:01 alive: 237840 book msgs, 621 price msgs in 5 min | books 5/5 | mode LIVE
+09:09:01 alive: 252044 book msgs, 699 price msgs in 5 min | books 5/5 | mode LIVE
+09:14:01 alive: 295994 book msgs, 350 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130415-15: WON +5.63
+  $$$ LIVE settled KXHYPE15M-26DEC130415-15: WON +5.03
+  $$$ LIVE settled KXBNB15M-26DEC130415-15: WON +3.22
+  $$$ LIVE settled KXNEAR15M-26DEC130415-15: LOST -4.87
+09:15:21 kalshi: subscribed KXHYPE15M-26DEC130430-30, KXZEC15M-26DEC130430-30
+09:15:41 kalshi: subscribed KXBNB15M-26DEC130430-30, KXNEAR15M-26DEC130430-30
+09:16:01 kalshi: subscribed KXDOGE15M-26DEC130430-30
+  $$$ LIVE NO KXBNB15M-26DEC130430-30: filled 8/8 @ 0.6 (fees 0.1344)
+09:16:16 LIVE NO KXBNB15M-26DEC130430-30 ask 0.6 limit 0.6 -> filled 8.0 @ 0.6 (169 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130430-30: filled 12/12 @ 0.4 (fees 0.2016)
+09:18:23 LIVE NO KXNEAR15M-26DEC130430-30 ask 0.4 limit 0.41 -> filled 12.0 @ 0.4 (35 ms)
+09:19:01 alive: 154082 book msgs, 394 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC130430-30: filled 17/17 @ 0.29 (fees 0.2448)
+09:21:22 LIVE NO KXDOGE15M-26DEC130430-30 ask 0.29 limit 0.29 -> filled 17.0 @ 0.29 (67 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130430-30: filled 10/10 @ 0.45 (fees 0.173)
+09:22:12 LIVE NO KXZEC15M-26DEC130430-30 ask 0.46 limit 0.46 -> filled 10.0 @ 0.45 (68 ms)
+09:24:01 alive: 235111 book msgs, 403 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130430-30: filled 10/10 @ 0.48 (fees 0.174)
+09:25:51 LIVE NO KXHYPE15M-26DEC130430-30 ask 0.48 limit 0.48 -> filled 10.0 @ 0.48 (72 ms)
+09:29:01 alive: 330843 book msgs, 410 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130430-30: LOST -4.93
+  $$$ LIVE settled KXNEAR15M-26DEC130430-30: LOST -5.00
+  $$$ LIVE settled KXDOGE15M-26DEC130430-30: WON +11.83
+  $$$ LIVE settled KXZEC15M-26DEC130430-30: WON +5.33
+  $$$ LIVE settled KXHYPE15M-26DEC130430-30: WON +5.03
+09:30:41 kalshi: subscribed KXDOGE15M-26DEC130445-45, KXNEAR15M-26DEC130445-45, KXZEC15M-26DEC130445-45
+09:31:01 kalshi: subscribed KXBNB15M-26DEC130445-45, KXHYPE15M-26DEC130445-45
+09:34:01 alive: 182559 book msgs, 459 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC130445-45: filled 12/12 @ 0.39 (fees 0.1992)
+09:36:03 LIVE NO KXNEAR15M-26DEC130445-45 ask 0.4 limit 0.41 -> filled 12.0 @ 0.39 (146 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130445-45: filled 10/10 @ 0.48 (fees 0.174)
+09:36:31 LIVE NO KXDOGE15M-26DEC130445-45 ask 0.48 limit 0.48 -> filled 10.0 @ 0.48 (65 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130445-45: filled 12/12 @ 0.39 (fees 0.1992)
+09:36:32 LIVE NO KXBNB15M-26DEC130445-45 ask 0.39 limit 0.39 -> filled 12.0 @ 0.39 (67 ms)
+09:39:01 alive: 197113 book msgs, 406 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130445-45: filled 10/10 @ 0.47 (fees 0.174)
+09:39:37 LIVE NO KXHYPE15M-26DEC130445-45 ask 0.47 limit 0.48 -> filled 10.0 @ 0.47 (65 ms)
+  $$$ LIVE NO KXZEC15M-26DEC130445-45: filled 21/21 @ 0.23 (fees 0.2604)
+09:41:47 LIVE NO KXZEC15M-26DEC130445-45 ask 0.23 limit 0.23 -> filled 21.0 @ 0.23 (38 ms)
+09:44:01 alive: 301348 book msgs, 463 price msgs in 5 min | books 5/5 | mode LIVE
+09:45:21 kalshi: subscribed KXBNB15M-26DEC130500-00, KXDOGE15M-26DEC130500-00
+  $$$ LIVE settled KXNEAR15M-26DEC130445-45: LOST -4.88
+  $$$ LIVE settled KXDOGE15M-26DEC130445-45: LOST -4.97
+  $$$ LIVE settled KXBNB15M-26DEC130445-45: WON +7.12
+  $$$ LIVE settled KXHYPE15M-26DEC130445-45: WON +5.13
+  $$$ LIVE settled KXZEC15M-26DEC130445-45: LOST -5.09
+09:45:41 kalshi: subscribed KXNEAR15M-26DEC130500-00, KXZEC15M-26DEC130500-00
+09:46:01 kalshi: subscribed KXHYPE15M-26DEC130500-00
+  $$$ LIVE YES KXDOGE15M-26DEC130500-00: filled 16/16 @ 0.3 (fees 0.2352)
+09:46:03 LIVE YES KXDOGE15M-26DEC130500-00 ask 0.31 limit 0.31 -> filled 16.0 @ 0.3 (115 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130500-00: filled 11/11 @ 0.4432 (fees 0.1892)
+09:46:42 LIVE NO KXBNB15M-26DEC130500-00 ask 0.44 limit 0.45 -> filled 11.0 @ 0.4432 (65 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130500-00: filled 3/8 @ 0.58 (fees 0.051)
+09:47:47 LIVE NO KXNEAR15M-26DEC130500-00 ask 0.58 limit 0.58 -> filled 3.0 @ 0.58 (34 ms)
+09:49:01 alive: 161181 book msgs, 542 price msgs in 5 min | books 5/5 | mode LIVE
+09:54:01 alive: 199209 book msgs, 730 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130500-00: filled 8/8 @ 0.55 (fees 0.1384)
+09:56:36 LIVE NO KXHYPE15M-26DEC130500-00 ask 0.56 limit 0.57 -> filled 8.0 @ 0.55 (112 ms)
+09:59:01 alive: 245004 book msgs, 371 price msgs in 5 min | books 5/5 | mode LIVE
+10:00:21 kalshi: subscribed KXBNB15M-26DEC130515-15, KXDOGE15M-26DEC130515-15, KXHYPE15M-26DEC130515-15, KXZEC15M-26DEC130515-15
+  $$$ LIVE settled KXDOGE15M-26DEC130500-00: LOST -5.04
+  $$$ LIVE settled KXBNB15M-26DEC130500-00: WON +5.94
+  $$$ LIVE settled KXNEAR15M-26DEC130500-00: LOST -1.79
+  $$$ LIVE settled KXHYPE15M-26DEC130500-00: LOST -4.54
+10:00:41 kalshi: subscribed KXNEAR15M-26DEC130515-15
+10:04:01 alive: 229311 book msgs, 676 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC130515-15: filled 0/18 @  (fees 0.0)
+10:05:39 LIVE YES KXDOGE15M-26DEC130515-15 ask 0.27 limit 0.27 -> missed 0.0 @  (149 ms)
+10:09:01 alive: 338649 book msgs, 829 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC130515-15: filled 0/38 @  (fees 0.0)
+10:10:06 LIVE NO KXNEAR15M-26DEC130515-15 ask 0.13 limit 0.13 -> missed 0.0 @  (191 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130515-15: filled 41/41 @ 0.13 (fees 0.3239)
+10:10:10 LIVE NO KXNEAR15M-26DEC130515-15 ask 0.12 limit 0.13 -> filled 41.0 @ 0.13 (38 ms)
+10:14:01 alive: 342725 book msgs, 630 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXNEAR15M-26DEC130515-15: LOST -5.65
+10:15:41 kalshi: subscribed KXHYPE15M-26DEC130530-30, KXNEAR15M-26DEC130530-30, KXZEC15M-26DEC130530-30
+10:16:01 kalshi: subscribed KXBNB15M-26DEC130530-30, KXDOGE15M-26DEC130530-30
+  $$$ LIVE NO KXDOGE15M-26DEC130530-30: filled 16/16 @ 0.3 (fees 0.2352)
+10:16:02 LIVE NO KXDOGE15M-26DEC130530-30 ask 0.3 limit 0.3 -> filled 16.0 @ 0.3 (233 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130530-30: filled 15/15 @ 0.33 (fees 0.231)
+10:16:10 LIVE NO KXBNB15M-26DEC130530-30 ask 0.33 limit 0.34 -> filled 15.0 @ 0.33 (71 ms)
+10:19:01 alive: 150739 book msgs, 397 price msgs in 5 min | books 5/5 | mode LIVE
+10:24:01 alive: 288551 book msgs, 492 price msgs in 5 min | books 5/5 | mode LIVE
+10:29:01 alive: 233396 book msgs, 597 price msgs in 5 min | books 5/5 | mode LIVE
+10:30:21 kalshi: subscribed KXBNB15M-26DEC130545-45, KXHYPE15M-26DEC130545-45, KXZEC15M-26DEC130545-45
+  $$$ LIVE settled KXDOGE15M-26DEC130530-30: WON +10.96
+  $$$ LIVE settled KXBNB15M-26DEC130530-30: WON +9.82
+10:30:41 kalshi: subscribed KXDOGE15M-26DEC130545-45, KXNEAR15M-26DEC130545-45
+  $$$ LIVE NO KXBNB15M-26DEC130545-45: filled 9/9 @ 0.56 (fees 0.1548)
+10:31:00 LIVE NO KXBNB15M-26DEC130545-45 ask 0.55 limit 0.6 -> filled 9.0 @ 0.56 (200 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130545-45: filled 8/8 @ 0.57 (fees 0.1368)
+10:31:18 LIVE NO KXDOGE15M-26DEC130545-45 ask 0.57 limit 0.57 -> filled 8.0 @ 0.57 (69 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130545-45: filled 1/8 @ 0.57 (fees 0.0172)
+10:32:53 LIVE NO KXNEAR15M-26DEC130545-45 ask 0.57 limit 0.57 -> filled 1.0 @ 0.57 (37 ms)
+10:34:01 alive: 234516 book msgs, 1101 price msgs in 5 min | books 5/5 | mode LIVE
+10:39:01 alive: 292112 book msgs, 623 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130545-45: filled 35/35 @ 0.14 (fees 0.294)
+10:42:53 LIVE NO KXHYPE15M-26DEC130545-45 ask 0.14 limit 0.14 -> filled 35.0 @ 0.14 (151 ms)
+10:44:01 alive: 397208 book msgs, 458 price msgs in 5 min | books 5/5 | mode LIVE
+10:45:21 kalshi: subscribed KXBNB15M-26DEC130600-00, KXNEAR15M-26DEC130600-00, KXZEC15M-26DEC130600-00
+  $$$ LIVE settled KXBNB15M-26DEC130545-45: LOST -5.19
+  $$$ LIVE settled KXDOGE15M-26DEC130545-45: WON +3.30
+  $$$ LIVE settled KXNEAR15M-26DEC130545-45: WON +0.41
+  $$$ LIVE settled KXHYPE15M-26DEC130545-45: LOST -5.19
+10:45:41 kalshi: subscribed KXDOGE15M-26DEC130600-00, KXHYPE15M-26DEC130600-00
+10:49:01 alive: 170426 book msgs, 417 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC130600-00: filled 11/11 @ 0.4 (fees 0.1848)
+10:51:10 LIVE NO KXDOGE15M-26DEC130600-00 ask 0.42 limit 0.43 -> filled 11.0 @ 0.4 (153 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130600-00: filled 14/14 @ 0.34 (fees 0.2198)
+10:53:10 LIVE NO KXBNB15M-26DEC130600-00 ask 0.34 limit 0.35 -> filled 14.0 @ 0.34 (61 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130600-00: filled 10/10 @ 0.464 (fees 0.174)
+10:53:52 LIVE NO KXNEAR15M-26DEC130600-00 ask 0.48 limit 0.48 -> filled 10.0 @ 0.464 (69 ms)
+10:54:01 alive: 226376 book msgs, 401 price msgs in 5 min | books 5/5 | mode LIVE
+10:59:01 alive: 317010 book msgs, 395 price msgs in 5 min | books 5/5 | mode LIVE
+11:00:21 kalshi: subscribed KXDOGE15M-26DEC130615-15, KXNEAR15M-26DEC130615-15
+  $$$ LIVE settled KXDOGE15M-26DEC130600-00: LOST -4.58
+  $$$ LIVE settled KXBNB15M-26DEC130600-00: LOST -4.98
+  $$$ LIVE settled KXNEAR15M-26DEC130600-00: WON +5.19
+11:00:41 kalshi: subscribed KXHYPE15M-26DEC130615-15, KXZEC15M-26DEC130615-15
+  $$$ LIVE NO KXDOGE15M-26DEC130615-15: filled 13/13 @ 0.38 (fees 0.2132)
+11:01:00 LIVE NO KXDOGE15M-26DEC130615-15 ask 0.38 limit 0.38 -> filled 13.0 @ 0.38 (173 ms)
+11:01:01 kalshi: subscribed KXBNB15M-26DEC130615-15
+  $$$ LIVE NO KXBNB15M-26DEC130615-15: filled 16/16 @ 0.31 (fees 0.2384)
+11:01:01 LIVE NO KXBNB15M-26DEC130615-15 ask 0.31 limit 0.32 -> filled 16.0 @ 0.31 (91 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130615-15: filled 11/11 @ 0.44 (fees 0.1892)
+11:03:22 LIVE NO KXNEAR15M-26DEC130615-15 ask 0.44 limit 0.44 -> filled 11.0 @ 0.44 (67 ms)
+11:04:01 alive: 169033 book msgs, 442 price msgs in 5 min | books 5/5 | mode LIVE
+11:09:01 alive: 256400 book msgs, 392 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130615-15: filled 35/35 @ 0.14 (fees 0.294)
+11:12:55 LIVE NO KXHYPE15M-26DEC130615-15 ask 0.14 limit 0.15 -> filled 35.0 @ 0.14 (138 ms)
+11:14:01 alive: 279127 book msgs, 389 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130615-15: LOST -5.20
+11:15:21 kalshi: subscribed KXDOGE15M-26DEC130630-30, KXNEAR15M-26DEC130630-30
+  $$$ LIVE settled KXDOGE15M-26DEC130615-15: LOST -5.15
+  $$$ LIVE settled KXNEAR15M-26DEC130615-15: WON +5.97
+  $$$ LIVE settled KXHYPE15M-26DEC130615-15: LOST -5.19
+11:15:41 kalshi: subscribed KXZEC15M-26DEC130630-30
+11:16:01 kalshi: subscribed KXBNB15M-26DEC130630-30, KXHYPE15M-26DEC130630-30
+  $$$ LIVE NO KXBNB15M-26DEC130630-30: filled 17/17 @ 0.28 (fees 0.2397)
+11:16:16 LIVE NO KXBNB15M-26DEC130630-30 ask 0.28 limit 0.28 -> filled 17.0 @ 0.28 (37 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130630-30: filled 22/22 @ 0.2228 (fees 0.2662)
+11:16:33 LIVE NO KXDOGE15M-26DEC130630-30 ask 0.22 limit 0.24 -> filled 22.0 @ 0.2228 (36 ms)
+11:19:01 alive: 170147 book msgs, 409 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130630-30: filled 8/8 @ 0.56 (fees 0.1376)
+11:22:02 LIVE NO KXHYPE15M-26DEC130630-30 ask 0.56 limit 0.58 -> filled 8.0 @ 0.56 (117 ms)
+11:24:01 alive: 244121 book msgs, 363 price msgs in 5 min | books 5/5 | mode LIVE
+11:29:01 alive: 376616 book msgs, 449 price msgs in 5 min | books 5/5 | mode LIVE
+11:30:21 kalshi: subscribed KXDOGE15M-26DEC130645-45, KXHYPE15M-26DEC130645-45, KXZEC15M-26DEC130645-45
+  $$$ LIVE settled KXBNB15M-26DEC130630-30: LOST -5.00
+  $$$ LIVE settled KXDOGE15M-26DEC130630-30: LOST -5.17
+  $$$ LIVE settled KXHYPE15M-26DEC130630-30: LOST -4.62
+11:30:41 kalshi: subscribed KXNEAR15M-26DEC130645-45
+11:31:01 kalshi: subscribed KXBNB15M-26DEC130645-45
+  $$$ LIVE YES KXDOGE15M-26DEC130645-45: filled 10/10 @ 0.46 (fees 0.173)
+11:32:17 LIVE YES KXDOGE15M-26DEC130645-45 ask 0.46 limit 0.46 -> filled 10.0 @ 0.46 (118 ms)
+  $$$ LIVE NO KXBNB15M-26DEC130645-45: filled 11/11 @ 0.44 (fees 0.1892)
+11:33:59 LIVE NO KXBNB15M-26DEC130645-45 ask 0.44 limit 0.46 -> filled 11.0 @ 0.44 (35 ms)
+11:34:01 alive: 185157 book msgs, 488 price msgs in 5 min | books 5/5 | mode LIVE
+11:39:01 alive: 301802 book msgs, 588 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXHYPE15M-26DEC130645-45: filled 0/9 @  (fees 0.0)
+11:42:24 LIVE YES KXHYPE15M-26DEC130645-45 ask 0.55 limit 0.56 -> missed 0.0 @  (144 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC130645-45: filled 6/17 @ 0.29 (fees 0.0864)
+11:42:48 LIVE NO KXHYPE15M-26DEC130645-45 ask 0.29 limit 0.29 -> filled 6.0 @ 0.29 (36 ms)
+11:44:01 alive: 326948 book msgs, 390 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130645-45: WON +5.97
+  $$$ LIVE settled KXHYPE15M-26DEC130645-45: WON +4.17
+11:45:21 kalshi: subscribed KXBNB15M-26DEC130700-00, KXDOGE15M-26DEC130700-00, KXHYPE15M-26DEC130700-00
+  $$$ LIVE settled KXDOGE15M-26DEC130645-45: LOST -4.77
+11:45:41 kalshi: subscribed KXNEAR15M-26DEC130700-00, KXZEC15M-26DEC130700-00
+  $$$ LIVE YES KXBNB15M-26DEC130700-00: filled 13/13 @ 0.36 (fees 0.2093)
+11:46:00 LIVE YES KXBNB15M-26DEC130700-00 ask 0.36 limit 0.36 -> filled 13.0 @ 0.36 (43 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130700-00: filled 0/8 @  (fees 0.0)
+11:46:11 LIVE NO KXNEAR15M-26DEC130700-00 ask 0.59 limit 0.59 -> missed 0.0 @  (62 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130700-00: filled 8/8 @ 0.58 (fees 0.136)
+11:46:15 LIVE NO KXNEAR15M-26DEC130700-00 ask 0.58 limit 0.59 -> filled 8.0 @ 0.58 (31 ms)
+11:49:01 alive: 195097 book msgs, 418 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC130700-00: filled 19/19 @ 0.26 (fees 0.2546)
+11:50:02 LIVE YES KXDOGE15M-26DEC130700-00 ask 0.26 limit 0.26 -> filled 19.0 @ 0.26 (48 ms)
+  $$$ LIVE YES KXHYPE15M-26DEC130700-00: filled 35/35 @ 0.14 (fees 0.294)
+11:51:10 LIVE YES KXHYPE15M-26DEC130700-00 ask 0.14 limit 0.14 -> filled 35.0 @ 0.14 (42 ms)
+11:54:01 alive: 211408 book msgs, 322 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXZEC15M-26DEC130700-00: filled 0/15 @  (fees 0.0)
+11:57:35 LIVE YES KXZEC15M-26DEC130700-00 ask 0.33 limit 0.33 -> missed 0.0 @  (106 ms)
+11:59:01 alive: 254523 book msgs, 289 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130700-00: LOST -4.89
+  $$$ LIVE settled KXHYPE15M-26DEC130700-00: LOST -5.19
+12:00:21 kalshi: subscribed KXBNB15M-26DEC130715-15, KXDOGE15M-26DEC130715-15, KXZEC15M-26DEC130715-15
+  $$$ LIVE settled KXNEAR15M-26DEC130700-00: WON +3.22
+  $$$ LIVE settled KXDOGE15M-26DEC130700-00: LOST -5.19
+12:00:41 kalshi: subscribed KXHYPE15M-26DEC130715-15
+  $$$ LIVE NO KXDOGE15M-26DEC130715-15: filled 8/8 @ 0.58 (fees 0.136)
+12:01:00 LIVE NO KXDOGE15M-26DEC130715-15 ask 0.58 limit 0.6 -> filled 8.0 @ 0.58 (66 ms)
+12:01:01 kalshi: subscribed KXNEAR15M-26DEC130715-15
+  $$$ LIVE NO KXNEAR15M-26DEC130715-15: filled 8/8 @ 0.6 (fees 0.1344)
+12:02:24 LIVE NO KXNEAR15M-26DEC130715-15 ask 0.6 limit 0.6 -> filled 8.0 @ 0.6 (34 ms)
+12:04:01 alive: 179065 book msgs, 408 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC130715-15: filled 10/10 @ 0.489 (fees 0.175)
+12:07:02 LIVE NO KXHYPE15M-26DEC130715-15 ask 0.48 limit 0.49 -> filled 10.0 @ 0.489 (146 ms)
+12:09:01 alive: 285413 book msgs, 627 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC130715-15: filled 8/8 @ 0.58 (fees 0.136)
+12:11:48 LIVE NO KXBNB15M-26DEC130715-15 ask 0.58 limit 0.6 -> filled 8.0 @ 0.58 (96 ms)
+  $$$ LIVE YES KXZEC15M-26DEC130715-15: filled 13/13 @ 0.38 (fees 0.2132)
+12:12:43 LIVE YES KXZEC15M-26DEC130715-15 ask 0.38 limit 0.38 -> filled 13.0 @ 0.38 (63 ms)
+12:14:01 alive: 328238 book msgs, 508 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130715-15: WON +3.22
+  $$$ LIVE settled KXBNB15M-26DEC130715-15: WON +3.22
+  $$$ LIVE settled KXZEC15M-26DEC130715-15: LOST -5.15
+12:15:21 kalshi: subscribed KXDOGE15M-26DEC130730-30, KXZEC15M-26DEC130730-30
+12:15:41 kalshi: subscribed KXBNB15M-26DEC130730-30, KXHYPE15M-26DEC130730-30, KXNEAR15M-26DEC130730-30
+  $$$ LIVE settled KXNEAR15M-26DEC130715-15: LOST -4.93
+  $$$ LIVE settled KXHYPE15M-26DEC130715-15: LOST -5.06
+  $$$ LIVE NO KXBNB15M-26DEC130730-30: filled 15/15 @ 0.32 (fees 0.228)
+12:16:18 LIVE NO KXBNB15M-26DEC130730-30 ask 0.32 limit 0.34 -> filled 15.0 @ 0.32 (36 ms)
+12:19:01 alive: 160445 book msgs, 463 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC130730-30: filled 10/10 @ 0.46 (fees 0.173)
+12:21:15 LIVE NO KXNEAR15M-26DEC130730-30 ask 0.46 limit 0.46 -> filled 10.0 @ 0.46 (125 ms)
+12:24:01 alive: 184757 book msgs, 424 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC130730-30: filled 14/17 @ 0.2971 (fees 0.2044)
+12:24:22 LIVE YES KXDOGE15M-26DEC130730-30 ask 0.29 limit 0.3 -> filled 14.0 @ 0.2971 (67 ms)
+  $$$ LIVE YES KXZEC15M-26DEC130730-30: filled 10/10 @ 0.48 (fees 0.174)
+12:24:44 LIVE YES KXZEC15M-26DEC130730-30 ask 0.47 limit 0.48 -> filled 10.0 @ 0.48 (67 ms)
+  $$$ LIVE YES KXHYPE15M-26DEC130730-30: filled 16/16 @ 0.3 (fees 0.2352)
+12:24:56 LIVE YES KXHYPE15M-26DEC130730-30 ask 0.3 limit 0.3 -> filled 16.0 @ 0.3 (71 ms)
+12:29:01 alive: 334809 book msgs, 351 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130730-30: LOST -5.03
+  $$$ LIVE settled KXNEAR15M-26DEC130730-30: LOST -4.77
+  $$$ LIVE settled KXDOGE15M-26DEC130730-30: LOST -4.36
+  $$$ LIVE settled KXZEC15M-26DEC130730-30: WON +5.03
+  $$$ LIVE settled KXHYPE15M-26DEC130730-30: WON +10.96
+12:30:21 kalshi: subscribed KXNEAR15M-26DEC130745-45
+12:30:41 kalshi: subscribed KXBNB15M-26DEC130745-45, KXHYPE15M-26DEC130745-45, KXZEC15M-26DEC130745-45
+  $$$ LIVE NO KXBNB15M-26DEC130745-45: filled 13/13 @ 0.39 (fees 0.2158)
+12:31:00 LIVE NO KXBNB15M-26DEC130745-45 ask 0.38 limit 0.4 -> filled 13.0 @ 0.39 (178 ms)
+12:31:01 kalshi: subscribed KXDOGE15M-26DEC130745-45
+  $$$ LIVE NO KXDOGE15M-26DEC130745-45: filled 12/12 @ 0.39 (fees 0.1992)
+12:31:01 LIVE NO KXDOGE15M-26DEC130745-45 ask 0.39 limit 0.43 -> filled 12.0 @ 0.39 (37 ms)
+12:34:01 alive: 175730 book msgs, 270 price msgs in 5 min | books 5/5 | mode LIVE
+12:39:01 alive: 286564 book msgs, 460 price msgs in 5 min | books 5/5 | mode LIVE
+12:44:01 alive: 102260 book msgs, 394 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC130745-45: LOST -5.29
+  $$$ LIVE settled KXDOGE15M-26DEC130745-45: LOST -4.88
+12:45:41 kalshi: subscribed KXBNB15M-26DEC130800-00, KXDOGE15M-26DEC130800-00, KXHYPE15M-26DEC130800-00, KXNEAR15M-26DEC130800-00
+12:46:01 kalshi: subscribed KXZEC15M-26DEC130800-00
+  $$$ LIVE YES KXDOGE15M-26DEC130800-00: filled 13/13 @ 0.35 (fees 0.2067)
+12:46:52 LIVE YES KXDOGE15M-26DEC130800-00 ask 0.37 limit 0.37 -> filled 13.0 @ 0.35 (102 ms)
+  $$$ LIVE YES KXBNB15M-26DEC130800-00: filled 17/17 @ 0.29 (fees 0.2448)
+12:47:21 LIVE YES KXBNB15M-26DEC130800-00 ask 0.29 limit 0.3 -> filled 17.0 @ 0.29 (63 ms)
+12:49:01 alive: 118250 book msgs, 279 price msgs in 5 min | books 5/5 | mode LIVE
+12:54:01 alive: 199241 book msgs, 312 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXHYPE15M-26DEC130800-00: filled 0/16 @  (fees 0.0)
+12:54:47 LIVE YES KXHYPE15M-26DEC130800-00 ask 0.31 limit 0.31 -> missed 0.0 @  (151 ms)
+  $$$ LIVE YES KXHYPE15M-26DEC130800-00: filled 0/18 @  (fees 0.0)
+12:54:55 LIVE YES KXHYPE15M-26DEC130800-00 ask 0.27 limit 0.27 -> missed 0.0 @  (61 ms)
+  $$$ LIVE YES KXHYPE15M-26DEC130800-00: filled 18/18 @ 0.27 (fees 0.2484)
+12:55:00 LIVE YES KXHYPE15M-26DEC130800-00 ask 0.27 limit 0.27 -> filled 18.0 @ 0.27 (62 ms)
+12:59:01 alive: 231517 book msgs, 294 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC130800-00: LOST -4.76
+  $$$ LIVE settled KXBNB15M-26DEC130800-00: LOST -5.17
+  $$$ LIVE settled KXHYPE15M-26DEC130800-00: LOST -5.11
+13:00:21 kalshi: subscribed KXDOGE15M-26DEC130815-15, KXHYPE15M-26DEC130815-15
+13:00:41 kalshi: subscribed KXBNB15M-26DEC130815-15, KXNEAR15M-26DEC130815-15, KXZEC15M-26DEC130815-15
+  $$$ LIVE NO KXBNB15M-26DEC130815-15: filled 18/18 @ 0.27 (fees 0.2484)
+13:01:03 LIVE NO KXBNB15M-26DEC130815-15 ask 0.27 limit 0.27 -> filled 18.0 @ 0.27 (162 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130815-15: filled 0/18 @  (fees 0.0)
+13:01:07 LIVE NO KXDOGE15M-26DEC130815-15 ask 0.27 limit 0.27 -> missed 0.0 @  (33 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130815-15: filled 18/18 @ 0.27 (fees 0.2484)
+13:01:11 LIVE NO KXDOGE15M-26DEC130815-15 ask 0.27 limit 0.27 -> filled 18.0 @ 0.27 (60 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130815-15: filled 13/13 @ 0.36 (fees 0.2093)
+13:01:18 LIVE NO KXNEAR15M-26DEC130815-15 ask 0.36 limit 0.38 -> filled 13.0 @ 0.36 (69 ms)
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $226.77 | $1.0/trade, daily loss cap $75.0, max 10 open, max price 0.5
+13:03:21 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+13:03:21 coinbase stream connected
+13:03:21 kalshi stream connected
+13:03:21 kalshi: subscribed KXBNB15M-26DEC130815-15, KXDOGE15M-26DEC130815-15, KXHYPE15M-26DEC130815-15, KXNEAR15M-26DEC130815-15, KXZEC15M-26DEC130815-15
+13:08:21 alive: 203915 book msgs, 314 price msgs in 5 min | books 5/5 | mode LIVE
+  LIVE: daily loss cap reached (realized -74.66, at risk 15.11); no new real trades until tomorrow
+13:10:52 LIVE NO KXZEC15M-26DEC130815-15 ask 0.36 limit 0.37 -> blocked  @  (1 ms)
+13:13:21 alive: 294620 book msgs, 530 price msgs in 5 min | books 5/5 | mode LIVE
+13:15:21 kalshi: subscribed KXZEC15M-26DEC130830-30
+  $$$ LIVE settled KXBNB15M-26DEC130815-15: WON +12.89
+  $$$ LIVE settled KXDOGE15M-26DEC130815-15: WON +12.89
+  $$$ LIVE settled KXNEAR15M-26DEC130815-15: LOST -4.89
+13:15:41 kalshi: subscribed KXHYPE15M-26DEC130830-30, KXNEAR15M-26DEC130830-30
+13:16:01 kalshi: subscribed KXBNB15M-26DEC130830-30, KXDOGE15M-26DEC130830-30
+  $$$ LIVE NO KXBNB15M-26DEC130830-30: filled 2/2 @ 0.44 (fees 0.0344)
+13:17:56 LIVE NO KXBNB15M-26DEC130830-30 ask 0.44 limit 0.44 -> filled 2.0 @ 0.44 (122 ms)
+13:18:21 alive: 115267 book msgs, 305 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXNEAR15M-26DEC130830-30: filled 3/3 @ 0.29 (fees 0.0432)
+13:19:11 LIVE YES KXNEAR15M-26DEC130830-30 ask 0.29 limit 0.29 -> filled 3.0 @ 0.29 (63 ms)
+LIVE TRADING: off (paper only)
+13:23:02 stream engine starting | mode watch | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+13:23:03 coinbase stream connected
+13:23:03 kalshi stream connected
+13:23:03 kalshi: subscribed KXBNB15M-26DEC130830-30, KXDOGE15M-26DEC130830-30, KXHYPE15M-26DEC130830-30, KXNEAR15M-26DEC130830-30, KXZEC15M-26DEC130830-30
+13:23:16 watch NO KXDOGE15M-26DEC130830-30 edge +0.159 ask 0.42 x367.0 limit 0.45 | 25 ms later ask 0.42 -> would_fill 2.0/2
+13:28:02 alive: 317502 book msgs, 281 price msgs in 5 min | books 5/5 | mode watch
+  $$$ LIVE settled KXBNB15M-26DEC130830-30: LOST -0.91
+  $$$ LIVE settled KXNEAR15M-26DEC130830-30: WON +2.09
+13:30:41 kalshi: subscribed KXBNB15M-26DEC130845-45, KXDOGE15M-26DEC130845-45, KXHYPE15M-26DEC130845-45, KXNEAR15M-26DEC130845-45, KXZEC15M-26DEC130845-45
+13:31:12 watch NO KXBNB15M-26DEC130845-45 edge +0.125 ask 0.46 x87.5 limit 0.46 | 32 ms later ask 0.47 -> would_miss 0.0/2
+13:31:17 watch NO KXBNB15M-26DEC130845-45 edge +0.156 ask 0.43 x165.0 limit 0.46 | 52 ms later ask 0.43 -> would_fill 2.0/2
+13:31:46 watch YES KXDOGE15M-26DEC130845-45 edge +0.154 ask 0.36 x56.0 limit 0.39 | 23 ms later ask 0.36 -> would_fill 2.0/2
+13:33:02 alive: 166254 book msgs, 456 price msgs in 5 min | books 5/5 | mode watch
+13:33:54 watch NO KXNEAR15M-26DEC130845-45 edge +0.159 ask 0.6 x8.82 limit 0.6 | 27 ms later ask 0.6 -> would_fill 1.0/1
+13:36:40 watch NO KXHYPE15M-26DEC130845-45 edge +0.124 ask 0.36 x302.0 limit 0.36 | 23 ms later ask 0.39 -> would_miss 0.0/2
+13:38:02 alive: 253738 book msgs, 651 price msgs in 5 min | books 5/5 | mode watch
+13:41:04 watch NO KXHYPE15M-26DEC130845-45 edge +0.125 ask 0.11 x396.61 limit 0.11 | 25 ms later ask 0.11 -> would_fill 9.0/9
+13:43:02 alive: 270800 book msgs, 440 price msgs in 5 min | books 5/5 | mode watch
+13:45:21 kalshi: subscribed KXBNB15M-26DEC130900-00, KXHYPE15M-26DEC130900-00, KXZEC15M-26DEC130900-00
+13:45:41 kalshi: subscribed KXDOGE15M-26DEC130900-00, KXNEAR15M-26DEC130900-00
+13:46:48 watch NO KXBNB15M-26DEC130900-00 edge +0.124 ask 0.33 x5.0 limit 0.33 | 104 ms later ask 0.34 -> would_miss 0.0/3
+13:46:48 watch NO KXDOGE15M-26DEC130900-00 edge +0.127 ask 0.38 x86.0 limit 0.38 | 131 ms later ask 0.38 -> would_fill 2.0/2
+13:46:53 watch NO KXBNB15M-26DEC130900-00 edge +0.125 ask 0.33 x5.0 limit 0.33 | 26 ms later ask 0.34 -> would_miss 0.0/3
+13:46:54 watch NO KXNEAR15M-26DEC130900-00 edge +0.144 ask 0.42 x197.0 limit 0.44 | 29 ms later ask 0.44 -> would_fill 2.0/2
+13:48:02 alive: 135970 book msgs, 405 price msgs in 5 min | books 5/5 | mode watch
+13:48:13 watch NO KXBNB15M-26DEC130900-00 edge +0.149 ask 0.21 x132.0 limit 0.23 | 27 ms later ask 0.21 -> would_fill 4.0/4
+13:53:02 alive: 255284 book msgs, 461 price msgs in 5 min | books 5/5 | mode watch
+13:54:07 watch NO KXZEC15M-26DEC130900-00 edge +0.126 ask 0.15 x11.25 limit 0.15 | 25 ms later ask 0.16 -> would_miss 0.0/6
+13:56:39 watch NO KXZEC15M-26DEC130900-00 edge +0.124 ask 0.27 x150.0 limit 0.27 | 28 ms later ask 0.27 -> would_fill 3.0/3
+13:58:02 alive: 424276 book msgs, 391 price msgs in 5 min | books 5/5 | mode watch
+14:00:21 kalshi: subscribed KXDOGE15M-26DEC130915-15, KXZEC15M-26DEC130915-15
+14:00:41 kalshi: subscribed KXBNB15M-26DEC130915-15, KXHYPE15M-26DEC130915-15, KXNEAR15M-26DEC130915-15
+14:01:00 watch NO KXNEAR15M-26DEC130915-15 edge +0.124 ask 0.55 x30.0 limit 0.55 | 30 ms later ask 0.55 -> would_fill 1.0/1
+14:03:02 alive: 183262 book msgs, 397 price msgs in 5 min | books 5/5 | mode watch
+14:05:43 watch YES KXDOGE15M-26DEC130915-15 edge +0.127 ask 0.18 x3.0 limit 0.18 | 26 ms later ask 0.18 -> would_fill 3.0/5
+14:06:35 watch NO KXBNB15M-26DEC130915-15 edge +0.125 ask 0.58 x103.0 limit 0.58 | 25 ms later ask 0.58 -> would_fill 1.0/1
+14:08:02 watch NO KXZEC15M-26DEC130915-15 edge +0.130 ask 0.37 x39.0 limit 0.37 | 31 ms later ask 0.37 -> would_fill 2.0/2
+14:08:02 alive: 221416 book msgs, 445 price msgs in 5 min | books 5/5 | mode watch
+LIVE TRADING: off (paper only)
+14:08:14 stream engine starting | mode watch | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+14:08:15 kalshi stream connected
+14:08:15 kalshi: subscribed KXBNB15M-26DEC130915-15, KXDOGE15M-26DEC130915-15, KXHYPE15M-26DEC130915-15, KXNEAR15M-26DEC130915-15, KXZEC15M-26DEC130915-15
+14:08:15 coinbase stream connected
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $263.94 | $1.0/trade, daily loss cap $100.0, max 10 open, max price 0.5
+14:08:26 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+14:08:27 coinbase stream connected
+14:08:27 kalshi stream connected
+14:08:27 kalshi: subscribed KXBNB15M-26DEC130915-15, KXDOGE15M-26DEC130915-15, KXHYPE15M-26DEC130915-15, KXNEAR15M-26DEC130915-15, KXZEC15M-26DEC130915-15
+14:13:26 alive: 304552 book msgs, 975 price msgs in 5 min | books 5/5 | mode LIVE
+14:15:21 kalshi: subscribed KXBNB15M-26DEC130930-30, KXZEC15M-26DEC130930-30
+14:15:41 kalshi: subscribed KXHYPE15M-26DEC130930-30, KXNEAR15M-26DEC130930-30
+14:16:01 kalshi: subscribed KXDOGE15M-26DEC130930-30
+14:18:26 alive: 163968 book msgs, 688 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXBNB15M-26DEC130930-30: filled 5/5 @ 0.17 (fees 0.049)
+14:19:14 LIVE YES KXBNB15M-26DEC130930-30 ask 0.17 limit 0.17 -> filled 5.0 @ 0.17 (102 ms)
+14:23:26 alive: 227994 book msgs, 514 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC130930-30: filled 4/4 @ 0.21 (fees 0.0464)
+14:26:00 LIVE YES KXDOGE15M-26DEC130930-30 ask 0.21 limit 0.21 -> filled 4.0 @ 0.21 (209 ms)
+14:28:26 alive: 312898 book msgs, 483 price msgs in 5 min | books 5/5 | mode LIVE
+14:30:21 kalshi: subscribed KXBNB15M-26DEC130945-45, KXHYPE15M-26DEC130945-45, KXZEC15M-26DEC130945-45
+  $$$ LIVE settled KXBNB15M-26DEC130930-30: LOST -0.90
+  $$$ LIVE settled KXDOGE15M-26DEC130930-30: LOST -0.89
+14:30:41 kalshi: subscribed KXNEAR15M-26DEC130945-45
+14:31:01 kalshi: subscribed KXDOGE15M-26DEC130945-45
+  $$$ LIVE NO KXHYPE15M-26DEC130945-45: filled 1/1 @ 0.59 (fees 0.017)
+14:31:22 LIVE NO KXHYPE15M-26DEC130945-45 ask 0.59 limit 0.59 -> filled 1.0 @ 0.59 (138 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC130945-45: filled 1/1 @ 0.55 (fees 0.0174)
+14:32:00 LIVE NO KXDOGE15M-26DEC130945-45 ask 0.55 limit 0.55 -> filled 1.0 @ 0.55 (45 ms)
+14:33:26 alive: 202531 book msgs, 637 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC130945-45: filled 1/1 @ 0.56 (fees 0.0173)
+14:34:54 LIVE NO KXBNB15M-26DEC130945-45 ask 0.58 limit 0.6 -> filled 1.0 @ 0.56 (78 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC130945-45: filled 1/1 @ 0.59 (fees 0.017)
+14:35:25 LIVE NO KXNEAR15M-26DEC130945-45 ask 0.59 limit 0.6 -> filled 1.0 @ 0.59 (38 ms)
+14:38:26 alive: 224617 book msgs, 405 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXZEC15M-26DEC130945-45: filled 3/3 @ 0.33 (fees 0.0465)
+14:39:17 LIVE NO KXZEC15M-26DEC130945-45 ask 0.33 limit 0.33 -> filled 3.0 @ 0.33 (60 ms)
+14:43:26 alive: 305365 book msgs, 463 price msgs in 5 min | books 5/5 | mode LIVE
+14:45:21 kalshi: subscribed KXDOGE15M-26DEC131000-00, KXZEC15M-26DEC131000-00
+  $$$ LIVE settled KXHYPE15M-26DEC130945-45: LOST -0.61
+  $$$ LIVE settled KXDOGE15M-26DEC130945-45: LOST -0.57
+  $$$ LIVE settled KXBNB15M-26DEC130945-45: WON +0.42
+  $$$ LIVE settled KXNEAR15M-26DEC130945-45: WON +0.39
+  $$$ LIVE settled KXZEC15M-26DEC130945-45: WON +1.96
+14:45:41 kalshi: subscribed KXNEAR15M-26DEC131000-00
+14:46:01 kalshi: subscribed KXBNB15M-26DEC131000-00, KXHYPE15M-26DEC131000-00
+  $$$ LIVE YES KXDOGE15M-26DEC131000-00: filled 2/2 @ 0.4 (fees 0.0336)
+14:46:50 LIVE YES KXDOGE15M-26DEC131000-00 ask 0.41 limit 0.41 -> filled 2.0 @ 0.4 (123 ms)
+  $$$ LIVE YES KXBNB15M-26DEC131000-00: filled 2/2 @ 0.38 (fees 0.033)
+14:46:54 LIVE YES KXBNB15M-26DEC131000-00 ask 0.38 limit 0.38 -> filled 2.0 @ 0.38 (73 ms)
+14:48:26 alive: 207978 book msgs, 463 price msgs in 5 min | books 5/5 | mode LIVE
+14:53:26 alive: 216072 book msgs, 334 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC131000-00: filled 1/1 @ 0.56 (fees 0.0173)
+14:55:12 LIVE NO KXNEAR15M-26DEC131000-00 ask 0.6 limit 0.6 -> filled 1.0 @ 0.56 (168 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131000-00: filled 1/1 @ 0.57 (fees 0.0172)
+14:56:26 LIVE NO KXHYPE15M-26DEC131000-00 ask 0.57 limit 0.57 -> filled 1.0 @ 0.57 (65 ms)
+  $$$ LIVE YES KXZEC15M-26DEC131000-00: filled 7/7 @ 0.13 (fees 0.0553)
+14:57:32 LIVE YES KXZEC15M-26DEC131000-00 ask 0.13 limit 0.13 -> filled 7.0 @ 0.13 (32 ms)
+14:58:26 alive: 369322 book msgs, 444 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC131000-00: WON +1.17
+  $$$ LIVE settled KXBNB15M-26DEC131000-00: WON +1.21
+  $$$ LIVE settled KXNEAR15M-26DEC131000-00: LOST -0.58
+  $$$ LIVE settled KXHYPE15M-26DEC131000-00: LOST -0.59
+  $$$ LIVE settled KXZEC15M-26DEC131000-00: LOST -0.97
+15:00:41 kalshi: subscribed KXDOGE15M-26DEC131015-15, KXHYPE15M-26DEC131015-15, KXZEC15M-26DEC131015-15
+15:01:01 kalshi: subscribed KXBNB15M-26DEC131015-15, KXNEAR15M-26DEC131015-15
+  $$$ LIVE NO KXBNB15M-26DEC131015-15: filled 4/4 @ 0.21 (fees 0.0464)
+15:01:24 LIVE NO KXBNB15M-26DEC131015-15 ask 0.21 limit 0.23 -> filled 4.0 @ 0.21 (75 ms)
+15:03:26 alive: 240510 book msgs, 684 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC131015-15: filled 2/2 @ 0.46 (fees 0.0348)
+15:05:22 LIVE NO KXHYPE15M-26DEC131015-15 ask 0.46 limit 0.46 -> filled 2.0 @ 0.46 (70 ms)
+15:08:26 alive: 204021 book msgs, 475 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC131015-15: filled 16/16 @ 0.059 (fees 0.0608)
+15:08:28 LIVE NO KXDOGE15M-26DEC131015-15 ask 0.059 limit 0.06 -> filled 16.0 @ 0.059 (35 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC131015-15: filled 15/15 @ 0.062 (fees 0.06)
+15:08:34 LIVE NO KXNEAR15M-26DEC131015-15 ask 0.065 limit 0.07 -> filled 15.0 @ 0.062 (96 ms)
+  $$$ LIVE NO KXZEC15M-26DEC131015-15: filled 6/6 @ 0.15 (fees 0.0534)
+15:12:41 LIVE NO KXZEC15M-26DEC131015-15 ask 0.15 limit 0.15 -> filled 6.0 @ 0.15 (100 ms)
+15:13:26 alive: 310544 book msgs, 503 price msgs in 5 min | books 5/5 | mode LIVE
+15:15:21 kalshi: subscribed KXBNB15M-26DEC131030-30, KXZEC15M-26DEC131030-30
+  $$$ LIVE settled KXBNB15M-26DEC131015-15: LOST -0.89
+  $$$ LIVE settled KXHYPE15M-26DEC131015-15: WON +1.05
+  $$$ LIVE settled KXDOGE15M-26DEC131015-15: LOST -1.00
+  $$$ LIVE settled KXNEAR15M-26DEC131015-15: LOST -0.99
+  $$$ LIVE settled KXZEC15M-26DEC131015-15: LOST -0.95
+15:15:41 kalshi: subscribed KXDOGE15M-26DEC131030-30, KXHYPE15M-26DEC131030-30
+15:16:01 kalshi: subscribed KXNEAR15M-26DEC131030-30
+  $$$ LIVE NO KXNEAR15M-26DEC131030-30: filled 2/2 @ 0.46 (fees 0.0348)
+15:16:01 LIVE NO KXNEAR15M-26DEC131030-30 ask 0.46 limit 0.48 -> filled 2.0 @ 0.46 (41 ms)
+  $$$ LIVE YES KXBNB15M-26DEC131030-30: filled 2/2 @ 0.34 (fees 0.0314)
+15:16:33 LIVE YES KXBNB15M-26DEC131030-30 ask 0.34 limit 0.34 -> filled 2.0 @ 0.34 (71 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131030-30: filled 1/1 @ 0.58 (fees 0.0171)
+15:17:04 LIVE NO KXHYPE15M-26DEC131030-30 ask 0.6 limit 0.6 -> filled 1.0 @ 0.58 (51 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131030-30: filled 3/3 @ 0.28 (fees 0.0423)
+15:17:17 LIVE NO KXDOGE15M-26DEC131030-30 ask 0.3 limit 0.3 -> filled 3.0 @ 0.28 (44 ms)
+15:18:26 alive: 239962 book msgs, 701 price msgs in 5 min | books 5/5 | mode LIVE
+15:23:26 alive: 221547 book msgs, 618 price msgs in 5 min | books 5/5 | mode LIVE
+15:28:26 alive: 237187 book msgs, 782 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXHYPE15M-26DEC131030-30: WON +0.40
+15:30:21 kalshi: subscribed KXBNB15M-26DEC131045-45, KXDOGE15M-26DEC131045-45, KXNEAR15M-26DEC131045-45, KXZEC15M-26DEC131045-45
+  $$$ LIVE settled KXNEAR15M-26DEC131030-30: WON +1.05
+  $$$ LIVE settled KXBNB15M-26DEC131030-30: LOST -0.71
+  $$$ LIVE settled KXDOGE15M-26DEC131030-30: LOST -0.88
+15:30:41 kalshi: subscribed KXHYPE15M-26DEC131045-45
+15:33:26 alive: 189397 book msgs, 776 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC131045-45: filled 5/5 @ 0.18 (fees 0.0515)
+15:34:03 LIVE NO KXNEAR15M-26DEC131045-45 ask 0.18 limit 0.18 -> filled 5.0 @ 0.18 (177 ms)
+  $$$ LIVE NO KXBNB15M-26DEC131045-45: filled 4/4 @ 0.22 (fees 0.048)
+15:34:03 LIVE NO KXBNB15M-26DEC131045-45 ask 0.22 limit 0.22 -> filled 4.0 @ 0.22 (232 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131045-45: filled 14/14 @ 0.07 (fees 0.063)
+15:37:08 LIVE NO KXDOGE15M-26DEC131045-45 ask 0.07 limit 0.07 -> filled 14.0 @ 0.07 (63 ms)
+15:38:26 alive: 266771 book msgs, 455 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC131045-45: filled 7/7 @ 0.13 (fees 0.0553)
+15:39:07 LIVE NO KXHYPE15M-26DEC131045-45 ask 0.13 limit 0.13 -> filled 7.0 @ 0.13 (76 ms)
+15:43:26 alive: 216074 book msgs, 353 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131045-45: LOST -0.93
+  $$$ LIVE settled KXDOGE15M-26DEC131045-45: LOST -1.04
+  $$$ LIVE settled KXHYPE15M-26DEC131045-45: LOST -0.97
+15:45:21 kalshi: subscribed KXBNB15M-26DEC131100-00, KXDOGE15M-26DEC131100-00, KXNEAR15M-26DEC131100-00
+  $$$ LIVE settled KXNEAR15M-26DEC131045-45: LOST -0.95
+15:45:41 kalshi: subscribed KXHYPE15M-26DEC131100-00, KXZEC15M-26DEC131100-00
+  $$$ LIVE YES KXDOGE15M-26DEC131100-00: filled 4/4 @ 0.21 (fees 0.0464)
+15:48:14 LIVE YES KXDOGE15M-26DEC131100-00 ask 0.21 limit 0.22 -> filled 4.0 @ 0.21 (95 ms)
+15:48:26 alive: 108462 book msgs, 356 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXNEAR15M-26DEC131100-00: filled 3/3 @ 0.33 (fees 0.0465)
+15:52:52 LIVE YES KXNEAR15M-26DEC131100-00 ask 0.31 limit 0.33 -> filled 3.0 @ 0.33 (120 ms)
+15:53:26 alive: 269291 book msgs, 453 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC131100-00: filled 2/2 @ 0.46 (fees 0.0348)
+15:54:59 LIVE NO KXHYPE15M-26DEC131100-00 ask 0.46 limit 0.47 -> filled 2.0 @ 0.46 (36 ms)
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $254.30 | $2.0/trade, daily loss cap $250.0, max 10 open, max price 0.5
+15:56:54 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+15:56:55 coinbase stream connected
+15:56:55 kalshi stream connected
+15:56:55 kalshi: subscribed KXBNB15M-26DEC131100-00, KXDOGE15M-26DEC131100-00, KXHYPE15M-26DEC131100-00, KXNEAR15M-26DEC131100-00, KXZEC15M-26DEC131100-00
+  $$$ LIVE YES KXZEC15M-26DEC131100-00: filled 0/9 @  (fees 0.0)
+15:57:46 LIVE YES KXZEC15M-26DEC131100-00 ask 0.2 limit 0.2 -> missed 0.0 @  (75 ms)
+16:00:21 kalshi: subscribed KXDOGE15M-26DEC131115-15, KXHYPE15M-26DEC131115-15
+  $$$ LIVE settled KXDOGE15M-26DEC131100-00: LOST -0.89
+  $$$ LIVE settled KXNEAR15M-26DEC131100-00: LOST -1.04
+  $$$ LIVE settled KXHYPE15M-26DEC131100-00: WON +1.05
+16:00:41 kalshi: subscribed KXBNB15M-26DEC131115-15, KXNEAR15M-26DEC131115-15, KXZEC15M-26DEC131115-15
+16:01:55 alive: 232502 book msgs, 380 price msgs in 5 min | books 5/5 | mode LIVE
+16:06:55 alive: 291625 book msgs, 601 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXZEC15M-26DEC131115-15: filled 6/6 @ 0.29 (fees 0.0864)
+16:10:21 LIVE YES KXZEC15M-26DEC131115-15 ask 0.29 limit 0.29 -> filled 6.0 @ 0.29 (120 ms)
+16:11:55 alive: 264777 book msgs, 517 price msgs in 5 min | books 5/5 | mode LIVE
+16:15:21 kalshi: subscribed KXBNB15M-26DEC131130-30
+  $$$ LIVE settled KXZEC15M-26DEC131115-15: LOST -1.83
+16:15:41 kalshi: subscribed KXDOGE15M-26DEC131130-30, KXHYPE15M-26DEC131130-30, KXNEAR15M-26DEC131130-30, KXZEC15M-26DEC131130-30
+  $$$ LIVE NO KXDOGE15M-26DEC131130-30: filled 5/5 @ 0.388 (fees 0.083)
+16:16:39 LIVE NO KXDOGE15M-26DEC131130-30 ask 0.39 limit 0.4 -> filled 5.0 @ 0.388 (144 ms)
+  $$$ LIVE NO KXBNB15M-26DEC131130-30: filled 3/3 @ 0.52 (fees 0.0525)
+16:16:42 LIVE NO KXBNB15M-26DEC131130-30 ask 0.52 limit 0.52 -> filled 3.0 @ 0.52 (34 ms)
+16:16:55 alive: 123851 book msgs, 443 price msgs in 5 min | books 5/5 | mode LIVE
+16:21:55 alive: 236767 book msgs, 864 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXHYPE15M-26DEC131130-30: filled 5/5 @ 0.36 (fees 0.0805)
+16:24:48 LIVE YES KXHYPE15M-26DEC131130-30 ask 0.36 limit 0.37 -> filled 5.0 @ 0.36 (150 ms)
+16:26:55 alive: 243871 book msgs, 434 price msgs in 5 min | books 5/5 | mode LIVE
+16:30:21 kalshi: subscribed KXHYPE15M-26DEC131145-45, KXNEAR15M-26DEC131145-45, KXZEC15M-26DEC131145-45
+  $$$ LIVE settled KXDOGE15M-26DEC131130-30: LOST -2.02
+  $$$ LIVE settled KXBNB15M-26DEC131130-30: WON +1.39
+  $$$ LIVE settled KXHYPE15M-26DEC131130-30: LOST -1.88
+16:30:41 kalshi: subscribed KXBNB15M-26DEC131145-45, KXDOGE15M-26DEC131145-45
+16:31:55 alive: 152665 book msgs, 538 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC131145-45: filled 0/4 @  (fees 0.0)
+16:31:57 LIVE NO KXBNB15M-26DEC131145-45 ask 0.43 limit 0.43 -> missed 0.0 @  (139 ms)
+  $$$ LIVE NO KXBNB15M-26DEC131145-45: filled 4/4 @ 0.41 (fees 0.0676)
+16:32:01 LIVE NO KXBNB15M-26DEC131145-45 ask 0.41 limit 0.43 -> filled 4.0 @ 0.41 (42 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC131145-45: filled 4/4 @ 0.49 (fees 0.07)
+16:33:57 LIVE NO KXNEAR15M-26DEC131145-45 ask 0.49 limit 0.49 -> filled 4.0 @ 0.49 (44 ms)
+  $$$ LIVE YES KXDOGE15M-26DEC131145-45: filled 6/6 @ 0.32 (fees 0.0912)
+16:35:05 LIVE YES KXDOGE15M-26DEC131145-45 ask 0.33 limit 0.35 -> filled 6.0 @ 0.32 (51 ms)
+  $$$ LIVE NO KXZEC15M-26DEC131145-45: filled 4/4 @ 0.4 (fees 0.0672)
+16:36:50 LIVE NO KXZEC15M-26DEC131145-45 ask 0.4 limit 0.4 -> filled 4.0 @ 0.4 (42 ms)
+16:36:55 alive: 273170 book msgs, 683 price msgs in 5 min | books 5/5 | mode LIVE
+16:41:55 alive: 341063 book msgs, 1718 price msgs in 5 min | books 5/5 | mode LIVE
+16:45:21 kalshi: subscribed KXBNB15M-26DEC131200-00, KXDOGE15M-26DEC131200-00, KXZEC15M-26DEC131200-00
+  $$$ LIVE settled KXBNB15M-26DEC131145-45: WON +2.29
+  $$$ LIVE settled KXNEAR15M-26DEC131145-45: WON +1.97
+  $$$ LIVE settled KXDOGE15M-26DEC131145-45: LOST -2.01
+  $$$ LIVE settled KXZEC15M-26DEC131145-45: WON +2.33
+  $$$ LIVE YES KXBNB15M-26DEC131200-00: filled 4/4 @ 0.41 (fees 0.0676)
+16:46:00 LIVE YES KXBNB15M-26DEC131200-00 ask 0.41 limit 0.42 -> filled 4.0 @ 0.41 (157 ms)
+16:46:01 kalshi: subscribed KXHYPE15M-26DEC131200-00, KXNEAR15M-26DEC131200-00
+16:46:55 alive: 106866 book msgs, 638 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC131200-00: filled 4/4 @ 0.41 (fees 0.0676)
+16:47:45 LIVE NO KXNEAR15M-26DEC131200-00 ask 0.41 limit 0.41 -> filled 4.0 @ 0.41 (38 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131200-00: filled 7/7 @ 0.27 (fees 0.0966)
+16:51:42 LIVE NO KXDOGE15M-26DEC131200-00 ask 0.27 limit 0.28 -> filled 7.0 @ 0.27 (36 ms)
+16:51:55 alive: 245410 book msgs, 454 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC131200-00: filled 4/4 @ 0.39 (fees 0.0664)
+16:56:36 LIVE NO KXHYPE15M-26DEC131200-00 ask 0.4 limit 0.4 -> filled 4.0 @ 0.39 (137 ms)
+16:56:55 alive: 296662 book msgs, 476 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131200-00: WON +2.29
+  $$$ LIVE settled KXNEAR15M-26DEC131200-00: LOST -1.71
+  $$$ LIVE settled KXDOGE15M-26DEC131200-00: LOST -1.99
+  $$$ LIVE settled KXHYPE15M-26DEC131200-00: LOST -1.63
+17:00:41 kalshi: subscribed KXDOGE15M-26DEC131215-15, KXHYPE15M-26DEC131215-15, KXNEAR15M-26DEC131215-15, KXZEC15M-26DEC131215-15
+  $$$ LIVE NO KXNEAR15M-26DEC131215-15: filled 4/4 @ 0.41 (fees 0.0676)
+17:01:00 LIVE NO KXNEAR15M-26DEC131215-15 ask 0.41 limit 0.41 -> filled 4.0 @ 0.41 (159 ms)
+17:01:01 kalshi: subscribed KXBNB15M-26DEC131215-15
+  $$$ LIVE NO KXBNB15M-26DEC131215-15: filled 4/4 @ 0.5 (fees 0.07)
+17:01:08 LIVE NO KXBNB15M-26DEC131215-15 ask 0.5 limit 0.5 -> filled 4.0 @ 0.5 (41 ms)
+17:01:55 alive: 279394 book msgs, 551 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC131215-15: filled 6/6 @ 0.32 (fees 0.0912)
+17:02:46 LIVE YES KXDOGE15M-26DEC131215-15 ask 0.32 limit 0.32 -> filled 6.0 @ 0.32 (36 ms)
+17:06:55 alive: 233513 book msgs, 730 price msgs in 5 min | books 5/5 | mode LIVE
+17:11:55 alive: 273887 book msgs, 615 price msgs in 5 min | books 5/5 | mode LIVE
+17:15:21 kalshi: subscribed KXBNB15M-26DEC131230-30, KXDOGE15M-26DEC131230-30, KXNEAR15M-26DEC131230-30, KXZEC15M-26DEC131230-30
+  $$$ LIVE settled KXNEAR15M-26DEC131215-15: WON +2.29
+  $$$ LIVE settled KXBNB15M-26DEC131215-15: WON +1.93
+  $$$ LIVE settled KXDOGE15M-26DEC131215-15: LOST -2.01
+17:15:41 kalshi: subscribed KXHYPE15M-26DEC131230-30
+17:16:55 alive: 229205 book msgs, 483 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC131230-30: filled 4/4 @ 0.45 (fees 0.0692)
+17:17:09 LIVE NO KXBNB15M-26DEC131230-30 ask 0.45 limit 0.46 -> filled 4.0 @ 0.45 (132 ms)
+  $$$ LIVE YES KXNEAR15M-26DEC131230-30: filled 4/4 @ 0.42 (fees 0.068)
+17:17:34 LIVE YES KXNEAR15M-26DEC131230-30 ask 0.43 limit 0.44 -> filled 4.0 @ 0.42 (80 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131230-30: filled 5/5 @ 0.35 (fees 0.0795)
+17:17:42 LIVE NO KXDOGE15M-26DEC131230-30 ask 0.35 limit 0.35 -> filled 5.0 @ 0.35 (70 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131230-30: filled 7/7 @ 0.24 (fees 0.0889)
+17:19:09 LIVE NO KXHYPE15M-26DEC131230-30 ask 0.27 limit 0.27 -> filled 7.0 @ 0.24 (71 ms)
+17:21:55 alive: 242031 book msgs, 896 price msgs in 5 min | books 5/5 | mode LIVE
+17:26:55 alive: 284337 book msgs, 889 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131230-30: LOST -1.87
+17:30:21 kalshi: subscribed KXHYPE15M-26DEC131245-45
+  $$$ LIVE settled KXNEAR15M-26DEC131230-30: WON +2.25
+  $$$ LIVE settled KXDOGE15M-26DEC131230-30: LOST -1.83
+  $$$ LIVE settled KXHYPE15M-26DEC131230-30: LOST -1.77
+17:30:41 kalshi: subscribed KXBNB15M-26DEC131245-45, KXNEAR15M-26DEC131245-45, KXZEC15M-26DEC131245-45
+17:31:01 kalshi: subscribed KXDOGE15M-26DEC131245-45
+17:31:55 alive: 75645 book msgs, 669 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC131245-45: filled 6/6 @ 0.33 (fees 0.0924)
+17:32:33 LIVE NO KXBNB15M-26DEC131245-45 ask 0.33 limit 0.34 -> filled 6.0 @ 0.33 (108 ms)
+  $$$ LIVE YES KXNEAR15M-26DEC131245-45: filled 3/3 @ 0.54 (fees 0.0522)
+17:33:46 LIVE YES KXNEAR15M-26DEC131245-45 ask 0.54 limit 0.54 -> filled 3.0 @ 0.54 (39 ms)
+17:36:55 alive: 206824 book msgs, 662 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXDOGE15M-26DEC131245-45: filled 4/4 @ 0.49 (fees 0.07)
+17:37:07 LIVE NO KXDOGE15M-26DEC131245-45 ask 0.49 limit 0.5 -> filled 4.0 @ 0.49 (74 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131245-45: filled 1/7 @ 0.26 (fees 0.0135)
+17:40:20 LIVE NO KXHYPE15M-26DEC131245-45 ask 0.26 limit 0.26 -> filled 1.0 @ 0.26 (41 ms)
+17:41:55 alive: 265082 book msgs, 463 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131245-45: LOST -2.07
+  $$$ LIVE settled KXDOGE15M-26DEC131245-45: WON +1.97
+  $$$ LIVE settled KXHYPE15M-26DEC131245-45: LOST -0.27
+17:45:21 kalshi: subscribed KXDOGE15M-26DEC131300-00, KXHYPE15M-26DEC131300-00, KXNEAR15M-26DEC131300-00, KXZEC15M-26DEC131300-00
+  $$$ LIVE settled KXNEAR15M-26DEC131245-45: LOST -1.67
+17:45:41 kalshi: subscribed KXBNB15M-26DEC131300-00
+17:46:55 alive: 244689 book msgs, 471 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXBNB15M-26DEC131300-00: filled 4/4 @ 0.45 (fees 0.0692)
+17:48:07 LIVE YES KXBNB15M-26DEC131300-00 ask 0.45 limit 0.45 -> filled 4.0 @ 0.45 (131 ms)
+  $$$ LIVE YES KXDOGE15M-26DEC131300-00: filled 4/4 @ 0.41 (fees 0.0676)
+17:48:11 LIVE YES KXDOGE15M-26DEC131300-00 ask 0.41 limit 0.41 -> filled 4.0 @ 0.41 (44 ms)
+17:51:55 alive: 209300 book msgs, 446 price msgs in 5 min | books 5/5 | mode LIVE
+17:56:55 alive: 315977 book msgs, 804 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131300-00: WON +2.13
+  $$$ LIVE settled KXDOGE15M-26DEC131300-00: WON +2.29
+18:01:55 alive: 84276 book msgs, 835 price msgs in 5 min | books 5/5 | mode LIVE
+18:04:02 kalshi: subscribed KXBNB15M-26DEC131315-15, KXHYPE15M-26DEC131315-15
+18:04:22 kalshi: subscribed KXDOGE15M-26DEC131315-15, KXNEAR15M-26DEC131315-15, KXZEC15M-26DEC131315-15
+  $$$ LIVE YES KXDOGE15M-26DEC131315-15: filled 9/9 @ 0.2 (fees 0.1008)
+18:05:22 LIVE YES KXDOGE15M-26DEC131315-15 ask 0.22 limit 0.22 -> filled 9.0 @ 0.2 (142 ms)
+  $$$ LIVE NO KXBNB15M-26DEC131315-15: filled 4/4 @ 0.46 (fees 0.0696)
+18:06:00 LIVE NO KXBNB15M-26DEC131315-15 ask 0.46 limit 0.47 -> filled 4.0 @ 0.46 (60 ms)
+18:06:55 alive: 106467 book msgs, 588 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXNEAR15M-26DEC131315-15: filled 7/7 @ 0.2828 (fees 0.0994)
+18:09:17 LIVE YES KXNEAR15M-26DEC131315-15 ask 0.28 limit 0.29 -> filled 7.0 @ 0.2828 (39 ms)
+18:11:55 alive: 279211 book msgs, 662 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXDOGE15M-26DEC131315-15: LOST -1.90
+18:15:21 kalshi: subscribed KXDOGE15M-26DEC131330-30, KXZEC15M-26DEC131330-30
+  $$$ LIVE settled KXBNB15M-26DEC131315-15: LOST -1.91
+  $$$ LIVE settled KXNEAR15M-26DEC131315-15: LOST -2.08
+18:15:41 kalshi: subscribed KXBNB15M-26DEC131330-30, KXHYPE15M-26DEC131330-30, KXNEAR15M-26DEC131330-30
+18:16:55 alive: 149516 book msgs, 569 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC131330-30: filled 6/6 @ 0.3 (fees 0.0882)
+18:17:34 LIVE YES KXDOGE15M-26DEC131330-30 ask 0.3 limit 0.3 -> filled 6.0 @ 0.3 (114 ms)
+  $$$ LIVE YES KXNEAR15M-26DEC131330-30: filled 4/4 @ 0.42 (fees 0.068)
+18:21:53 LIVE YES KXNEAR15M-26DEC131330-30 ask 0.42 limit 0.43 -> filled 4.0 @ 0.42 (122 ms)
+18:21:55 alive: 176366 book msgs, 424 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC131330-30: filled 5/5 @ 0.39 (fees 0.083)
+18:22:03 LIVE NO KXBNB15M-26DEC131330-30 ask 0.39 limit 0.39 -> filled 5.0 @ 0.39 (77 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131330-30: filled 11/11 @ 0.17 (fees 0.1078)
+18:23:22 LIVE NO KXHYPE15M-26DEC131330-30 ask 0.17 limit 0.17 -> filled 11.0 @ 0.17 (73 ms)
+18:26:55 alive: 331904 book msgs, 572 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131330-30: WON +2.97
+  $$$ LIVE settled KXHYPE15M-26DEC131330-30: LOST -1.98
+18:30:21 kalshi: subscribed KXDOGE15M-26DEC131345-45, KXHYPE15M-26DEC131345-45, KXZEC15M-26DEC131345-45
+18:30:41 kalshi: subscribed KXBNB15M-26DEC131345-45, KXNEAR15M-26DEC131345-45
+  $$$ LIVE settled KXDOGE15M-26DEC131330-30: LOST -1.89
+  $$$ LIVE settled KXNEAR15M-26DEC131330-30: LOST -1.75
+  $$$ LIVE NO KXHYPE15M-26DEC131345-45: filled 6/6 @ 0.31 (fees 0.0894)
+18:31:26 LIVE NO KXHYPE15M-26DEC131345-45 ask 0.31 limit 0.31 -> filled 6.0 @ 0.31 (159 ms)
+18:31:55 alive: 251552 book msgs, 394 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC131345-45: filled 9/9 @ 0.21 (fees 0.1044)
+18:34:00 LIVE NO KXBNB15M-26DEC131345-45 ask 0.21 limit 0.21 -> filled 9.0 @ 0.21 (91 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131345-45: filled 11/11 @ 0.18 (fees 0.1133)
+18:34:39 LIVE NO KXDOGE15M-26DEC131345-45 ask 0.18 limit 0.18 -> filled 11.0 @ 0.18 (72 ms)
+18:36:55 alive: 175820 book msgs, 400 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC131345-45: filled 25/25 @ 0.0784 (fees 0.125)
+18:38:36 LIVE NO KXNEAR15M-26DEC131345-45 ask 0.077 limit 0.08 -> filled 25.0 @ 0.0784 (46 ms)
+18:41:55 alive: 233183 book msgs, 299 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXHYPE15M-26DEC131345-45: WON +4.05
+  $$$ LIVE settled KXBNB15M-26DEC131345-45: LOST -1.99
+  $$$ LIVE settled KXDOGE15M-26DEC131345-45: LOST -2.09
+  $$$ LIVE settled KXNEAR15M-26DEC131345-45: LOST -2.08
+18:45:21 kalshi: subscribed KXBNB15M-26DEC131400-00, KXZEC15M-26DEC131400-00
+18:45:41 kalshi: subscribed KXDOGE15M-26DEC131400-00, KXHYPE15M-26DEC131400-00, KXNEAR15M-26DEC131400-00
+  $$$ LIVE YES KXBNB15M-26DEC131400-00: filled 4/4 @ 0.42 (fees 0.068)
+18:46:53 LIVE YES KXBNB15M-26DEC131400-00 ask 0.43 limit 0.43 -> filled 4.0 @ 0.42 (143 ms)
+18:46:55 alive: 121693 book msgs, 401 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXDOGE15M-26DEC131400-00: filled 6/6 @ 0.31 (fees 0.0894)
+18:47:14 LIVE YES KXDOGE15M-26DEC131400-00 ask 0.31 limit 0.31 -> filled 6.0 @ 0.31 (74 ms)
+18:51:55 alive: 176225 book msgs, 404 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXZEC15M-26DEC131400-00: filled 5/15 @ 0.13 (fees 0.0395)
+18:52:09 LIVE YES KXZEC15M-26DEC131400-00 ask 0.13 limit 0.13 -> filled 5.0 @ 0.13 (115 ms)
+  $$$ LIVE NO KXNEAR15M-26DEC131400-00: filled 4/4 @ 0.48 (fees 0.0696)
+18:53:30 LIVE NO KXNEAR15M-26DEC131400-00 ask 0.48 limit 0.49 -> filled 4.0 @ 0.48 (39 ms)
+18:56:55 alive: 218838 book msgs, 320 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131400-00: LOST -1.75
+  $$$ LIVE settled KXDOGE15M-26DEC131400-00: LOST -1.95
+  $$$ LIVE settled KXZEC15M-26DEC131400-00: LOST -0.69
+  $$$ LIVE settled KXNEAR15M-26DEC131400-00: WON +2.01
+19:00:21 kalshi: subscribed KXBNB15M-26DEC131415-15, KXDOGE15M-26DEC131415-15, KXHYPE15M-26DEC131415-15, KXZEC15M-26DEC131415-15
+19:00:41 kalshi: subscribed KXNEAR15M-26DEC131415-15
+  $$$ LIVE NO KXBNB15M-26DEC131415-15: filled 4/4 @ 0.47 (fees 0.0696)
+19:01:04 LIVE NO KXBNB15M-26DEC131415-15 ask 0.47 limit 0.47 -> filled 4.0 @ 0.47 (140 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131415-15: filled 5/5 @ 0.36 (fees 0.0805)
+19:01:04 LIVE NO KXHYPE15M-26DEC131415-15 ask 0.37 limit 0.37 -> filled 5.0 @ 0.36 (192 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131415-15: filled 5/5 @ 0.37 (fees 0.0815)
+19:01:08 LIVE NO KXDOGE15M-26DEC131415-15 ask 0.38 limit 0.38 -> filled 5.0 @ 0.37 (40 ms)
+19:01:55 alive: 220238 book msgs, 390 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXNEAR15M-26DEC131415-15: filled 3/3 @ 0.52 (fees 0.0525)
+19:04:39 LIVE NO KXNEAR15M-26DEC131415-15 ask 0.52 limit 0.52 -> filled 3.0 @ 0.52 (38 ms)
+19:06:55 alive: 190421 book msgs, 431 price msgs in 5 min | books 5/5 | mode LIVE
+19:11:55 alive: 237768 book msgs, 372 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE settled KXBNB15M-26DEC131415-15: WON +2.05
+  $$$ LIVE settled KXHYPE15M-26DEC131415-15: WON +3.12
+  $$$ LIVE settled KXDOGE15M-26DEC131415-15: LOST -1.93
+  $$$ LIVE settled KXNEAR15M-26DEC131415-15: WON +1.39
+19:15:21 kalshi: subscribed KXBNB15M-26DEC131430-30, KXHYPE15M-26DEC131430-30, KXZEC15M-26DEC131430-30
+19:15:41 kalshi: subscribed KXNEAR15M-26DEC131430-30
+19:16:01 kalshi: subscribed KXDOGE15M-26DEC131430-30
+  $$$ LIVE NO KXDOGE15M-26DEC131430-30: filled 4/4 @ 0.42 (fees 0.068)
+19:16:29 LIVE NO KXDOGE15M-26DEC131430-30 ask 0.42 limit 0.44 -> filled 4.0 @ 0.42 (119 ms)
+  $$$ LIVE YES KXBNB15M-26DEC131430-30: filled 5/5 @ 0.34 (fees 0.0785)
+19:16:52 LIVE YES KXBNB15M-26DEC131430-30 ask 0.35 limit 0.35 -> filled 5.0 @ 0.34 (78 ms)
+19:16:55 alive: 171542 book msgs, 237 price msgs in 5 min | books 5/5 | mode LIVE
+19:21:55 alive: 166778 book msgs, 244 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE YES KXNEAR15M-26DEC131430-30: filled 4/4 @ 0.46 (fees 0.0696)
+19:22:28 LIVE YES KXNEAR15M-26DEC131430-30 ask 0.46 limit 0.52 -> filled 4.0 @ 0.46 (115 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131430-30: filled 0/3 @  (fees 0.0)
+19:26:40 LIVE NO KXHYPE15M-26DEC131430-30 ask 0.53 limit 0.53 -> missed 0.0 @  (113 ms)
+19:26:55 alive: 253930 book msgs, 347 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXHYPE15M-26DEC131430-30: filled 4/4 @ 0.43 (fees 0.0684)
+19:27:20 LIVE NO KXHYPE15M-26DEC131430-30 ask 0.43 limit 0.43 -> filled 4.0 @ 0.43 (66 ms)
+  $$$ LIVE settled KXDOGE15M-26DEC131430-30: LOST -1.75
+  $$$ LIVE settled KXBNB15M-26DEC131430-30: LOST -1.78
+  $$$ LIVE settled KXNEAR15M-26DEC131430-30: WON +2.09
+  $$$ LIVE settled KXHYPE15M-26DEC131430-30: LOST -1.79
+19:30:21 kalshi: subscribed KXDOGE15M-26DEC131445-45
+19:30:41 kalshi: subscribed KXBNB15M-26DEC131445-45, KXNEAR15M-26DEC131445-45, KXZEC15M-26DEC131445-45
+19:31:01 kalshi: subscribed KXHYPE15M-26DEC131445-45
+19:31:55 alive: 225868 book msgs, 471 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXBNB15M-26DEC131445-45: filled 5/5 @ 0.37 (fees 0.0815)
+19:32:27 LIVE NO KXBNB15M-26DEC131445-45 ask 0.37 limit 0.37 -> filled 5.0 @ 0.37 (109 ms)
+  $$$ LIVE NO KXDOGE15M-26DEC131445-45: filled 9/9 @ 0.22 (fees 0.108)
+19:32:44 LIVE NO KXDOGE15M-26DEC131445-45 ask 0.22 limit 0.22 -> filled 9.0 @ 0.22 (68 ms)
+  $$$ LIVE YES KXNEAR15M-26DEC131445-45: filled 4/4 @ 0.41 (fees 0.0676)
+19:33:07 LIVE YES KXNEAR15M-26DEC131445-45 ask 0.41 limit 0.43 -> filled 4.0 @ 0.41 (69 ms)
+19:36:55 alive: 178829 book msgs, 387 price msgs in 5 min | books 5/5 | mode LIVE
+  $$$ LIVE NO KXZEC15M-26DEC131445-45: filled 9/9 @ 0.22 (fees 0.108)
+19:37:33 LIVE NO KXZEC15M-26DEC131445-45 ask 0.22 limit 0.22 -> filled 9.0 @ 0.22 (190 ms)
+  $$$ LIVE NO KXHYPE15M-26DEC131445-45: filled 14/14 @ 0.14 (fees 0.1176)
+19:37:34 LIVE NO KXHYPE15M-26DEC131445-45 ask 0.14 limit 0.14 -> filled 14.0 @ 0.14 (123 ms)
+19:41:55 alive: 211705 book msgs, 236 price msgs in 5 min | books 5/5 | mode LIVE

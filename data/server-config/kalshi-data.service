@@ -1,0 +1,10 @@
+[Unit]
+Description=Kalshi history download + backtest
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+TimeoutStartSec=infinity
+WorkingDirectory=/root/kalshi-bot
+ExecStart=/bin/bash -c '.venv/bin/python -u download_data.py >> data/download.log 2>&1 && .venv/bin/python backtest.py > data/backtest_report.txt 2>&1'

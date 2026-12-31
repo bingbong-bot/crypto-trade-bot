@@ -1,0 +1,15 @@
+[Unit]
+Description=Kalshi paper bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/root/kalshi-bot
+ExecStart=/root/kalshi-bot/.venv/bin/python -u paper_bot.py
+Restart=always
+RestartSec=15
+StandardOutput=append:/root/kalshi-bot/data/paper_bot.log
+StandardError=append:/root/kalshi-bot/data/paper_bot.log
+
+[Install]
+WantedBy=multi-user.target

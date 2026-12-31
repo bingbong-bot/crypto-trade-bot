@@ -1,0 +1,814 @@
+Downloading since 2026-01-01 for ['KXBTC15M', 'KXDOGE15M']
+KXBTC15M: 6476 recent + 26919 archived settled markets
+KXDOGE15M: 6476 recent + 19505 archived settled markets
+Fetching 1-minute candles for 58048 markets (~64 min)
+  250/58048
+  500/58048
+  750/58048
+  1000/58048
+  1250/58048
+  1500/58048
+  1750/58048
+  2000/58048
+  2250/58048
+  2500/58048
+  2750/58048
+  3000/58048
+  3250/58048
+  3500/58048
+  3750/58048
+  4000/58048
+  4250/58048
+  4500/58048
+  4750/58048
+  5000/58048
+  5250/58048
+  5500/58048
+  5750/58048
+  6000/58048
+  6250/58048
+  6500/58048
+  6750/58048
+  7000/58048
+  7250/58048
+  7500/58048
+  7750/58048
+  8000/58048
+  8250/58048
+  8500/58048
+  8750/58048
+  9000/58048
+  9250/58048
+Found 9 Kalshi 15-min crypto markets with a Coinbase feed: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+Downloading since 2026-01-01 for ['KXBTC15M', 'KXETH15M', 'KXSOL15M', 'KXXRP15M', 'KXDOGE15M', 'KXBNB15M', 'KXHYPE15M', 'KXNEAR15M', 'KXZEC15M']
+KXBTC15M: 6479 recent + 27010 archived settled markets
+KXETH15M: 6479 recent + 27010 archived settled markets
+KXSOL15M: 6479 recent + 26201 archived settled markets
+KXXRP15M: 6479 recent + 22983 archived settled markets
+KXDOGE15M: 6479 recent + 19599 archived settled markets
+KXBNB15M: 6479 recent + 19600 archived settled markets
+KXHYPE15M: 6479 recent + 19600 archived settled markets
+KXNEAR15M: 6479 recent + 9881 archived settled markets
+KXZEC15M: 6479 recent + 9881 archived settled markets
+Fetching 1-minute candles for 223963 markets (~249 min)
+  250/223963
+  500/223963
+  750/223963
+  1000/223963
+Found 9 Kalshi 15-min crypto markets with a Coinbase feed: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+Downloading since 2026-01-01 for 9 coins
+KXBTC15M: 6479 recent + 27015 archived settled markets
+KXETH15M: 6479 recent + 27013 archived settled markets
+KXSOL15M: 6479 recent + 26204 archived settled markets
+KXXRP15M: 6479 recent + 22985 archived settled markets
+KXDOGE15M: 6479 recent + 19601 archived settled markets
+KXBNB15M: 6479 recent + 19602 archived settled markets
+KXHYPE15M: 6479 recent + 19601 archived settled markets
+KXNEAR15M: 6479 recent + 9882 archived settled markets
+KXZEC15M: 6479 recent + 9882 archived settled markets
+Fetching 1-minute candles for 222920 markets
+  2000/222920 checked via batch (0 saved)
+  4006/222920 checked via batch (0 saved)
+  6012/222920 checked via batch (0 saved)
+  8008/222920 checked via batch (0 saved)
+  10024/222920 checked via batch (0 saved)
+  12028/222920 checked via batch (0 saved)
+  14027/222920 checked via batch (0 saved)
+  16028/222920 checked via batch (0 saved)
+  18016/222920 checked via batch (0 saved)
+  20005/222920 checked via batch (0 saved)
+  22041/222920 checked via batch (0 saved)
+  24057/222920 checked via batch (0 saved)
+  26010/222920 checked via batch (0 saved)
+  28026/222920 checked via batch (0 saved)
+  30014/222920 checked via batch (0 saved)
+  32030/222920 checked via batch (0 saved)
+  34018/222920 checked via batch (0 saved)
+  36034/222920 checked via batch (0 saved)
+  38043/222920 checked via batch (0 saved)
+  40059/222920 checked via batch (0 saved)
+  42012/222920 checked via batch (0 saved)
+  44000/222920 checked via batch (0 saved)
+  46016/222920 checked via batch (0 saved)
+  48004/222920 checked via batch (0 saved)
+  50005/222920 checked via batch (0 saved)
+  52055/222920 checked via batch (0 saved)
+  54007/222920 checked via batch (0 saved)
+  56058/222920 checked via batch (0 saved)
+  58011/222920 checked via batch (0 saved)
+  60027/222920 checked via batch (0 saved)
+  62015/222920 checked via batch (0 saved)
+  64031/222920 checked via batch (0 saved)
+  66047/222920 checked via batch (0 saved)
+  68000/222920 checked via batch (0 saved)
+  70051/222920 checked via batch (0 saved)
+  72004/222920 checked via batch (0 saved)
+  74020/222920 checked via batch (0 saved)
+  76008/222920 checked via batch (0 saved)
+  78024/222920 checked via batch (0 saved)
+  80012/222920 checked via batch (0 saved)
+  82028/222920 checked via batch (0 saved)
+  84005/222920 checked via batch (0 saved)
+  86021/222920 checked via batch (0 saved)
+  88037/222920 checked via batch (0 saved)
+  90044/222920 checked via batch (0 saved)
+  92060/222920 checked via batch (0 saved)
+  94004/222920 checked via batch (0 saved)
+  96011/222920 checked via batch (0 saved)
+  98027/222920 checked via batch (0 saved)
+  100043/222920 checked via batch (0 saved)
+  102050/222920 checked via batch (0 saved)
+  104066/222920 checked via batch (0 saved)
+  106010/222920 checked via batch (0 saved)
+  108017/222920 checked via batch (0 saved)
+  110033/222920 checked via batch (0 saved)
+  112049/222920 checked via batch (0 saved)
+  114056/222920 checked via batch (0 saved)
+  116000/222920 checked via batch (0 saved)
+  118016/222920 checked via batch (0 saved)
+  120023/222920 checked via batch (0 saved)
+  122039/222920 checked via batch (0 saved)
+  124055/222920 checked via batch (0 saved)
+  126062/222920 checked via batch (0 saved)
+  128006/222920 checked via batch (0 saved)
+  130022/222920 checked via batch (0 saved)
+  132038/222920 checked via batch (0 saved)
+  134054/222920 checked via batch (0 saved)
+  136070/222920 checked via batch (0 saved)
+  138014/222920 checked via batch (0 saved)
+  140030/222920 checked via batch (0 saved)
+  142046/222920 checked via batch (0 saved)
+  144062/222920 checked via batch (0 saved)
+  146006/222920 checked via batch (0 saved)
+  148022/222920 checked via batch (0 saved)
+  150038/222920 checked via batch (0 saved)
+  152054/222920 checked via batch (0 saved)
+  154070/222920 checked via batch (0 saved)
+  156014/222920 checked via batch (0 saved)
+  158030/222920 checked via batch (0 saved)
+  160046/222920 checked via batch (0 saved)
+  162062/222920 checked via batch (0 saved)
+  164006/222920 checked via batch (0 saved)
+  166022/222920 checked via batch (1413 saved)
+  168038/222920 checked via batch (3429 saved)
+  170054/222920 checked via batch (5445 saved)
+  172070/222920 checked via batch (7461 saved)
+  174014/222920 checked via batch (9405 saved)
+  176030/222920 checked via batch (11421 saved)
+  178046/222920 checked via batch (13437 saved)
+  180062/222920 checked via batch (15453 saved)
+  182006/222920 checked via batch (17397 saved)
+  184022/222920 checked via batch (19413 saved)
+  186038/222920 checked via batch (21429 saved)
+  188054/222920 checked via batch (23445 saved)
+  190070/222920 checked via batch (25461 saved)
+  192059/222920 checked via batch (27450 saved)
+  194003/222920 checked via batch (29394 saved)
+  196019/222920 checked via batch (31410 saved)
+  198026/222920 checked via batch (33417 saved)
+  200042/222920 checked via batch (35433 saved)
+  202058/222920 checked via batch (37449 saved)
+  204002/222920 checked via batch (39393 saved)
+  206018/222920 checked via batch (41409 saved)
+  208034/222920 checked via batch (43425 saved)
+  210050/222920 checked via batch (45441 saved)
+  212066/222920 checked via batch (47457 saved)
+  214010/222920 checked via batch (49401 saved)
+  216026/222920 checked via batch (51417 saved)
+  218042/222920 checked via batch (53433 saved)
+  220058/222920 checked via batch (55449 saved)
+  222002/222920 checked via batch (57393 saved)
+  batch calls covered 58311/222920 in 14.4 min; 164609 left for one-by-one
+  58811/222920
+  KXETH15M-26JAN132200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JAN132200-00/candlesticks?start_ts=1768358700&end_ts=1768359600&period_interval=1
+  59311/222920
+  59811/222920
+  KXSOL15M-26JAN181130-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JAN181130-30/candlesticks?start_ts=1768752900&end_ts=1768753800&period_interval=1
+  60311/222920
+  KXSOL15M-26JAN201600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JAN201600-00/candlesticks?start_ts=1768941900&end_ts=1768942800&period_interval=1
+  60811/222920
+  KXSOL15M-26JAN231000-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JAN231000-00/candlesticks?start_ts=1769179500&end_ts=1769180400&period_interval=1
+  61311/222920
+  61811/222920
+  62311/222920
+  KXETH15M-26JAN301430-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JAN301430-30/candlesticks?start_ts=1769800500&end_ts=1769801400&period_interval=1
+  KXSOL15M-26JAN311500-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JAN311500-00/candlesticks?start_ts=1769888700&end_ts=1769889600&period_interval=1
+  62811/222920
+  KXSOL15M-26FEB020900-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26FEB020900-00/candlesticks?start_ts=1770039900&end_ts=1770040800&period_interval=1
+  63311/222920
+  KXETH15M-26FEB040600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26FEB040600-00/candlesticks?start_ts=1770201900&end_ts=1770202800&period_interval=1
+  63811/222920
+  64311/222920
+  64811/222920
+  KXXRP15M-26FEB112045-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26FEB112045-45/candlesticks?start_ts=1770859800&end_ts=1770860700&period_interval=1
+  KXXRP15M-26FEB120330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26FEB120330-30/candlesticks?start_ts=1770884100&end_ts=1770885000&period_interval=1
+  65311/222920
+  KXSOL15M-26FEB141445-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26FEB141445-45/candlesticks?start_ts=1771097400&end_ts=1771098300&period_interval=1
+  65811/222920
+  66311/222920
+  66811/222920
+  KXXRP15M-26FEB182000-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26FEB182000-00/candlesticks?start_ts=1771461900&end_ts=1771462800&period_interval=1
+  KXSOL15M-26FEB191945-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26FEB191945-45/candlesticks?start_ts=1771547400&end_ts=1771548300&period_interval=1
+  67311/222920
+  67811/222920
+  68311/222920
+  68811/222920
+  69311/222920
+  KXETH15M-26FEB281115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26FEB281115-15/candlesticks?start_ts=1772294400&end_ts=1772295300&period_interval=1
+  69811/222920
+  70311/222920
+  70811/222920
+  71311/222920
+  71811/222920
+  KXXRP15M-26MAR081645-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26MAR081645-45/candlesticks?start_ts=1773001800&end_ts=1773002700&period_interval=1
+  72311/222920
+  KXETH15M-26MAR101600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26MAR101600-00/candlesticks?start_ts=1773171900&end_ts=1773172800&period_interval=1
+  72811/222920
+  KXSOL15M-26MAR131245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26MAR131245-45/candlesticks?start_ts=1773419400&end_ts=1773420300&period_interval=1
+  73311/222920
+  73811/222920
+  KXSOL15M-26MAR160745-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26MAR160745-45/candlesticks?start_ts=1773660600&end_ts=1773661500&period_interval=1
+  74311/222920
+  74811/222920
+  KXBNB15M-26MAR190130-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26MAR190130-30/candlesticks?start_ts=1773897300&end_ts=1773898200&period_interval=1
+  75311/222920
+  75811/222920
+  76311/222920
+  76811/222920
+  KXBNB15M-26MAR230045-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26MAR230045-45/candlesticks?start_ts=1774240200&end_ts=1774241100&period_interval=1
+  77311/222920
+  77811/222920
+  KXETH15M-26MAR251315-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26MAR251315-15/candlesticks?start_ts=1774458000&end_ts=1774458900&period_interval=1
+  78311/222920
+  KXXRP15M-26MAR261230-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26MAR261230-30/candlesticks?start_ts=1774541700&end_ts=1774542600&period_interval=1
+  78811/222920
+  KXBNB15M-26MAR280200-00: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+  79311/222920
+  79811/222920
+  KXHYPE15M-26MAR290815-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26MAR290815-15/candlesticks?start_ts=1774785600&end_ts=1774786500&period_interval=1
+  KXHYPE15M-26MAR291215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26MAR291215-15/candlesticks?start_ts=1774800000&end_ts=1774800900&period_interval=1
+  80311/222920
+  80811/222920
+  KXHYPE15M-26MAR310215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26MAR310215-15/candlesticks?start_ts=1774936800&end_ts=1774937700&period_interval=1
+  81311/222920
+  KXXRP15M-26MAR311430-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26MAR311430-30/candlesticks?start_ts=1774980900&end_ts=1774981800&period_interval=1
+  KXDOGE15M-26APR010200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26APR010200-00/candlesticks?start_ts=1775022300&end_ts=1775023200&period_interval=1
+  81811/222920
+  82311/222920
+  82811/222920
+  83311/222920
+  KXBTC15M-26APR040000-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26APR040000-00/candlesticks?start_ts=1775274300&end_ts=1775275200&period_interval=1
+  83811/222920
+  84311/222920
+  KXHYPE15M-26APR051745-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26APR051745-45/candlesticks?start_ts=1775424600&end_ts=1775425500&period_interval=1
+  84811/222920
+  KXDOGE15M-26APR060315-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26APR060315-15/candlesticks?start_ts=1775458800&end_ts=1775459700&period_interval=1
+  85311/222920
+  KXHYPE15M-26APR062230-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26APR062230-30/candlesticks?start_ts=1775528100&end_ts=1775529000&period_interval=1
+  85811/222920
+  KXETH15M-26APR071615-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26APR071615-15/candlesticks?start_ts=1775592000&end_ts=1775592900&period_interval=1
+  86311/222920
+  KXSOL15M-26APR080230-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26APR080230-30/candlesticks?start_ts=1775628900&end_ts=1775629800&period_interval=1
+  86811/222920
+  87311/222920
+  87811/222920
+  88311/222920
+  KXXRP15M-26APR111130-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26APR111130-30/candlesticks?start_ts=1775920500&end_ts=1775921400&period_interval=1
+  KXXRP15M-26APR112145-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26APR112145-45/candlesticks?start_ts=1775957400&end_ts=1775958300&period_interval=1
+  88811/222920
+  89311/222920
+  KXSOL15M-26APR130930-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26APR130930-30/candlesticks?start_ts=1776086100&end_ts=1776087000&period_interval=1
+  89811/222920
+  90311/222920
+  KXHYPE15M-26APR140445-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26APR140445-45/candlesticks?start_ts=1776155400&end_ts=1776156300&period_interval=1
+  90811/222920
+  91311/222920
+  91811/222920
+  KXDOGE15M-26APR162000-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26APR162000-00/candlesticks?start_ts=1776383100&end_ts=1776384000&period_interval=1
+  92311/222920
+  92811/222920
+  KXBNB15M-26APR180330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26APR180330-30/candlesticks?start_ts=1776496500&end_ts=1776497400&period_interval=1
+  KXBTC15M-26APR181215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26APR181215-15/candlesticks?start_ts=1776528000&end_ts=1776528900&period_interval=1
+  93311/222920
+  93811/222920
+  94311/222920
+  94811/222920
+  KXBTC15M-26APR210515-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26APR210515-15/candlesticks?start_ts=1776762000&end_ts=1776762900&period_interval=1
+  95311/222920
+  95811/222920
+  96311/222920
+  KXSOL15M-26APR231645-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26APR231645-45/candlesticks?start_ts=1776976200&end_ts=1776977100&period_interval=1
+  KXDOGE15M-26APR232215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26APR232215-15/candlesticks?start_ts=1776996000&end_ts=1776996900&period_interval=1
+  96811/222920
+  97311/222920
+  97811/222920
+  98311/222920
+  KXDOGE15M-26APR261400-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26APR261400-00/candlesticks?start_ts=1777225500&end_ts=1777226400&period_interval=1
+  98811/222920
+  KXSOL15M-26APR271415-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26APR271415-15/candlesticks?start_ts=1777312800&end_ts=1777313700&period_interval=1
+  99311/222920
+  KXETH15M-26APR281130-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26APR281130-30/candlesticks?start_ts=1777389300&end_ts=1777390200&period_interval=1
+  99811/222920
+  100311/222920
+  100811/222920
+  101311/222920
+  101811/222920
+  KXHYPE15M-26MAY011600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26MAY011600-00/candlesticks?start_ts=1777664700&end_ts=1777665600&period_interval=1
+  102311/222920
+  KXBNB15M-26MAY021215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26MAY021215-15/candlesticks?start_ts=1777737600&end_ts=1777738500&period_interval=1
+  KXBTC15M-26MAY021315-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26MAY021315-15/candlesticks?start_ts=1777741200&end_ts=1777742100&period_interval=1
+  KXSOL15M-26MAY030330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26MAY030330-30/candlesticks?start_ts=1777792500&end_ts=1777793400&period_interval=1
+  102811/222920
+  103311/222920
+  103811/222920
+  104311/222920
+  104811/222920
+  105311/222920
+  KXDOGE15M-26MAY070900-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26MAY070900-00/candlesticks?start_ts=1778157900&end_ts=1778158800&period_interval=1
+  105811/222920
+  KXETH15M-26MAY071945-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26MAY071945-45/candlesticks?start_ts=1778196600&end_ts=1778197500&period_interval=1
+  106311/222920
+  KXHYPE15M-26MAY090445-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26MAY090445-45/candlesticks?start_ts=1778315400&end_ts=1778316300&period_interval=1
+  106811/222920
+  KXBTC15M-26MAY091615-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26MAY091615-15/candlesticks?start_ts=1778356800&end_ts=1778357700&period_interval=1
+  107311/222920
+  KXSOL15M-26MAY101830-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26MAY101830-30/candlesticks?start_ts=1778451300&end_ts=1778452200&period_interval=1
+  107811/222920
+  108311/222920
+  KXDOGE15M-26MAY120200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26MAY120200-00/candlesticks?start_ts=1778564700&end_ts=1778565600&period_interval=1
+  108811/222920
+  109311/222920
+  KXDOGE15M-26MAY132000-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26MAY132000-00/candlesticks?start_ts=1778715900&end_ts=1778716800&period_interval=1
+  109811/222920
+  110311/222920
+  110811/222920
+  111311/222920
+  KXDOGE15M-26MAY161715-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26MAY161715-15/candlesticks?start_ts=1778965200&end_ts=1778966100&period_interval=1
+  111811/222920
+  KXDOGE15M-26MAY171130-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26MAY171130-30/candlesticks?start_ts=1779030900&end_ts=1779031800&period_interval=1
+  112311/222920
+  112811/222920
+  113311/222920
+  KXXRP15M-26MAY200115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26MAY200115-15/candlesticks?start_ts=1779253200&end_ts=1779254100&period_interval=1
+  113811/222920
+  KXBNB15M-26MAY201515-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26MAY201515-15/candlesticks?start_ts=1779303600&end_ts=1779304500&period_interval=1
+  114311/222920
+  114811/222920
+  KXBTC15M-26MAY220530-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26MAY220530-30/candlesticks?start_ts=1779441300&end_ts=1779442200&period_interval=1
+  115311/222920
+  115811/222920
+  116311/222920
+  KXDOGE15M-26MAY240900-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26MAY240900-00/candlesticks?start_ts=1779626700&end_ts=1779627600&period_interval=1
+  116811/222920
+  117311/222920
+  117811/222920
+  118311/222920
+  118811/222920
+  119311/222920
+  119811/222920
+  KXSOL15M-26MAY292045-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26MAY292045-45/candlesticks?start_ts=1780101000&end_ts=1780101900&period_interval=1
+  120311/222920
+  KXXRP15M-26MAY301345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26MAY301345-45/candlesticks?start_ts=1780162200&end_ts=1780163100&period_interval=1
+  120811/222920
+  KXETH15M-26MAY310845-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26MAY310845-45/candlesticks?start_ts=1780230600&end_ts=1780231500&period_interval=1
+  121311/222920
+  121811/222920
+  122311/222920
+  KXETH15M-26JUN020930-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JUN020930-30/candlesticks?start_ts=1780406100&end_ts=1780407000&period_interval=1
+  122811/222920
+  KXDOGE15M-26JUN030845-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26JUN030845-45/candlesticks?start_ts=1780489800&end_ts=1780490700&period_interval=1
+  123311/222920
+  123811/222920
+  124311/222920
+  KXBTC15M-26JUN051245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN051245-45/candlesticks?start_ts=1780677000&end_ts=1780677900&period_interval=1
+  KXBTC15M-26JUN052345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN052345-45/candlesticks?start_ts=1780716600&end_ts=1780717500&period_interval=1
+  124811/222920
+  125311/222920
+  KXSOL15M-26JUN070645-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JUN070645-45/candlesticks?start_ts=1780828200&end_ts=1780829100&period_interval=1
+  125811/222920
+  126311/222920
+  126811/222920
+  127311/222920
+  KXBTC15M-26JUN100230-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN100230-30/candlesticks?start_ts=1781072100&end_ts=1781073000&period_interval=1
+  KXXRP15M-26JUN100245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26JUN100245-45/candlesticks?start_ts=1781073000&end_ts=1781073900&period_interval=1
+  127811/222920
+  KXHYPE15M-26JUN101215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26JUN101215-15/candlesticks?start_ts=1781107200&end_ts=1781108100&period_interval=1
+  KXSOL15M-26JUN110030-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JUN110030-30/candlesticks?start_ts=1781151300&end_ts=1781152200&period_interval=1
+  KXBNB15M-26JUN110200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUN110200-00/candlesticks?start_ts=1781156700&end_ts=1781157600&period_interval=1
+  128311/222920
+  128811/222920
+  129311/222920
+  129811/222920
+  KXBNB15M-26JUN132215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUN132215-15/candlesticks?start_ts=1781402400&end_ts=1781403300&period_interval=1
+  130311/222920
+  130811/222920
+  KXBTC15M-26JUN151345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN151345-45/candlesticks?start_ts=1781544600&end_ts=1781545500&period_interval=1
+  131311/222920
+  131811/222920
+  132311/222920
+  132811/222920
+  133311/222920
+  KXHYPE15M-26JUN191200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26JUN191200-00/candlesticks?start_ts=1781883900&end_ts=1781884800&period_interval=1
+  133811/222920
+  KXHYPE15M-26JUN192200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26JUN192200-00/candlesticks?start_ts=1781919900&end_ts=1781920800&period_interval=1
+  134311/222920
+  134811/222920
+  135311/222920
+  KXSOL15M-26JUN212300-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JUN212300-00/candlesticks?start_ts=1782096300&end_ts=1782097200&period_interval=1
+  135811/222920
+  136311/222920
+  136811/222920
+  KXBTC15M-26JUN241715-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN241715-15/candlesticks?start_ts=1782334800&end_ts=1782335700&period_interval=1
+  137311/222920
+  KXBTC15M-26JUN242200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN242200-00/candlesticks?start_ts=1782351900&end_ts=1782352800&period_interval=1
+  137811/222920
+  KXBTC15M-26JUN252245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUN252245-45/candlesticks?start_ts=1782441000&end_ts=1782441900&period_interval=1
+  138311/222920
+  KXXRP15M-26JUN261245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26JUN261245-45/candlesticks?start_ts=1782491400&end_ts=1782492300&period_interval=1
+  138811/222920
+  139311/222920
+  KXBNB15M-26JUN272330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUN272330-30/candlesticks?start_ts=1782616500&end_ts=1782617400&period_interval=1
+  139811/222920
+  140311/222920
+  140811/222920
+  141311/222920
+  141811/222920
+  142311/222920
+  KXXRP15M-26JUL021215-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26JUL021215-15/candlesticks?start_ts=1783008000&end_ts=1783008900&period_interval=1
+  142811/222920
+  143311/222920
+  KXSOL15M-26JUL031815-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JUL031815-15/candlesticks?start_ts=1783116000&end_ts=1783116900&period_interval=1
+  143811/222920
+  144311/222920
+  KXETH15M-26JUL041045-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JUL041045-45/candlesticks?start_ts=1783175400&end_ts=1783176300&period_interval=1
+  144811/222920
+  145311/222920
+  KXNEAR15M-26JUL051830-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26JUL051830-30/candlesticks?start_ts=1783289700&end_ts=1783290600&period_interval=1
+  145811/222920
+  146311/222920
+  146811/222920
+  147311/222920
+  147811/222920
+  KXXRP15M-26JUL082345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26JUL082345-45/candlesticks?start_ts=1783567800&end_ts=1783568700&period_interval=1
+  148311/222920
+  148811/222920
+  KXXRP15M-26JUL100345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26JUL100345-45/candlesticks?start_ts=1783668600&end_ts=1783669500&period_interval=1
+  149311/222920
+  149811/222920
+  KXBTC15M-26JUL110445-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26JUL110445-45/candlesticks?start_ts=1783758600&end_ts=1783759500&period_interval=1
+  150311/222920
+  KXDOGE15M-26JUL111830-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26JUL111830-30/candlesticks?start_ts=1783808100&end_ts=1783809000&period_interval=1
+  150811/222920
+  151311/222920
+  151811/222920
+  KXSOL15M-26JUL130630-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26JUL130630-30/candlesticks?start_ts=1783937700&end_ts=1783938600&period_interval=1
+  152311/222920
+  152811/222920
+  153311/222920
+  KXBNB15M-26JUL151045-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUL151045-45/candlesticks?start_ts=1784125800&end_ts=1784126700&period_interval=1
+  153811/222920
+  154311/222920
+  KXBNB15M-26JUL161400-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUL161400-00/candlesticks?start_ts=1784223900&end_ts=1784224800&period_interval=1
+  154811/222920
+  155311/222920
+  155811/222920
+  KXBNB15M-26JUL172245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUL172245-45/candlesticks?start_ts=1784341800&end_ts=1784342700&period_interval=1
+  156311/222920
+  KXNEAR15M-26JUL181830-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26JUL181830-30/candlesticks?start_ts=1784412900&end_ts=1784413800&period_interval=1
+  156811/222920
+  KXDOGE15M-26JUL190615-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26JUL190615-15/candlesticks?start_ts=1784455200&end_ts=1784456100&period_interval=1
+  157311/222920
+  157811/222920
+  158311/222920
+  KXETH15M-26JUL202345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JUL202345-45/candlesticks?start_ts=1784604600&end_ts=1784605500&period_interval=1
+  KXDOGE15M-26JUL210730-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26JUL210730-30/candlesticks?start_ts=1784632500&end_ts=1784633400&period_interval=1
+  158811/222920
+  KXETH15M-26JUL212000-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JUL212000-00/candlesticks?start_ts=1784677500&end_ts=1784678400&period_interval=1
+  159311/222920
+  159811/222920
+  KXETH15M-26JUL221745-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JUL221745-45/candlesticks?start_ts=1784755800&end_ts=1784756700&period_interval=1
+  160311/222920
+  KXDOGE15M-26JUL231815-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26JUL231815-15/candlesticks?start_ts=1784844000&end_ts=1784844900&period_interval=1
+  160811/222920
+  161311/222920
+  KXBNB15M-26JUL241600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26JUL241600-00/candlesticks?start_ts=1784922300&end_ts=1784923200&period_interval=1
+  161811/222920
+  KXETH15M-26JUL250715-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26JUL250715-15/candlesticks?start_ts=1784977200&end_ts=1784978100&period_interval=1
+  162311/222920
+  162811/222920
+  163311/222920
+  KXNEAR15M-26JUL270530-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26JUL270530-30/candlesticks?start_ts=1785143700&end_ts=1785144600&period_interval=1
+  163811/222920
+  164311/222920
+  KXXRP15M-26JUL280815-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26JUL280815-15/candlesticks?start_ts=1785240000&end_ts=1785240900&period_interval=1
+  164811/222920
+  165311/222920
+  165811/222920
+  166311/222920
+  KXHYPE15M-26JUL301445-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26JUL301445-45/candlesticks?start_ts=1785436200&end_ts=1785437100&period_interval=1
+  166811/222920
+  167311/222920
+  167811/222920
+  KXSOL15M-26AUG010230-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26AUG010230-30/candlesticks?start_ts=1785564900&end_ts=1785565800&period_interval=1
+  168311/222920
+  168811/222920
+  169311/222920
+  169811/222920
+  KXNEAR15M-26AUG031030-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26AUG031030-30/candlesticks?start_ts=1785766500&end_ts=1785767400&period_interval=1
+  170311/222920
+  170811/222920
+  KXZEC15M-26AUG041500-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26AUG041500-00/candlesticks?start_ts=1785869100&end_ts=1785870000&period_interval=1
+  KXDOGE15M-26AUG042115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26AUG042115-15/candlesticks?start_ts=1785891600&end_ts=1785892500&period_interval=1
+  171311/222920
+  171811/222920
+  172311/222920
+  KXXRP15M-26AUG061145-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26AUG061145-45/candlesticks?start_ts=1786030200&end_ts=1786031100&period_interval=1
+  KXETH15M-26AUG061600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26AUG061600-00/candlesticks?start_ts=1786045500&end_ts=1786046400&period_interval=1
+  172811/222920
+  KXDOGE15M-26AUG070200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26AUG070200-00/candlesticks?start_ts=1786081500&end_ts=1786082400&period_interval=1
+  KXDOGE15M-26AUG070715-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26AUG070715-15/candlesticks?start_ts=1786100400&end_ts=1786101300&period_interval=1
+  173311/222920
+  KXSOL15M-26AUG072345-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26AUG072345-45/candlesticks?start_ts=1786159800&end_ts=1786160700&period_interval=1
+  173811/222920
+  174311/222920
+  174811/222920
+  175311/222920
+  KXHYPE15M-26AUG091930-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26AUG091930-30/candlesticks?start_ts=1786317300&end_ts=1786318200&period_interval=1
+  175811/222920
+  KXDOGE15M-26AUG101200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26AUG101200-00/candlesticks?start_ts=1786376700&end_ts=1786377600&period_interval=1
+  KXDOGE15M-26AUG102145-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26AUG102145-45/candlesticks?start_ts=1786411800&end_ts=1786412700&period_interval=1
+  176311/222920
+  176811/222920
+  KXZEC15M-26AUG111415-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26AUG111415-15/candlesticks?start_ts=1786471200&end_ts=1786472100&period_interval=1
+  KXBTC15M-26AUG111700-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26AUG111700-00/candlesticks?start_ts=1786481100&end_ts=1786482000&period_interval=1
+  177311/222920
+  177811/222920
+  178311/222920
+  178811/222920
+  KXBNB15M-26AUG141115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26AUG141115-15/candlesticks?start_ts=1786719600&end_ts=1786720500&period_interval=1
+  179311/222920
+  KXSOL15M-26AUG141645-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26AUG141645-45/candlesticks?start_ts=1786739400&end_ts=1786740300&period_interval=1
+  KXXRP15M-26AUG142200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26AUG142200-00/candlesticks?start_ts=1786758300&end_ts=1786759200&period_interval=1
+  179811/222920
+  180311/222920
+  KXETH15M-26AUG152330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26AUG152330-30/candlesticks?start_ts=1786850100&end_ts=1786851000&period_interval=1
+  180811/222920
+  181311/222920
+  181811/222920
+  182311/222920
+  182811/222920
+  KXHYPE15M-26AUG190200-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26AUG190200-00/candlesticks?start_ts=1787118300&end_ts=1787119200&period_interval=1
+  183311/222920
+  183811/222920
+  184311/222920
+  184811/222920
+  185311/222920
+  185811/222920
+  KXZEC15M-26AUG221400-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26AUG221400-00/candlesticks?start_ts=1787420700&end_ts=1787421600&period_interval=1
+  186311/222920
+  186811/222920
+  187311/222920
+  187811/222920
+  188311/222920
+  188811/222920
+  KXETH15M-26AUG252130-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26AUG252130-30/candlesticks?start_ts=1787706900&end_ts=1787707800&period_interval=1
+  189311/222920
+  189811/222920
+  KXETH15M-26AUG262245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26AUG262245-45/candlesticks?start_ts=1787797800&end_ts=1787798700&period_interval=1
+  190311/222920
+  KXBTC15M-26AUG271030-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26AUG271030-30/candlesticks?start_ts=1787840100&end_ts=1787841000&period_interval=1
+  190811/222920
+  191311/222920
+  KXNEAR15M-26AUG281745-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26AUG281745-45/candlesticks?start_ts=1787952600&end_ts=1787953500&period_interval=1
+  191811/222920
+  KXBTC15M-26AUG290430-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26AUG290430-30/candlesticks?start_ts=1787991300&end_ts=1787992200&period_interval=1
+  192311/222920
+  192811/222920
+  KXHYPE15M-26AUG301745-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26AUG301745-45/candlesticks?start_ts=1788125400&end_ts=1788126300&period_interval=1
+  193311/222920
+  KXHYPE15M-26AUG302330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26AUG302330-30/candlesticks?start_ts=1788146100&end_ts=1788147000&period_interval=1
+  KXBNB15M-26AUG310715-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26AUG310715-15/candlesticks?start_ts=1788174000&end_ts=1788174900&period_interval=1
+  193811/222920
+  194311/222920
+  194811/222920
+  KXBNB15M-26SEP020245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26SEP020245-45/candlesticks?start_ts=1788330600&end_ts=1788331500&period_interval=1
+  195311/222920
+  195811/222920
+  KXETH15M-26SEP030730-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26SEP030730-30/candlesticks?start_ts=1788434100&end_ts=1788435000&period_interval=1
+  196311/222920
+  196811/222920
+  197311/222920
+  KXNEAR15M-26SEP041430-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26SEP041430-30/candlesticks?start_ts=1788545700&end_ts=1788546600&period_interval=1
+  197811/222920
+  198311/222920
+  198811/222920
+  199311/222920
+  199811/222920
+  200311/222920
+  KXBNB15M-26SEP080800-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBNB15M-26SEP080800-00/candlesticks?start_ts=1788867900&end_ts=1788868800&period_interval=1
+  KXETH15M-26SEP081115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26SEP081115-15/candlesticks?start_ts=1788879600&end_ts=1788880500&period_interval=1
+  200811/222920
+  201311/222920
+  201811/222920
+  202311/222920
+  202811/222920
+  203311/222920
+  KXBTC15M-26SEP120430-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXBTC15M-26SEP120430-30/candlesticks?start_ts=1789200900&end_ts=1789201800&period_interval=1
+  203811/222920
+  KXNEAR15M-26SEP121400-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26SEP121400-00/candlesticks?start_ts=1789235100&end_ts=1789236000&period_interval=1
+  204311/222920
+  KXETH15M-26SEP130645-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26SEP130645-45/candlesticks?start_ts=1789295400&end_ts=1789296300&period_interval=1
+  204811/222920
+  KXZEC15M-26SEP131715-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26SEP131715-15/candlesticks?start_ts=1789333200&end_ts=1789334100&period_interval=1
+  205311/222920
+  205811/222920
+  206311/222920
+  KXNEAR15M-26SEP150600-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26SEP150600-00/candlesticks?start_ts=1789465500&end_ts=1789466400&period_interval=1
+  206811/222920
+  KXSOL15M-26SEP151930-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26SEP151930-30/candlesticks?start_ts=1789514100&end_ts=1789515000&period_interval=1
+  207311/222920
+  207811/222920
+  KXSOL15M-26SEP170100-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26SEP170100-00/candlesticks?start_ts=1789620300&end_ts=1789621200&period_interval=1
+  208311/222920
+  KXZEC15M-26SEP171630-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26SEP171630-30/candlesticks?start_ts=1789676100&end_ts=1789677000&period_interval=1
+  208811/222920
+  KXSOL15M-26SEP180415-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26SEP180415-15/candlesticks?start_ts=1789718400&end_ts=1789719300&period_interval=1
+  209311/222920
+  KXXRP15M-26SEP190245-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26SEP190245-45/candlesticks?start_ts=1789799400&end_ts=1789800300&period_interval=1
+  209811/222920
+  210311/222920
+  KXHYPE15M-26SEP200745-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHYPE15M-26SEP200745-45/candlesticks?start_ts=1789903800&end_ts=1789904700&period_interval=1
+  210811/222920
+  211311/222920
+  211811/222920
+  212311/222920
+  212811/222920
+  KXETH15M-26SEP230500-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26SEP230500-00/candlesticks?start_ts=1790153100&end_ts=1790154000&period_interval=1
+  213311/222920
+  213811/222920
+  214311/222920
+  KXXRP15M-26SEP241300-00: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXXRP15M-26SEP241300-00/candlesticks?start_ts=1790268300&end_ts=1790269200&period_interval=1
+  KXZEC15M-26SEP242045-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26SEP242045-45/candlesticks?start_ts=1790296200&end_ts=1790297100&period_interval=1
+  214811/222920
+  KXETH15M-26SEP251115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXETH15M-26SEP251115-15/candlesticks?start_ts=1790348400&end_ts=1790349300&period_interval=1
+  215311/222920
+  215811/222920
+  KXNEAR15M-26SEP261545-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26SEP261545-45/candlesticks?start_ts=1790451000&end_ts=1790451900&period_interval=1
+  216311/222920
+  216811/222920
+  217311/222920
+  217811/222920
+  218311/222920
+  218811/222920
+  219311/222920
+  219811/222920
+  220311/222920
+  KXDOGE15M-26OCT012330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26OCT012330-30/candlesticks?start_ts=1790910900&end_ts=1790911800&period_interval=1
+  220811/222920
+  KXSOL15M-26OCT020730-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26OCT020730-30/candlesticks?start_ts=1790939700&end_ts=1790940600&period_interval=1
+  KXZEC15M-26OCT020915-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26OCT020915-15/candlesticks?start_ts=1790946000&end_ts=1790946900&period_interval=1
+  221311/222920
+  221811/222920
+  222311/222920
+  222811/222920
+  KXNEAR15M-26OCT041115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26OCT041115-15/candlesticks?start_ts=1791126000&end_ts=1791126900&period_interval=1
+Fetching Coinbase 1-minute prices for 9 coins
+  DOGE-USD: 200/1209 chunks
+  BTC-USD: 200/1575 chunks
+  BNB-USD: 200/1266 chunks
+  ETH-USD: 200/1574 chunks
+  DOGE-USD: 400/1209 chunks
+  BNB-USD: 400/1266 chunks
+  BTC-USD: 400/1575 chunks
+  ETH-USD: 400/1574 chunks
+  BNB-USD: 600/1266 chunks
+  DOGE-USD: 600/1209 chunks
+  BTC-USD: 600/1575 chunks
+  ETH-USD: 600/1574 chunks
+  BNB-USD: 800/1266 chunks
+  DOGE-USD: 800/1209 chunks
+  BTC-USD: 800/1575 chunks
+  ETH-USD: 800/1574 chunks
+  BNB-USD: 1000/1266 chunks
+  DOGE-USD: 1000/1209 chunks
+  BTC-USD: 1000/1575 chunks
+  ETH-USD: 1000/1574 chunks
+  BNB-USD: 1200/1266 chunks
+  DOGE-USD: 1200/1209 chunks
+  DOGE-USD prices done
+  BTC-USD: 1200/1575 chunks
+  BNB-USD prices done
+  ETH-USD: 1200/1574 chunks
+  HYPE-USD: 200/1291 chunks
+  BTC-USD: 1400/1575 chunks
+  NEAR-USD: 200/792 chunks
+  ETH-USD: 1400/1574 chunks
+  HYPE-USD: 400/1291 chunks
+  BTC-USD prices done
+  ETH-USD prices done
+  NEAR-USD: 400/792 chunks
+  HYPE-USD: 600/1291 chunks
+  SOL-USD: 200/1623 chunks
+  XRP-USD: 200/1463 chunks
+  NEAR-USD: 600/792 chunks
+  HYPE-USD: 800/1291 chunks
+  SOL-USD: 400/1623 chunks
+  XRP-USD: 400/1463 chunks
+  NEAR-USD prices done
+  HYPE-USD: 1000/1291 chunks
+  SOL-USD: 600/1623 chunks
+  XRP-USD: 600/1463 chunks
+  ZEC-USD: 200/794 chunks
+  HYPE-USD: 1200/1291 chunks
+  SOL-USD: 800/1623 chunks
+  XRP-USD: 800/1463 chunks
+  ZEC-USD: 400/794 chunks
+  HYPE-USD prices done
+  SOL-USD: 1000/1623 chunks
+  XRP-USD: 1000/1463 chunks
+  ZEC-USD: 600/794 chunks
+  SOL-USD: 1200/1623 chunks
+  XRP-USD: 1200/1463 chunks
+  ZEC-USD prices done
+  SOL-USD: 1400/1623 chunks
+  XRP-USD: 1400/1463 chunks
+  XRP-USD prices done
+  SOL-USD: 1600/1623 chunks
+  SOL-USD prices done
+DB: KXBNB15M 25321 markets
+DB: KXBTC15M 32734 markets
+DB: KXDOGE15M 25320 markets
+DB: KXETH15M 32732 markets
+DB: KXHYPE15M 25320 markets
+DB: KXNEAR15M 15601 markets
+DB: KXSOL15M 31923 markets
+DB: KXXRP15M 28704 markets
+DB: KXZEC15M 15601 markets
+Done. Next: bash backtest.sh
+Found 9 Kalshi 15-min crypto markets with a Coinbase feed: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+Downloading since 2026-10-05 for 9 coins
+KXBTC15M: 6436 recent + 760 archived settled markets
+KXETH15M: 6436 recent + 760 archived settled markets
+KXSOL15M: 6436 recent + 760 archived settled markets
+KXXRP15M: 6436 recent + 760 archived settled markets
+KXDOGE15M: 6436 recent + 760 archived settled markets
+KXBNB15M: 6436 recent + 760 archived settled markets
+KXHYPE15M: 6436 recent + 760 archived settled markets
+KXNEAR15M: 6436 recent + 760 archived settled markets
+KXZEC15M: 6436 recent + 760 archived settled markets
+Fetching Coinbase 1-minute prices for 9 coins
+  DOGE-USD prices done
+  BNB-USD prices done
+  BTC-USD prices done
+  ETH-USD prices done
+  HYPE-USD prices done
+  NEAR-USD prices done
+  SOL-USD prices done
+  XRP-USD prices done
+  ZEC-USD prices done
+Re-fetching 174527 markets that were saved with blank prices
+Fetching 1-minute candles for 477 markets
+  batch calls covered 477/477 in 0.0 min; 0 left for one-by-one
+DB: KXBNB15M 25374 markets
+DB: KXBTC15M 32787 markets
+DB: KXDOGE15M 25373 markets
+DB: KXETH15M 32785 markets
+DB: KXHYPE15M 25373 markets
+DB: KXNEAR15M 15654 markets
+DB: KXSOL15M 31976 markets
+DB: KXXRP15M 28757 markets
+DB: KXZEC15M 15654 markets
+Done. Next: bash backtest.sh
+Found 9 Kalshi 15-min crypto markets with a Coinbase feed: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+Downloading since 2026-10-05 for 9 coins
+KXBTC15M: 6484 recent + 856 archived settled markets
+KXETH15M: 6484 recent + 856 archived settled markets
+KXSOL15M: 6485 recent + 856 archived settled markets
+KXXRP15M: 6485 recent + 856 archived settled markets
+KXDOGE15M: 6485 recent + 856 archived settled markets
+KXBNB15M: 6485 recent + 856 archived settled markets
+KXHYPE15M: 6485 recent + 856 archived settled markets
+KXNEAR15M: 6485 recent + 856 archived settled markets
+KXZEC15M: 6485 recent + 856 archived settled markets
+Fetching Coinbase 1-minute prices for 9 coins
+  BNB-USD prices done
+  ETH-USD prices done
+  BTC-USD prices done
+  DOGE-USD prices done
+  HYPE-USD prices done
+  XRP-USD prices done
+  SOL-USD prices done
+  NEAR-USD prices done
+  ZEC-USD prices done
+Fetching 1-minute candles for 439 markets
+  batch calls covered 439/439 in 0.0 min; 0 left for one-by-one
+DB: KXBNB15M 25423 markets
+DB: KXBTC15M 32835 markets
+DB: KXDOGE15M 25422 markets
+DB: KXETH15M 32833 markets
+DB: KXHYPE15M 25422 markets
+DB: KXNEAR15M 15703 markets
+DB: KXSOL15M 32025 markets
+DB: KXXRP15M 28806 markets
+DB: KXZEC15M 15703 markets
+Done. Next: bash backtest.sh

@@ -1,0 +1,165 @@
+=== time
+Sun Dec 13 15:57:02 UTC 2026
+=== services
+kalshi-paper: active (enabled: enabled)
+kalshi-stream: active (enabled: enabled)
+kalshi-data: inactive (enabled: static)
+kalshi-data.timer: active
+Mon 2026-12-14 09:00:00 UTC  17h Sun 2026-12-13 09:00:14 UTC 6h ago kalshi-data.timer kalshi-data.service
+paper bot restarts: 0
+paper bot running since: Sun 2026-12-13 15:56:54 UTC
+=== code version on server
+series_map refs in paper_bot.py: 3
+batch endpoint refs in download_data.py: 1
+SERIES=auto
+v2 strategy in paper_bot.py: 1 | live.py present: yes | live hooked in: 1
+data-quality guard in downloader: 1 | backtest skips blank data: 1
+HISTORY_START=2026-10-05
+LIVE_TRADING=on
+LIVE_COINS=BNB,DOGE,HYPE,NEAR,ZEC
+LIVE_STAKE=2.00
+LIVE_DAILY_LOSS_CAP=250
+LIVE_MAX_OPEN=10
+LIVE_MAX_PRICE=0.50
+LIVE_ENGINE=stream
+=== coins found
+{"ts": 1797177421.4350176, "series": {"KXBTC15M": "BTC-USD", "KXETH15M": "ETH-USD", "KXSOL15M": "SOL-USD", "KXXRP15M": "XRP-USD", "KXDOGE15M": "DOGE-USD", "KXBNB15M": "BNB-USD", "KXHYPE15M": "HYPE-USD", "KXNEAR15M": "NEAR-USD", "KXZEC15M": "ZEC-USD"}}
+=== paper bot log (startup lines + last 25)
+stake $1.0, entry window 2.0-13.0 min left; strategies: v1 (edge>=0.04, price<=0.97), v2 (edge>=0.1, price<=0.5)
+LIVE TRADING: handled by the 'stream' engine, not this one (poll)
+Found 9 Kalshi 15-min crypto markets with a Coinbase feed: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+PAPER MODE ONLY - no orders are ever sent. Watching 9 markets: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+stake $1.0, entry window 2.0-13.0 min left; strategies: v1 (edge>=0.04, price<=0.97), v2 (edge>=0.1, price<=0.5)
+v2 paper trades so far: 542
+  KXZEC15M-26DEC131100-00    3.4m left  spot 727.97 vs target 729.172  fair YES 0.16  ask YES 0.1 / NO 0.902
+15:56:51
+  KXBTC15M-26DEC131100-00    3.1m left  spot 47808.8 vs target 47909.2  fair YES 0.04  ask YES 0.013 / NO 0.988
+  KXETH15M-26DEC131100-00    3.1m left  spot 1481.15 vs target 1483.87  fair YES 0.06  ask YES 0.016 / NO 0.985
+  KXSOL15M-26DEC131100-00    3.1m left  spot 57.67 vs target 57.6587  fair YES 0.56  ask YES 0.71 / NO 0.3
+  KXXRP15M-26DEC131100-00    3.1m left  spot 0.7828 vs target 0.7829  fair YES 0.45  ask YES 0.43 / NO 0.58
+  KXDOGE15M-26DEC131100-00    3.1m left  spot 0.04811 vs target 0.048154  fair YES 0.23  ask YES 0.15 / NO 0.86
+  KXBNB15M-26DEC131100-00    3.1m left  spot 450.97 vs target 452.14  fair YES 0.00  ask YES 0.004 / NO 0.997
+  KXHYPE15M-26DEC131100-00    3.1m left  spot 61.46 vs target 61.4871  fair YES 0.39  ask YES 0.26 / NO 0.77
+  KXNEAR15M-26DEC131100-00    3.1m left  spot 2.5249 vs target 2.5267  fair YES 0.34  ask YES 0.46 / NO 0.55
+  KXZEC15M-26DEC131100-00    3.1m left  spot 728.04 vs target 729.172  fair YES 0.16  ask YES 0.12 / NO 0.89
+LIVE TRADING: handled by the 'stream' engine, not this one (poll)
+Found 9 Kalshi 15-min crypto markets with a Coinbase feed: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+PAPER MODE ONLY - no orders are ever sent. Watching 9 markets: BNB, BTC, DOGE, ETH, HYPE, NEAR, SOL, XRP, ZEC
+stake $1.0, entry window 2.0-13.0 min left; strategies: v1 (edge>=0.04, price<=0.97), v2 (edge>=0.1, price<=0.5)
+15:57:01
+  KXBTC15M-26DEC131100-00    3.0m left  spot 47824.2 vs target 47909.2  fair YES 0.06  ask YES 0.013 / NO 0.988
+  KXETH15M-26DEC131100-00    3.0m left  spot 1481.72 vs target 1483.87  fair YES 0.11  ask YES 0.011 / NO 0.99
+  KXSOL15M-26DEC131100-00    3.0m left  spot 57.68 vs target 57.6587  fair YES 0.62  ask YES 0.6 / NO 0.41
+  KXXRP15M-26DEC131100-00    3.0m left  spot 0.7829 vs target 0.7829  fair YES 0.50  ask YES 0.43 / NO 0.58
+  KXDOGE15M-26DEC131100-00    3.0m left  spot 0.04811 vs target 0.048154  fair YES 0.23  ask YES 0.096 / NO 0.905
+  KXBNB15M-26DEC131100-00    3.0m left  spot 451.05 vs target 452.14  fair YES 0.00  ask YES 0.004 / NO 0.997
+  KXHYPE15M-26DEC131100-00    3.0m left  spot 61.45 vs target 61.4871  fair YES 0.35  ask YES 0.26 / NO 0.77
+  KXNEAR15M-26DEC131100-00    3.0m left  spot 2.5249 vs target 2.5267  fair YES 0.34  ask YES 0.46 / NO 0.55
+  KXZEC15M-26DEC131100-00    3.0m left  spot 728.04 vs target 729.172  fair YES 0.15  ask YES 0.12 / NO 0.89
+=== paper bot errors in last 500 lines
+0
+=== download log (last 15)
+  SOL-USD prices done
+  NEAR-USD prices done
+  ZEC-USD prices done
+Fetching 1-minute candles for 439 markets
+  batch calls covered 439/439 in 0.0 min; 0 left for one-by-one
+DB: KXBNB15M 25423 markets
+DB: KXBTC15M 32835 markets
+DB: KXDOGE15M 25422 markets
+DB: KXETH15M 32833 markets
+DB: KXHYPE15M 25422 markets
+DB: KXNEAR15M 15703 markets
+DB: KXSOL15M 32025 markets
+DB: KXXRP15M 28806 markets
+DB: KXZEC15M 15703 markets
+Done. Next: bash backtest.sh
+=== parallel Coinbase download (spot_now)
+process: not running
+  BNB-USD: 200/1304 chunks
+  BTC-USD: 200/1629 chunks
+  BTC-USD: 400/1629 chunks
+  ETH-USD: 400/1642 chunks
+  BNB-USD: 400/1304 chunks
+  DOGE-USD: 400/1259 chunks
+=== download errors
+164
+  KXNEAR15M-26SEP261545-45: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26SEP261545-45/candlesticks?start_ts=1790451000&end_ts=1790451900&period_interval=1
+  KXDOGE15M-26OCT012330-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXDOGE15M-26OCT012330-30/candlesticks?start_ts=1790910900&end_ts=1790911800&period_interval=1
+  KXSOL15M-26OCT020730-30: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXSOL15M-26OCT020730-30/candlesticks?start_ts=1790939700&end_ts=1790940600&period_interval=1
+  KXZEC15M-26OCT020915-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXZEC15M-26OCT020915-15/candlesticks?start_ts=1790946000&end_ts=1790946900&period_interval=1
+  KXNEAR15M-26OCT041115-15: 429 Client Error: Too Many Requests for url: https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXNEAR15M-26OCT041115-15/candlesticks?start_ts=1791126000&end_ts=1791126900&period_interval=1
+=== database
+<stdin>:18: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+<stdin>:19: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+markets by coin: [('KXBNB15M', 25423), ('KXBTC15M', 32835), ('KXDOGE15M', 25422), ('KXETH15M', 32833), ('KXHYPE15M', 25422), ('KXNEAR15M', 15703), ('KXSOL15M', 32025), ('KXXRP15M', 28806), ('KXZEC15M', 15703)]
+markets with candles: 59481 | candle rows: 3550144
+spot rows by coin: [('BNB-USD', 405346), ('BTC-USD', 498961), ('DOGE-USD', 388321), ('ETH-USD', 498961), ('HYPE-USD', 388321), ('NEAR-USD', 238726), ('SOL-USD', 487411), ('XRP-USD', 439621), ('ZEC-USD', 238726)]
+--- data quality since 2026-10-05 (share of saved Kalshi minutes with prices, by month) ---
+  OK  2026-10: 100.0% of 365760 minutes have prices
+  OK  2026-11: 100.0% of 406927 minutes have prices
+  OK  2026-12: 100.0% of 167415 minutes have prices
+  OK  BNB-USD: 405346 of 405346 minutes (2026-03-06 to 2026-12-13)
+  OK  BTC-USD: 498961 of 498961 minutes (2025-12-31 to 2026-12-13)
+  OK  DOGE-USD: 388321 of 388321 minutes (2026-03-18 to 2026-12-13)
+  OK  ETH-USD: 498961 of 498961 minutes (2025-12-31 to 2026-12-13)
+  OK  HYPE-USD: 388321 of 388321 minutes (2026-03-18 to 2026-12-13)
+  OK  NEAR-USD: 238726 of 238726 minutes (2026-06-30 to 2026-12-13)
+  OK  SOL-USD: 487411 of 487411 minutes (2026-01-08 to 2026-12-13)
+  OK  XRP-USD: 439621 of 439621 minutes (2026-02-11 to 2026-12-13)
+  OK  ZEC-USD: 238726 of 238726 minutes (2026-06-30 to 2026-12-13)
+  newest saved rows: [('KXZEC15M-26DEC121600-00', 1797109200, 0.999, 1.0), ('KXZEC15M-26DEC121600-00', 1797109140, 0.969, 0.97), ('KXZEC15M-26DEC121600-00', 1797109080, 0.982, 0.984)]
+=== trades.csv
+1178
+2026-12-13T15:48:22.197956+00:00,KXBTC15M,KXBTC15M-26DEC131100-00,no,0.71,1,0.02,0.1698,47807.38,47909.16,11.63,0.0006531393396363133,open,,,
+2026-12-13T15:48:37.696599+00:00,KXDOGE15M,KXDOGE15M-26DEC131100-00,no,0.7,1,0.02,0.1754,0.04805,0.048154,11.37,0.000687042666746177,open,,,
+2026-12-13T15:50:25.337981+00:00,KXXRP15M,KXXRP15M-26DEC131100-00,no,0.86,1,0.01,0.0504,0.7808,0.7829,9.58,0.0005289096018512521,open,,,
+=== resources
+               total        used        free      shared  buff/cache   available
+Mem:             961         414          97           3         617         546
+Swap:           1023          21        1002
+/dev/vda1        24G  4.1G   20G  18% /
+ 15:57:11 up 1 day,  9:09,  2 users,  load average: 0.30, 0.19, 0.15
+=== backtest report exists?
+-rw-r--r-- 1 root root 6761 Dec 13 09:03 data/backtest_report.txt
+=== live trades (last 8)
+2026-12-13T15:17:17.754704+00:00,KXDOGE15M,KXDOGE15M-26DEC131030-30,no,0.3,3,3.0,0.28,0.0423,01a26ffa-cc48-7b00-97e5-89421287d7dd,lost,yes,-0.8823,2026-12-13T15:30:37.291306+00:00,0.3,"stream v3: ask 0.3 x370.0, limit 0.3"
+2026-12-13T15:34:03.033563+00:00,KXNEAR15M,KXNEAR15M-26DEC131045-45,no,0.18,5,5.0,0.18,0.0515,01a2700a-25f8-7337-8d73-d3cf917d74e4,lost,yes,-0.9515,2026-12-13T15:45:39.028912+00:00,0.18,"stream v3: ask 0.18 x8.0, limit 0.18"
+2026-12-13T15:34:03.206569+00:00,KXBNB15M,KXBNB15M-26DEC131045-45,no,0.22,4,4.0,0.22,0.048,01a2700a-25f8-76d6-b54b-bb20e51c46d5,lost,yes,-0.928,2026-12-13T15:45:08.955319+00:00,0.22,"stream v3: ask 0.22 x208.5, limit 0.22"
+2026-12-13T15:37:08.267316+00:00,KXDOGE15M,KXDOGE15M-26DEC131045-45,no,0.07,14,14.0,0.07,0.063,01a2700c-f8a0-7d12-9429-0d381660e06a,lost,yes,-1.043,2026-12-13T15:45:08.960834+00:00,0.07,"stream v3: ask 0.07 x4.0, limit 0.07"
+2026-12-13T15:39:07.637141+00:00,KXHYPE15M,KXHYPE15M-26DEC131045-45,no,0.13,7,7.0,0.13,0.0553,01a2700e-c978-73cb-b8de-3c4c4bd72919,lost,yes,-0.9653,2026-12-13T15:45:08.966798+00:00,0.13,"stream v3: ask 0.13 x307.0, limit 0.13"
+2026-12-13T15:48:14.089475+00:00,KXDOGE15M,KXDOGE15M-26DEC131100-00,yes,0.22,4,4.0,0.21,0.0464,01a27017-2230-7e80-8b1d-ab1a411a9468,open,,,,0.21,"stream v3: ask 0.21 x286.22, limit 0.22"
+2026-12-13T15:52:52.156540+00:00,KXNEAR15M,KXNEAR15M-26DEC131100-00,yes,0.33,3,3.0,0.33,0.0465,01a2701b-6020-77bd-a738-5daa5b3c5497,open,,,,0.31,"stream v3: ask 0.31 x253.42, limit 0.33"
+2026-12-13T15:54:59.518526+00:00,KXHYPE15M,KXHYPE15M-26DEC131100-00,no,0.47,2,2.0,0.46,0.0348,01a2701d-5038-74a6-b239-6da36e5a0c60,open,,,,0.46,"stream v3: ask 0.46 x60.0, limit 0.47"
+
+=================== CHECKLIST ===================
+[PASS] paper+live bot service running                           
+[PASS] bot starts automatically after a reboot                  
+[PASS] bot not crash-looping                                    0 automatic restarts
+[PASS] daily 4 AM data+backtest timer on                        Mon 2026-12-14 09:00:00 UTC  17h Sun 202
+[PASS] live prices being recorded                               last price snapshot 0.2 min ago
+[PASS] no bot errors in the last ~hour                          0 recent error lines (0 since restart)
+[PASS] v1 paper trades still happening                          last v1 trade 7 min ago
+[PASS] v2 paper trades happening                                542 total, last 2 min ago
+[PASS] trades are settling (none stuck open > 40 min)           
+[PASS] REAL-MONEY switch is ON                                  LIVE_TRADING=on
+[PASS] kill switch is NOT set                                   
+[PASS] streaming engine confirms LIVE after its last restart    15:56:54 stream engine starting | mode LIVE | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+[PASS] streaming engine service running                         real orders placed by: stream engine
+[PASS] streaming engine alive (logs every 5 min)                last log line 0.3 min ago
+[PASS] streaming connections stable                             0 drops/errors since its last restart
+[PASS] NO-side fill-price fix installed (update-bot ran)        
+[PASS] live coin list                                           BNB, DOGE, HYPE, NEAR, ZEC
+[PASS] every v2 signal on a live coin got a real order attempt  0 v2 signals since live-on, 0 without an order
+[PASS] real orders not erroring (last hour)                     live order statuses, last hour: {'lost': 11, 'won': 3, 'open': 3}
+[PASS] real orders are filling                                  33 of 34 orders filled in the last 3 h
+[PASS] no fill ever cost more than its limit                    221 filled orders checked
+[PASS] today's real P&L within the loss cap                     today -50.28
+[PASS] Kalshi account reachable with the key                    balance $254.30
+[PASS] crypto pool has cash for the bot's orders                $174.28 on exchange 2 (move cash there on kalshi.com if low)
+[PASS] Kalshi's open positions match the bot's records          bot open: 3, Kalshi holds: 7 ['KXHYPE15M-26DEC131100-00', 'KXNEAR15M-26DEC131100-00', 'KXDOGE15M-26DEC131100-00', 'KXMVECROSSCATEGORY-S2026SUTSVBHWFX3YBQWY-7ZOAXSGFP', 'KXMVECROSSCATEGORY-S202644SVD3WMU5CAJLG2-VSV3BBSXF']
+[PASS] history data filled in (since Oct 5)                     100.0% of 940102 minutes
+[PASS] disk space ok                                            18% used
+[PASS] memory ok                                                550 MB available
+
+RESULT: ALL PASS (0 warnings)

@@ -1,0 +1,45 @@
+LIVE TRADING: ON for BNB, DOGE, HYPE, NEAR, ZEC | balance $113.14 | $1.0/trade, daily loss cap $75.0, max 10 open, max price 0.5
+01:50:12 stream engine starting | mode watch | model v3 | coins BNB, DOGE, HYPE, NEAR, ZEC | edge >= 0.12, price <= 0.6, 2-14 min left
+01:50:13 coinbase stream connected
+01:50:13 kalshi stream connected
+01:50:13 kalshi: subscribed KXBNB15M-26DEC122100-00, KXDOGE15M-26DEC122100-00, KXHYPE15M-26DEC122100-00, KXNEAR15M-26DEC122100-00, KXZEC15M-26DEC122100-00
+
+================ SELF-TEST ================
+mode: watch | coins: BNB, DOGE, HYPE, NEAR, ZEC | messages: {'kalshi': 24773, 'coinbase': 65}
+
+BNB: market KXBNB15M-26DEC122100-00 | coinbase 451.33 (38.2 s old) | sigma 0.000521
+   stream book : YES bid 0.32 / YES ask 0.33  (109+138 levels, updated 0.0 s ago)
+   REST book   : YES bid 0.32 / YES ask 0.33  (30 ms)
+   REST market : YES bid 0.39 / YES ask 0.4
+   stream matches REST: YES
+   now: 9.1 min left, fair YES 0.311, best NO ask 0.68 edge -0.011 (signal needs >= 0.12 and ask <= 0.6)
+
+DOGE: market KXDOGE15M-26DEC122100-00 | coinbase 0.04787 (39.7 s old) | sigma 0.000598
+   stream book : YES bid 0.43 / YES ask 0.44  (119+131 levels, updated 0.0 s ago)
+   REST book   : YES bid 0.43 / YES ask 0.44  (29 ms)
+   REST market : YES bid 0.51 / YES ask 0.52
+   stream matches REST: YES
+   now: 9.1 min left, fair YES 0.544, best YES ask 0.44 edge +0.084 (signal needs >= 0.12 and ask <= 0.6)
+
+HYPE: market KXHYPE15M-26DEC122100-00 | coinbase 59.43 (3.6 s old) | sigma 0.00063
+   stream book : YES bid 0.38 / YES ask 0.39  (116+139 levels, updated 0.0 s ago)
+   REST book   : YES bid 0.38 / YES ask 0.39  (27 ms)
+   REST market : YES bid 0.47 / YES ask 0.49
+   stream matches REST: YES
+   now: 9.1 min left, fair YES 0.373, best NO ask 0.62 edge -0.013 (signal needs >= 0.12 and ask <= 0.6)
+
+NEAR: market KXNEAR15M-26DEC122100-00 | coinbase 2.478 (7.7 s old) | sigma 0.001119
+   stream book : YES bid 0.43 / YES ask 0.44  (115+129 levels, updated 0.0 s ago)
+   REST book   : YES bid 0.43 / YES ask 0.44  (28 ms)
+   REST market : YES bid 0.54 / YES ask 0.55
+   stream matches REST: YES
+   now: 9.1 min left, fair YES 0.509, best YES ask 0.44 edge +0.049 (signal needs >= 0.12 and ask <= 0.6)
+
+ZEC: market KXZEC15M-26DEC122100-00 | coinbase 721.75 (1.7 s old) | sigma 0.000901
+   stream book : YES bid 0.43 / YES ask 0.44  (117+129 levels, updated 0.0 s ago)
+   REST book   : YES bid 0.43 / YES ask 0.44  (28 ms)
+   REST market : YES bid 0.51 / YES ask 0.52
+   stream matches REST: YES
+   now: 9.1 min left, fair YES 0.441, best YES ask 0.44 edge -0.019 (signal needs >= 0.12 and ask <= 0.6)
+
+RESULT: PASS - streams live and books match
