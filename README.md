@@ -11,7 +11,7 @@ the backtest was buying at prices that only existed in a delayed price history.
 
 ## What's in here
 
-| | |
+| Component | What it does |
 |---|---|
 | **Real-time trading engine** (`bot/ws_bot.py`) | asyncio; streams the exchange's order book (WebSocket) and Coinbase prices; re-prices on every tick; places immediate-or-cancel limit orders in ~65 ms; watch-only mode for risk-free testing |
 | **Polling engine + paper trading** (`bot/paper_bot.py`) | the first version: polls every 15 s, runs several strategies side by side on paper |
